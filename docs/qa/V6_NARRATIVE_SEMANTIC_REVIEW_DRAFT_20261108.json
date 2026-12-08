@@ -1,0 +1,116 @@
+{
+  "review_date": "2026-11-08",
+  "reviewer": "independent journal/references subagent",
+  "status": "PASS_SEMANTIC_REVIEW_WITH_OPTIONAL_PRECISION_EDIT",
+  "scope": "Read-only review of the current internal V6 manuscript, all 13 supplementary narrative sections, relevant S13/S14 notes, and the two not-yet-rebuilt narrative additions in the integration script. No manuscript or analysis file was edited. Previously passed numerical checks were not rerun.",
+  "input_sha256": {
+    "06_manuscript/manuscript_revised_content.json": "17727d983940ee205db4270631c42c1840ef7b6856dd35e9cf159b5171eab0e4",
+    "06_manuscript/supplementary_content.json": "19bdccecd007a51551f47172c40c13c7ba878c6e2491329002a8af6c3f6a3771",
+    "08_reproducibility/integrate_v6_results.py": "4b22ed7cae5520f12260cb94a519f0f27e5aba561b135e0665efc725bb3f6b1d"
+  },
+  "snapshot_status": "Internal draft. Bootstrap 200/1000 wording is explicitly pending final output and is not counted as a new defect. Input hashes must be refreshed after final integration.",
+  "reviewed_content": {
+    "main_abstract": true,
+    "main_sections": {
+      "Introduction": 4,
+      "Methods": 8,
+      "Results": 7,
+      "Discussion": 10
+    },
+    "supplement_sections": 13,
+    "additional_table_notes": [
+      "S13A",
+      "S13B",
+      "S14A",
+      "S14B",
+      "S14C"
+    ],
+    "pending_script_lines": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ]
+  },
+  "checks": [
+    {
+      "topic": "Clinical meaning and causality",
+      "result": "PASS",
+      "detail": "Objective changes are described as associations and potential prompts for assessment. Diagnosis of sarcopenia/cachexia, benefits of restoring weight, and benefit from measurement-guided care are not claimed. Prospective evaluation is explicitly required."
+    },
+    {
+      "topic": "Evidence hierarchy",
+      "result": "PASS",
+      "detail": "Good-health dual-decline composite comparison leads the abstract and discussion. Component differences are secondary; all five task comparisons and burden are retained as exploratory/secondary. The absence of an overall self-rated-health interaction is retained and is not converted into evidence of effect modification."
+    },
+    {
+      "topic": "Functional endpoint and survival",
+      "result": "PASS",
+      "detail": "Five harmonized difficulties are distinguished from full Katz dependence; stable weight and preserved grip are not called normal BMI or normal strength. Next-wave living-state probabilities are distinguished from disability onset, cumulative incidence and episodes preceding death."
+    },
+    {
+      "topic": "Time boundaries",
+      "result": "PASS",
+      "detail": "Living ADL observations use 18–36 months, while death retains verified source-wave rules. Main manuscript and supplement do not claim a common exact 36-month mortality horizon. The one-year addendum does not redefine frozen next-wave outcomes."
+    },
+    {
+      "topic": "One-year denominator and uncertainty",
+      "result": "PASS",
+      "detail": "The HRS Kaplan–Meier estimate is explicitly date-ascertained (10,723 of 10,764), unweighted, dependent on censoring assumptions, and distinct from all-cohort identification bounds. The 19,310-person bounds are not presented as a pooled Kaplan–Meier rate or sampling confidence interval. Month-12 event convention and unresolved exact anniversary ordering in bounds are separately explained."
+    },
+    {
+      "topic": "Death-date source interpretation",
+      "result": "PASS",
+      "detail": "Interview death dates, actual living contacts, NDI quarters/years and report-date upper bounds are distinguished. KNOWNDECEASEDSOURCE 3 is not treated as an actual death date or proof of survival until its reporting month. Imputed source-4 times are not event dates. Source conflicts and unresolved deaths remain explicit."
+    },
+    {
+      "topic": "Cohort agreement and supporting targets",
+      "result": "PASS",
+      "detail": "Common positive P3 direction in the three primary cohorts is qualified by precision. SHARE is restricted to documented survivors and cannot validate mortality. KLoSA assistance/dependence is more restrictive and its main full-cell result remains inconclusive. Neither supporting cohort is claimed as an identical-target replication."
+    },
+    {
+      "topic": "Missingness and analytical uncertainty",
+      "result": "PASS",
+      "detail": "Corrected 20-imputation PMM, response weights, conditional model intervals, shared-person resampling and covariance-only design checks have distinct roles. Household/sampling-unit analyses do not claim national weighting, recovery of selection into physical testing, or a new design-based cross-item profile test."
+    },
+    {
+      "topic": "Prediction boundaries",
+      "result": "PASS",
+      "detail": "Small inconsistent added performance is not converted into a clinical risk score. Prediction preprocessing is training-only; paired held-out bootstrap intervals keep fitted training models and weights fixed and are not described as development or new-cohort uncertainty. The out-of-support planned horizon is acknowledged."
+    },
+    {
+      "topic": "Retaining the original scientific content",
+      "result": "PASS",
+      "detail": "All original clinical comparisons, three primary cohorts, supporting/auxiliary designs, five tasks, burden, null findings and prediction limitations remain represented. Introduction is identical to V5; discussion changes reorder and clarify the clinical interpretation while retaining the prior scientific caveats. The separate completed table audit establishes retention of numerical tables; no new numerical audit was substituted here."
+    },
+    {
+      "topic": "Pending household-FDR sentence",
+      "result": "PASS",
+      "detail": "The planned sentence correctly limits robustness: isolated-grip versus isolated-weight dressing remains supported under both corrections, whereas borderline P1 bathing and P3 good-health dressing no longer pass household-adjusted false-discovery control. It does not replace the original primary family or profile test."
+    },
+    {
+      "topic": "Pending HRS-dependent mortality sentence",
+      "result": "PASS",
+      "detail": "The planned sentence states that P1 mortality is clearest in HRS and uncertain on omitting HRS. It neither erases the pooled component finding nor claims formal cohort interaction from differences in significance."
+    }
+  ],
+  "required_changes": [],
+  "optional_precision_edit": {
+    "priority": "low; non-blocking",
+    "location": "08_reproducibility/integrate_v6_results.py, pending household-FDR sentence at line 50",
+    "current_phrase": "the borderline bathing comparison",
+    "suggested_phrase": "the bathing comparison between the isolated-decline groups",
+    "reason": "Naming P1 explicitly avoids a hurried reader interpreting this as all bathing comparisons; the P2/P3 bathing results are not the comparison meant here. The surrounding sentence already supplies the intended contrast, so this is a precision refinement rather than a semantic error."
+  },
+  "final_refresh_needed": [
+    "Bind this review to the final integrated content hashes and confirm both accepted sentences are present.",
+    "Confirm the final bootstrap completion/Monte Carlo wording is internally aligned after the final output is integrated.",
+    "Refresh the independent S14/S13 table audit against final JSON without overwriting the preserved draft evidence.",
+    "Review only final changed rendered pages against the existing visual baseline."
+  ],
+  "preserved_draft_table_audit": "05_quality/V6_TABLE_INTEGRATION_REVIEW_DRAFT_20261108.json"
+}

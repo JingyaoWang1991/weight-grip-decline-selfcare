@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "created_utc": "2026-11-08T05:21:18.633920+00:00",
+  "reviewer": "root",
+  "documents": [
+    {
+      "file": "Supplementary_material.docx",
+      "docx_sha256": "164f33f3834ac414a04b5bb5331c93e3fa1efb302afcfe20a8ec2796143041a9",
+      "page_reviews": [
+        {
+          "page": 26,
+          "png_sha256": "4afb79e043158e5e610579a6fdb2b29f941fce92c80499bae854148c2d415d06",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 27,
+          "png_sha256": "83cc77c4f6d0f6bc45b981fbe03d2366f2fe021ee766a478730add11fc0aa832",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 28,
+          "png_sha256": "3bc06b67eff5e2ce762a4abed5001fbc408da65cb1dfd8c3d64333a7d8c41ef5",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 29,
+          "png_sha256": "de97b4e5f21a131521de5783a4aa82a9b75990482b6d0642f7e7c9f4f37a914c",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 30,
+          "png_sha256": "56537dcd02c7d2a044ee2fbadaae8be57713facb1ede93397bd91180611859e4",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 31,
+          "png_sha256": "d0795d26422b28ea83c33e9e65314d79182e01cfd8f662b6d6a10a3e770777d7",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 32,
+          "png_sha256": "f9e369aa7f3a90a0242e9265bde6311ddd5502251539cb90231eb5fad4e3e5aa",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 33,
+          "png_sha256": "5d941c99ab0693491ebf8c20cf94e04fba39f9678be578fa0e9eb418d9c3e6fb",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 34,
+          "png_sha256": "c428af64df588254427c71e55717ca15338ca32de5e0ec71e246a26c2236d218",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 35,
+          "png_sha256": "9955bfb4811414e32c3b74c1c7e99c276da23d5b96dfae7ec9c94f6238dcf9e7",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 36,
+          "png_sha256": "d043a04ead6dcb04a8c95351d7656d7b76ecca3750127b625e0f12bffaa9cc93",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 37,
+          "png_sha256": "100aae1d6f0ab92516a788174de9437f52fb1106b92a710f48b4c29e0ed28281",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 38,
+          "png_sha256": "339bea44a69ceedd618af60851f994a609e3f600260192dc6d2a7deaedd4e2cc",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 39,
+          "png_sha256": "d49317c93339b7771b3dc49458f3a6a89633daa8b7b4e3a9d85785aa9ab09fa8",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 40,
+          "png_sha256": "8f749606bb87c9c5bfe6a64fd8d72e2272d3bdd2bb11028f7f4485fb752fa41e",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 41,
+          "png_sha256": "8ebad8e3024bbbcefea1c044ab4dc580d0544fc69c62165e2bc1c9bf658508c5",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 42,
+          "png_sha256": "98128734720c449cd959a1b42a58426b309ac8d116f6abfda84fe2b1d82b1c68",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 43,
+          "png_sha256": "e1ece32e0805c967aecea00c94a0f847c74f438a5494c792146de5e3c487b436",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 44,
+          "png_sha256": "7b2ca145dafa8d7ade8aa002af6d05607ce784cc0b63e5d4adc34e9cbcda532b",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        },
+        {
+          "page": 45,
+          "png_sha256": "ffaca50c2f06b4ea44115797ac4817d0c946bf5f38e0beb0bd7f827dfed6ea5d",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Direct full-size final-page inspection: legible table columns and repeated headers; intact notes and page boundaries; no clipping, overlaps, or missing content."
+        }
+      ]
+    }
+  ]
+}

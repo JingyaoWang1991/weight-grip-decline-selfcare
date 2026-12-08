@@ -1,0 +1,12 @@
+family,fit_count,converged,fallback,evidence
+main,20,20,0,main_diagnostics.json
+source_and_leaveout,120,120,0,sources_diagnostics.json
+core_sensitivities,201,201,0,sensitivity_diagnostics.json
+support_overall_and_additive_sensitivity,60,60,0,support_overall_diagnostics.json
+measurement_sensitivities,140,140,0,measurement_sensitivity_diagnostics.json
+KLoSA_alternatives,40,40,0,klosa_alternatives_diagnostics.json
+MNAR_seed_and_fractional_scenarios,100,100,0,mnar_fit_diagnostics.json
+continuous_splines,40,40,0,../05_quality/spline_checks.json
+core_prediction,54,54,0,prediction/prediction_parameters.json
+annualized_prediction,6,6,0,prediction/prediction_interval_parameters.json
+joint_full_procedure_bootstrap,4200,4200,0,joint_bootstrap/full/summary.json

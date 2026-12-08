@@ -1,0 +1,6 @@
+source,item,n,alive_no,alive_yes,deaths,unknown,known
+KLOSA,bathing,7291,6622,146,97,426,6865
+KLOSA,dressing,7291,6674,94,97,426,6865
+KLOSA,eating,7291,6688,80,97,426,6865
+KLOSA,transferring,7291,6664,104,97,426,6865
+KLOSA,toileting,7291,6677,91,97,426,6865

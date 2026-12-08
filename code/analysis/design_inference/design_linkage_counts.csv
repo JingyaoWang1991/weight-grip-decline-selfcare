@@ -1,0 +1,4 @@
+cohort,eligible_n,linked_n,household_missing_n,households,household_max_size,households_with_multiple_eligible_people,stratum_missing_n,strata,psu_missing_n,nested_psus,households_spanning_multiple_psus,candidate_strata_unique,stratified_covariance_applicable,psus_per_stratum_min,psus_per_stratum_max,singleton_strata,complete_eligible_design_df,raw_household_missing_n,harmonized_raw_household_mismatch_n,unused_candidate_strata_note
+CHARLS,5353,5353,0,3953,2,1400,5353,0,0,436,0,0,False,,,,,,,
+HRS,10764,10764,0,8233,4,2499,0,56,0,112,0,56,True,2.0,2.0,0.0,56.0,,,
+ELSA,3193,3193,0,2526,2,667,0,0,3193,0,0,2526,False,,,,,0.0,0.0,"Raw r4strat labels have2526unique values, but r4clust is missing; these are not asserted as2526usable design strata and are not used for covariance."

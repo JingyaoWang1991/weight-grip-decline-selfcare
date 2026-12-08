@@ -1,0 +1,170 @@
+{
+  "status": "PASS",
+  "review_scope": "Final Supplementary_material.docx pages 46-67, each directly inspected using the original full-resolution page PNG. No manuscript or layout edits were made. Other page ranges are reviewed separately by the parent and statistics agents.",
+  "reviewed_page_count": 22,
+  "reviewed_at": "2026-11-08T13:24:31.801017+08:00",
+  "documents": [
+    {
+      "file": "Supplementary_material.docx",
+      "docx_sha256": "164f33f3834ac414a04b5bb5331c93e3fa1efb302afcfe20a8ec2796143041a9",
+      "render_directory": "<project>/analysis\\P06-weight-grip-paper\\v6_submission_strengthening\\05_quality\\render_Supplementary_material",
+      "page_reviews": [
+        {
+          "page": 46,
+          "png_sha256": "802ced6b53f091e00265a06735ee8baf7000310588caff3fe181daed56b91882",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S10B continuation has repeated headers and complete ELSA model rows, metrics, and explanatory note."
+        },
+        {
+          "page": 47,
+          "png_sha256": "6c390a10333d6252191626818f321cca8ca3fbf10015c44861bba3c04c96f1f9",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S10C contains all 12 contrast rows with legible intervals and valid-draw counts; the fixed-training bootstrap note is complete."
+        },
+        {
+          "page": 48,
+          "png_sha256": "9610dbe6e0dd8216860b4123f2ef686543b7f2e05dfbc6add09d05b6c0c4ef35",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S10D contains all 10 rows and its full comparability note; model labels and numeric columns are legible."
+        },
+        {
+          "page": 49,
+          "png_sha256": "a43876d32f9b67205f25a7856a305346f7cb49217fac67452391a506dc832ea7",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S11A contains 14 auxiliary-design rows with readable source labels and all three explanatory notes on the page."
+        },
+        {
+          "page": 50,
+          "png_sha256": "7ca71e66e8ed8b9751224e96d69a8c90cdf98f4a2fea414bca322ae364830849",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S11B contains all 16 HRS mortality rows; hazard ratios, intervals, P values, and conditional-risk-set note are complete."
+        },
+        {
+          "page": 51,
+          "png_sha256": "cd021b63aaba7ccace92e12041d597c1d60d0058a8057d302a7373e266baa38b",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S11C contains five risk-set and proportional-hazards diagnostic rows with a complete explanatory note."
+        },
+        {
+          "page": 52,
+          "png_sha256": "2cd27cc677d84e34fe82e04ddc601dd63081f98cc36edbacdb0bd658595062ca",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S12 first page has readable three-column text with no clipped rows or overlapping labels."
+        },
+        {
+          "page": 53,
+          "png_sha256": "e67c86265e550adef9b19da8c45a0a6656b2b6523fabfe531a23130bbbe4dccd",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S12 continuation repeats headers; the 1000/1000 completed-bootstrap row and other long implementation rows fit correctly."
+        },
+        {
+          "page": 54,
+          "png_sha256": "66ec626c4a212be0cf6250e7566c45eacd0dc559cd1f64ef2483aefd17396af0",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S12 continuation repeats headers; death-boundary, repeated-landmark, survey, extended-adjustment, and auxiliary limitations are complete."
+        },
+        {
+          "page": 55,
+          "png_sha256": "247cf350fb98e653c800d6b87e3ceb4a836811321ba2d2ee42493430b75cf134",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S12 final continuation contains the two V6 additions and complete crosswalk note; there is no isolated footnote."
+        },
+        {
+          "page": 56,
+          "png_sha256": "e273b16744666afda78ec887977e6a0013ef3aa222ab636e4742cc7b93193191",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S13A contains four HRS timing scenarios and all three notes; the full cohort, KM subset, exclusions, censoring, and risk-set figures are legible and distinguished."
+        },
+        {
+          "page": 57,
+          "png_sha256": "533213ca5d1a4d85b869a22892b8f69de682fecd80c96f95d4943d36791712ba",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S13B contains all five identification-bound rows and both notes, distinguishing bounds from confidence intervals and explaining quarterly and uncertain timing."
+        },
+        {
+          "page": 58,
+          "png_sha256": "0b0e5208a159e732f44e110515d4aeeb1d4f4221a307fbef51cd0c8849855480",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S14A first page has legible compact padding and all columns fit, including additional cluster-adjusted intervals."
+        },
+        {
+          "page": 59,
+          "png_sha256": "e07567e5ac595f598269da6dc0543e3b43778d5a4f72346d37a5fa54318bfae4",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S14A continuation repeats headers and retains all three notes on the page; the earlier orphan-note issue is resolved."
+        },
+        {
+          "page": 60,
+          "png_sha256": "fed6c745c8575cac407e215ca4d2052614ff2cb0c234ba1c7e1bfb0f449977ab",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S14B first page has readable BH q and Holm P columns, including the boundary value 0.0504; burden rows are clearly outside the item-testing family."
+        },
+        {
+          "page": 61,
+          "png_sha256": "e2fec70a5a1667cdc1f7c257c31bcec015acd0e2fd7f4267f0c1d1d5043e5a1a",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S14B final two burden rows and all three specific notes are complete; the household-only and original-design distinctions are clear."
+        },
+        {
+          "page": 62,
+          "png_sha256": "4b81edc96c4d1ee9b63ae734cba1a83766efcac7032ec6ec2f4d3f5b219fd17d",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S14C first page contains 19 complete rows with readable source/country/task labels and confidence intervals."
+        },
+        {
+          "page": 63,
+          "png_sha256": "ea26ae09fe1a865f52e0d0bb85f94298d6d239145b63a0d35985e73d9a86512c",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S14C continuation contains 20 rows with repeated headers, readable source transitions, and complete availability labels."
+        },
+        {
+          "page": 64,
+          "png_sha256": "bd8ea672b90974b09649ad8b531524d3c15d01f13d461177cb49599049f0044d",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Table S14C final six ELSA rows and all four notes fit, including the source-model versus pooled-model distinction."
+        },
+        {
+          "page": 65,
+          "png_sha256": "16c93b2e530b736759103b4efe2b805d0cd082288ca4f0251aaf6c8694cd3c9d",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Supplementary references S1-S19 have readable hanging indents and wrapping; there are no clipped or incomplete entries."
+        },
+        {
+          "page": 66,
+          "png_sha256": "f5d6268aba82071ca0cd677f5e6c2cb3e62e0d679d7960ac7f0283e103ca3ac2",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "References S20-S23 and legends S1-S4 are complete. Figure 1 remains a nonbreaking reference, and denominator, target, and model definitions remain readable."
+        },
+        {
+          "page": 67,
+          "png_sha256": "2f90964f6550ece95008baa778e779e84ee7c31be5415523eed1c0892937ac64",
+          "status": "PASS",
+          "directly_viewed": true,
+          "observation": "Legends S5-S9 are complete and unclipped. S6 describes four valid sensitivity branches; S7 distinguishes 1000 resamples with three imputations from the original 20-imputation estimates; S8 specifies fixed training and held-out resampling; S9 concerns changes rather than absolute levels."
+        }
+      ]
+    }
+  ],
+  "issues": []
+}

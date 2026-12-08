@@ -1,0 +1,17 @@
+# Reference environment: the exact versions used to build the published figures
+matplotlib==3.11.2
+numpy==2.5.4
+pandas==3.1.0
+Pillow==13.0.0
+
+# Used by the model-fitting modules under code/analysis/
+scipy
+statsmodels
+pyarrow
+lifelines
+duckdb
+pyreadstat
+
+# Used by the document builders under code/documents/
+python-docx
+pypdf

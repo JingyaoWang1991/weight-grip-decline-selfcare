@@ -1,0 +1,17 @@
+{
+  "checked_on": "2026-11-07",
+  "official_guideline_url": "https://onlinelibrary.wiley.com/page/journal/1353921906009/homepage/forauthors.html",
+  "official_guideline_directly_read": true,
+  "official_preferred_palette_specified": false,
+  "official_colour_requirements": ["RGB, 8 bits per channel", "Use redundant visual encodings beyond colour", "Figure lettering contrast ratio at least 4.5:1"],
+  "full_text_xml_articles_verified": 10,
+  "actual_representative_figures_visually_inspected": 0,
+  "palette_frequency_or_preference_claim_made": false,
+  "access_limitations": [
+    "PMC image CDN returned cache miss or inaccessible through web tool.",
+    "Some PMC article pages exposed reCAPTCHA; no CAPTCHA was solved or bypassed.",
+    "Public PDF and Europe PMC image links did not render through web tool.",
+    "Computer Use ended because it could not determine the current Windows browser URL reliably enough to enforce policy; all UI work stopped and a completion summary was issued."
+  ],
+  "interpretation": "The official rules and XML-based main-display counts remain verified. No colours were inferred from captions or publication branding. Project palette advice is an editorial recommendation, not a claimed journal preference."
+}

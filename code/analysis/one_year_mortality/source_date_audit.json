@@ -1,0 +1,315 @@
+{
+  "HRS": {
+    "eligible_n": 10764,
+    "roster_path": "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\04_analytic_data\\HRS_first.parquet",
+    "roster_sha256": "4d55d7e63ba02e7311d9c163d56dd0cb6edbb0531db529d93e16e2f5a65a4099",
+    "covariate_completeness_restriction": false,
+    "source_reviews": [
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:A confirmed alive",
+        "matched_valid_date_n": 4529,
+        "extended_last_alive_n": 0
+      },
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:B confirmed alive",
+        "matched_valid_date_n": 505,
+        "extended_last_alive_n": 0
+      },
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:C confirmed alive",
+        "matched_valid_date_n": 4386,
+        "extended_last_alive_n": 0
+      },
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:D confirmed alive",
+        "matched_valid_date_n": 505,
+        "extended_last_alive_n": 0
+      },
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:E confirmed alive",
+        "matched_valid_date_n": 4410,
+        "extended_last_alive_n": 0
+      },
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:F confirmed alive",
+        "matched_valid_date_n": 6929,
+        "extended_last_alive_n": 0
+      },
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:G confirmed alive",
+        "matched_valid_date_n": 6949,
+        "extended_last_alive_n": 0
+      },
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:H confirmed alive",
+        "matched_valid_date_n": 7075,
+        "extended_last_alive_n": 0
+      },
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:J confirmed alive",
+        "matched_valid_date_n": 8694,
+        "extended_last_alive_n": 0
+      },
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:K confirmed alive",
+        "matched_valid_date_n": 8735,
+        "extended_last_alive_n": 0
+      },
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:L confirmed alive",
+        "matched_valid_date_n": 8849,
+        "extended_last_alive_n": 0
+      },
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:M confirmed alive",
+        "matched_valid_date_n": 10602,
+        "extended_last_alive_n": 0
+      },
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:N confirmed alive",
+        "matched_valid_date_n": 10499,
+        "extended_last_alive_n": 3302
+      },
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:O confirmed alive",
+        "matched_valid_date_n": 9967,
+        "extended_last_alive_n": 6163
+      },
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:P confirmed alive",
+        "matched_valid_date_n": 9133,
+        "extended_last_alive_n": 6685
+      },
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:Q confirmed alive",
+        "matched_valid_date_n": 7906,
+        "extended_last_alive_n": 6797
+      },
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:R confirmed alive",
+        "matched_valid_date_n": 7070,
+        "extended_last_alive_n": 7070
+      },
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:S confirmed alive",
+        "matched_valid_date_n": 5894,
+        "extended_last_alive_n": 5894
+      },
+      {
+        "label": "hrs_2022_tracker_trk2022tr_r:LASTALIVE excluding imputed source 4",
+        "matched_valid_date_n": 10764,
+        "extended_last_alive_n": 1218
+      }
+    ],
+    "tracker_lastalive_source_counts": {
+      "1": 9545,
+      "3": 1036,
+      "2": 183
+    },
+    "tracker_release_values": {
+      "1": 10764
+    },
+    "known_deceased_source_counts": {
+      "<NA>": 7663,
+      "1": 2683,
+      "3": 195,
+      "4": 166,
+      "2": 57
+    },
+    "ndi_audit": {
+      "valid_ndi_year_n": 3338,
+      "valid_ndi_year_quarter_n": 3042,
+      "ndi_year_only_n": 296,
+      "ndi_quarter_without_interview_death_year_n": 572,
+      "ndi_year_without_interview_death_year_n": 634,
+      "ndi_quarter_disagrees_with_interview_month_n": 83,
+      "ndi_precedes_confirmed_living_month_n": 19,
+      "ndi_precedes_landmark_n": 0,
+      "ndi_before_frozen_living_target_interview_n": 0,
+      "ndi_definitely_before_one_year_but_interview_month_after_n": 4,
+      "interpretation": "NMONTH is a calendar quarter (1-4), not a month. No NDI date replaces a frozen main-analysis outcome."
+    },
+    "long_term_survival_usable_old_n": 10662,
+    "dated_or_interval_death_n": 2740,
+    "death_date_precision_counts": {
+      "unavailable": 8024,
+      "recorded_month": 2718,
+      "year_or_season_interval": 22
+    },
+    "new_death_calendar_conflicts": 0,
+    "confirmed_death_missing_usable_date_n": 652,
+    "last_alive_beyond_12_months_n": 10313
+  },
+  "CHARLS": {
+    "eligible_n": 5353,
+    "roster_path": "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\04_analytic_data\\CHARLS_first.parquet",
+    "roster_sha256": "92ff50bb487492fb3ed39a0e266f8106029cfb6839cb565056d28a91d2b58d71",
+    "covariate_completeness_restriction": false,
+    "source_reviews": [
+      {
+        "label": "wharm_hcharlsddatadta:wave1 completed interview",
+        "matched_valid_date_n": 4996,
+        "extended_last_alive_n": 0
+      },
+      {
+        "label": "wharm_hcharlsddatadta:wave2 completed interview",
+        "matched_valid_date_n": 5353,
+        "extended_last_alive_n": 0
+      },
+      {
+        "label": "wharm_hcharlsddatadta:wave3 completed interview",
+        "matched_valid_date_n": 5103,
+        "extended_last_alive_n": 3415
+      },
+      {
+        "label": "wharm_hcharlsddatadta:wave4 completed interview",
+        "matched_valid_date_n": 4654,
+        "extended_last_alive_n": 4654
+      },
+      {
+        "table": "w2013_exitinterviewdta",
+        "raw_rows": 431,
+        "matched_eligible_rows": 0,
+        "valid_death_year_n": 0,
+        "valid_death_month_n": 0,
+        "valid_death_day_n": 0,
+        "death_year_counts": {}
+      },
+      {
+        "table": "w2020_exitmoduledta",
+        "raw_rows": 770,
+        "matched_eligible_rows": 274,
+        "valid_death_year_n": 33,
+        "valid_death_month_n": 33,
+        "valid_death_day_n": 33,
+        "death_year_counts": {
+          "2019": 14,
+          "2018": 9,
+          "2020": 6,
+          "2015": 2,
+          "2016": 2
+        }
+      },
+      {
+        "label": "2020 dated sample record with died=0 and respondent health interview",
+        "matched_valid_date_n": 4352,
+        "extended_last_alive_n": 4352
+      }
+    ],
+    "dated_or_interval_death_n": 33,
+    "death_date_precision_counts": {
+      "unavailable": 5320,
+      "recorded_month": 33
+    },
+    "new_death_calendar_conflicts": 0,
+    "confirmed_death_missing_usable_date_n": 182,
+    "last_alive_beyond_12_months_n": 5091
+  },
+  "ELSA": {
+    "eligible_n": 3193,
+    "roster_path": "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\04_analytic_data\\ELSA_first.parquet",
+    "roster_sha256": "bd936832314cea4d67884fc294567b155e31ddd0bcdbedafb547f2b4d3233656",
+    "covariate_completeness_restriction": false,
+    "source_reviews": [
+      {
+        "label": "harmonized__h_elsa_g3:wave1 completed interview",
+        "matched_valid_date_n": 3193,
+        "extended_last_alive_n": 0
+      },
+      {
+        "label": "harmonized__h_elsa_g3:wave2 completed interview",
+        "matched_valid_date_n": 3193,
+        "extended_last_alive_n": 0
+      },
+      {
+        "label": "harmonized__h_elsa_g3:wave3 completed interview",
+        "matched_valid_date_n": 3112,
+        "extended_last_alive_n": 0
+      },
+      {
+        "label": "harmonized__h_elsa_g3:wave4 completed interview",
+        "matched_valid_date_n": 3193,
+        "extended_last_alive_n": 0
+      },
+      {
+        "label": "harmonized__h_elsa_g3:wave5 completed interview",
+        "matched_valid_date_n": 2926,
+        "extended_last_alive_n": 2926
+      },
+      {
+        "label": "harmonized__h_elsa_g3:wave6 completed interview",
+        "matched_valid_date_n": 2720,
+        "extended_last_alive_n": 2720
+      },
+      {
+        "label": "harmonized__h_elsa_g3:wave7 completed interview",
+        "matched_valid_date_n": 2442,
+        "extended_last_alive_n": 2442
+      },
+      {
+        "label": "harmonized__h_elsa_g3:wave8 completed interview",
+        "matched_valid_date_n": 2146,
+        "extended_last_alive_n": 2146
+      },
+      {
+        "label": "harmonized__h_elsa_g3:wave9 completed interview",
+        "matched_valid_date_n": 1880,
+        "extended_last_alive_n": 1880
+      },
+      {
+        "table": "wave_standard__h_elsa_eol_a2",
+        "matched_eligible_rows": 51,
+        "precision": "death year plus season; EOL interview date is not death date"
+      },
+      {
+        "table": "wave_standard__elsa_eol_w2_archive_v1",
+        "matched_eligible_rows": 0,
+        "precision": "year/season, not month"
+      },
+      {
+        "label": "wave_standard__elsa_eol_w2_archive_v1:deceased last ELSA interview",
+        "matched_valid_date_n": 0,
+        "extended_last_alive_n": 0
+      },
+      {
+        "table": "wave_standard__elsa_eol_w3_archive_v1",
+        "matched_eligible_rows": 0,
+        "precision": "year/season, not month"
+      },
+      {
+        "label": "wave_standard__elsa_eol_w3_archive_v1:deceased last ELSA interview",
+        "matched_valid_date_n": 0,
+        "extended_last_alive_n": 0
+      },
+      {
+        "table": "wave_standard__elsa_eol_w4_archive_v1",
+        "matched_eligible_rows": 0,
+        "precision": "year/season, not month"
+      },
+      {
+        "label": "wave_standard__elsa_eol_w4_archive_v1:deceased last ELSA interview",
+        "matched_valid_date_n": 0,
+        "extended_last_alive_n": 0
+      },
+      {
+        "table": "wave_standard__elsa_endoflife_w6archive",
+        "matched_eligible_rows": 51,
+        "precision": "year/season, not month"
+      },
+      {
+        "label": "wave_standard__elsa_endoflife_w6archive:deceased last ELSA interview",
+        "matched_valid_date_n": 51,
+        "extended_last_alive_n": 39
+      }
+    ],
+    "dated_or_interval_death_n": 51,
+    "death_date_precision_counts": {
+      "unavailable": 3142,
+      "year_or_season_interval": 37,
+      "single_month_constrained_by_living_record": 14
+    },
+    "new_death_calendar_conflicts": 0,
+    "confirmed_death_missing_usable_date_n": 48,
+    "last_alive_beyond_12_months_n": 2990
+  }
+}

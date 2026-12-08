@@ -1,0 +1,38 @@
+[
+  {
+    "id": "BarnardRubin1999SmallSample",
+    "title": "Miscellanea. Small-sample degrees of freedom with multiple imputation",
+    "authors_short": "Barnard J, Rubin DB",
+    "year": 1999,
+    "journal": "Biometrika",
+    "journal_abbreviation": "Biometrika",
+    "volume": "86",
+    "issue": "4",
+    "pages": "948-955",
+    "doi": "10.1093/biomet/86.4.948",
+    "source_url": "https://academic.oup.com/biomet/article-abstract/86/4/948/276263",
+    "verified_on": "2026-11-08",
+    "verification": "Oxford Academic publisher article record; authors, title, year, volume, issue, pages and DOI checked",
+    "formatted_vancouver": "Barnard J, Rubin DB. Small-sample degrees of freedom with multiple imputation. Biometrika. 1999;86(4):948-955. doi:10.1093/biomet/86.4.948.",
+    "supporting_claim": "Finite-complete-data degrees of freedom for pooling multiple-imputation inference",
+    "recommended_placement": "supplementary_methods"
+  },
+  {
+    "id": "KaplanMeier1958",
+    "title": "Nonparametric Estimation from Incomplete Observations",
+    "authors_short": "Kaplan EL, Meier P",
+    "year": 1958,
+    "journal": "Journal of the American Statistical Association",
+    "journal_abbreviation": "J Am Stat Assoc",
+    "volume": "53",
+    "issue": "282",
+    "pages": "457-481",
+    "doi": "10.1080/01621459.1958.10501452",
+    "source_url": "https://www.tandfonline.com/doi/abs/10.1080/01621459.1958.10501452",
+    "verified_on": "2026-11-08",
+    "verification": "Taylor & Francis publisher-indexed article metadata checked for authors, title, volume, issue, pages and DOI; original publication June 1958, not the later online date",
+    "formatted_vancouver": "Kaplan EL, Meier P. Nonparametric estimation from incomplete observations. J Am Stat Assoc. 1958;53(282):457-481. doi:10.1080/01621459.1958.10501452.",
+    "supporting_claim": "Product-limit survival estimation from right-censored observations",
+    "recommended_placement": "supplementary_methods"
+  }
+]

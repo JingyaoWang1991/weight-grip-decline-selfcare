@@ -1,0 +1,36 @@
+{
+  "allowed_files": [
+    "CHARLS_catalog.json",
+    "CHARLS_mortality_variable_search.csv",
+    "ELSA_catalog.json",
+    "ELSA_mortality_variable_search.json",
+    "HRS_KM_event_risk_sets.csv",
+    "HRS_Tracker_death_labels.json",
+    "HRS_catalog.json",
+    "HRS_field_report_upper_bound_audit.json",
+    "HRS_one_year_KM_estimates.csv",
+    "HRS_one_year_denominator_flow.csv",
+    "HRS_raw_exit_reconciliation.json",
+    "HRS_raw_exit_table_coverage.csv",
+    "ONE_YEAR_ABSTRACT_SENTENCE_EN.txt",
+    "ONE_YEAR_METHODS_EN.txt",
+    "ONE_YEAR_RESULTS_EN.txt",
+    "VALIDATION.json",
+    "analyse_one_year_mortality.py",
+    "audit_hrs_exit_reconciliation.py",
+    "audit_source_metadata.py",
+    "build_mortality_report.py",
+    "extract_one_year_sources.py",
+    "one_year_identification_bounds.csv",
+    "source_date_audit.json",
+    "source_documentation.json",
+    "source_queries.json",
+    "source_variable_definitions.json",
+    "supplement_tables.json"
+  ],
+  "excluded_directories": [
+    "private"
+  ],
+  "individual_records_in_allowed_files": false,
+  "description": "Only aggregate estimates, source metadata, scripts and explanatory text. Never recursively include the private directory."
+}

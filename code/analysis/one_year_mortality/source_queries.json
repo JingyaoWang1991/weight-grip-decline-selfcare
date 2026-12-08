@@ -1,0 +1,82 @@
+[
+  {
+    "cohort": "HRS",
+    "sql": "DESCRIBE \"hrs_2022_tracker_trk2022tr_r\""
+  },
+  {
+    "cohort": "HRS",
+    "sql": "SELECT \"HHID\",\"PN\",\"EXDEATHYR\",\"EXDEATHMO\",\"EXDODSOURCE\",\"LASTALIVEYR\",\"LASTALIVEMO\",\"LASTALIVESOURCE\",\"KNOWNDECEASEDYR\",\"KNOWNDECEASEDMO\",\"KNOWNDECEASEDSOURCE\",\"NYEAR\",\"NMONTH\",\"NSCORE\",\"VERSION\",\"AALIVE\",\"AIWYEAR\",\"AIWMONTH\",\"BALIVE\",\"BIWYEAR\",\"BIWMONTH\",\"CALIVE\",\"CIWYEAR\",\"CIWMONTH\",\"DALIVE\",\"DIWYEAR\",\"DIWMONTH\",\"EALIVE\",\"EIWYEAR\",\"EIWMONTH\",\"FALIVE\",\"FIWYEAR\",\"FIWMONTH\",\"GALIVE\",\"GIWYEAR\",\"GIWMONTH\",\"HALIVE\",\"HIWYEAR\",\"HIWMONTH\",\"JALIVE\",\"JIWYEAR\",\"JIWMONTH\",\"KALIVE\",\"KIWYEAR\",\"KIWMONTH\",\"LALIVE\",\"LIWYEAR\",\"LIWMONTH\",\"MALIVE\",\"MIWYEAR\",\"MIWMONTH\",\"NALIVE\",\"NIWYEAR\",\"NIWMONTH\",\"OALIVE\",\"OIWYEAR\",\"OIWMONTH\",\"PALIVE\",\"PIWYEAR\",\"PIWMONTH\",\"QALIVE\",\"QIWYEAR\",\"QIWMONTH\",\"RALIVE\",\"RIWYEAR\",\"RIWMONTH\",\"SALIVE\",\"SIWYEAR\",\"SIWMONTH\" FROM hrs_2022_tracker_trk2022tr_r"
+  },
+  {
+    "cohort": "CHARLS",
+    "sql": "SELECT \"ID\",\"radyear\",\"radmonth\",\"r1iwy\",\"r1iwm\",\"r1iwstat\",\"r2iwy\",\"r2iwm\",\"r2iwstat\",\"r3iwy\",\"r3iwm\",\"r3iwstat\",\"r4iwy\",\"r4iwm\",\"r4iwstat\" FROM wharm_hcharlsddatadta"
+  },
+  {
+    "cohort": "CHARLS",
+    "sql": "DESCRIBE \"w2013_exitinterviewdta\""
+  },
+  {
+    "cohort": "CHARLS",
+    "sql": "SELECT \"ID\",\"exb001_1\",\"exb001_2\" FROM w2013_exitinterviewdta"
+  },
+  {
+    "cohort": "CHARLS",
+    "sql": "DESCRIBE \"w2020_exitmoduledta\""
+  },
+  {
+    "cohort": "CHARLS",
+    "sql": "SELECT \"ID\",\"exb001_1\",\"exb001_2\",\"exb001_3\" FROM w2020_exitmoduledta"
+  },
+  {
+    "cohort": "CHARLS",
+    "sql": "SELECT cast(ID as varchar) id,died,iyear,imonth FROM w2020_sampleinfordta"
+  },
+  {
+    "cohort": "CHARLS",
+    "sql": "SELECT DISTINCT cast(ID as varchar) id FROM w2020_healthstatusandfunctioningdta"
+  },
+  {
+    "cohort": "ELSA",
+    "sql": "DESCRIBE \"harmonized__h_elsa_g3\""
+  },
+  {
+    "cohort": "ELSA",
+    "sql": "SELECT \"idauniq\",\"radyear\",\"r1iwindy\",\"r1iwindm\",\"r1iwstat\",\"r2iwindy\",\"r2iwindm\",\"r2iwstat\",\"r3iwindy\",\"r3iwindm\",\"r3iwstat\",\"r4iwindy\",\"r4iwindm\",\"r4iwstat\",\"r5iwindy\",\"r5iwindm\",\"r5iwstat\",\"r6iwindy\",\"r6iwindm\",\"r6iwstat\",\"r7iwindy\",\"r7iwindm\",\"r7iwstat\",\"r8iwindy\",\"r8iwindm\",\"r8iwstat\",\"r9iwindy\",\"r9iwindm\",\"r9iwstat\" FROM harmonized__h_elsa_g3"
+  },
+  {
+    "cohort": "ELSA",
+    "sql": "SELECT idauniq,raxyear,raxseason,raxt,raxtiwy,raxtiwm FROM wave_standard__h_elsa_eol_a2"
+  },
+  {
+    "cohort": "ELSA",
+    "sql": "DESCRIBE \"wave_standard__elsa_eol_w2_archive_v1\""
+  },
+  {
+    "cohort": "ELSA",
+    "sql": "SELECT \"idauniq\",\"EiDateY\",\"DVEiDateS\",\"EIDatLaMM\",\"EIDatLaYY\" FROM wave_standard__elsa_eol_w2_archive_v1"
+  },
+  {
+    "cohort": "ELSA",
+    "sql": "DESCRIBE \"wave_standard__elsa_eol_w3_archive_v1\""
+  },
+  {
+    "cohort": "ELSA",
+    "sql": "SELECT \"idauniq\",\"EiDateY\",\"EIDatLaMM\",\"EIDatLaYY\" FROM wave_standard__elsa_eol_w3_archive_v1"
+  },
+  {
+    "cohort": "ELSA",
+    "sql": "DESCRIBE \"wave_standard__elsa_eol_w4_archive_v1\""
+  },
+  {
+    "cohort": "ELSA",
+    "sql": "SELECT \"idauniq\",\"EiDateY\",\"DVEiDateS\",\"EIDatLaMM\",\"EIDatLaYY\" FROM wave_standard__elsa_eol_w4_archive_v1"
+  },
+  {
+    "cohort": "ELSA",
+    "sql": "DESCRIBE \"wave_standard__elsa_endoflife_w6archive\""
+  },
+  {
+    "cohort": "ELSA",
+    "sql": "SELECT \"idauniq\",\"EiDateY\",\"DVEiDateS\",\"EIDatLaMM\",\"EIDatLaYY\" FROM wave_standard__elsa_endoflife_w6archive"
+  }
+]

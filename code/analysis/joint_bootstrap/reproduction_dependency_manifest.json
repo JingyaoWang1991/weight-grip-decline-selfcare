@@ -1,0 +1,30 @@
+{
+  "code_dependencies": [
+    {
+      "path": "<project>/analysis\\P06-weight-grip-paper\\v6_submission_strengthening\\02_analysis\\bootstrap_strict_joint.py",
+      "sha256": "93f0630964fa6d22ff20b04b4259791fa827231c96dae0405812336218e15699"
+    },
+    {
+      "path": "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\item_models.py",
+      "sha256": "53f1674f1e900ffdf5b03a9b79cd56a884985ec7a977cf9980c0aee7ad281075"
+    },
+    {
+      "path": "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\06_results\\model_core.py",
+      "sha256": "240150d41e799f3292ccf1fa08b0c6ac130480a0ef21ccc8c2cf37cbbbe79d4a"
+    },
+    {
+      "path": "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\06_results\\bootstrap_primary_pipeline.py",
+      "sha256": "042d1a45d34c5e2818aa347470bb11c04709854517145717b3ba082a82125ce4"
+    }
+  ],
+  "python_packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "pyarrow": "26.0.0"
+  },
+  "requires_local_individual_data_not_to_release": [
+    "02_analysis/bootstrap_raw.parquet"
+  ],
+  "single_thread_requirement": "OPENBLAS_NUM_THREADS=OMP_NUM_THREADS=MKL_NUM_THREADS=1 before any NumPy import"
+}

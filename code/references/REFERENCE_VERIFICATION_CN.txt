@@ -1,0 +1,15 @@
+P06 v4参考文献核对说明（2026-11-07）
+
+verified_reference_library.json含48条真实文献/官方资料，所有声称的DOI均逐条向Crossref精确DOI查询；医学文献另向Europe PMC/PubMed核对题名、期刊、年份、卷页/电子文章号。公共查询响应保存在public_metadata_cache，可复核。reference_verification_failures.json为空。题名/作者/DOI与论述支持范围分别保存；“元数据核实”不等于每篇全文系统性评价。
+
+主要修正：Dent2018ICFSR正确DOI为10.1007/s12603-018-1139-9；McFadden2009标题去掉Crossref污染的“Table 1”；Katz1963保留完整题名；Holm1979以原文扫描及JSTOR稳定链接核实，不把无法Crossref验证的JSTOR式编号当DOI；KLoSA为未注明发表年的官方网站，year=null，访问日期2026-11-07，不冒充2026年论文。
+
+FORMATTED_REFERENCE_LIBRARY.txt使用统一Vancouver式编号稿所需正文，作者超过6人列前6位加et al.，包括DOI。JCSM目前初次投稿不强制固定参考格式，但坚持统一准确；文内按首次引用编号，主稿最终编号由组稿脚本生成，不沿用候选库顺序。Rubin1987按书籍格式；非DOI官方资料保留URL及访问日期。
+
+recommended_main_reference_ids.json列出40个候选，属于候选而非凑满配额；去掉FNIH和肿瘤人群背景文献可为38。预测规范等方法性引用主要放补充材料，避免分散临床正文。研究伦理文献应与作者确认的声明一致，不能据引用替作者声称已满足伦理/数据许可要求。
+
+近期文献量基准：8篇2025–2026年JCSM原始研究的主参考文献逐篇从开放XML ref-list计数，均值40.125，中位数40，范围33–48。属于目的性样本，包含6篇与老年肌肉/功能/体型直接相关的观察研究及2篇肿瘤临床队列；不是期刊全部文章均值，也非随机抽样。官方原始研究上限40条应优先于已发表文章超出上限的例外。逐篇题名、DOI、URL、PMCID、年份、文章类型及计数方法见00_journal/recent_reference_count_benchmark.json/csv。
+
+关键已有研究不能隐瞒：Hamer2017已经使用ELSA相同早期体重/握力测量跨度研究死亡；McGrath2018已经在HRS逐ADL项目研究握力；Zhang2025已研究CHARLS基线自评/握力组合；Han2025已用ELSA/SHARE重复握力研究日常功能。本稿增量应是不同客观下降信号的直接比较、功能/死亡分解、自评良好中的绝对风险以及有共享个体协方差支持的探索性项目差异，不能写成首次联合体重握力/首次逐项目/完全独立队列重复验证。
+
+近期JCSM引用须与支持范围相符：Wang2020为综述可支持既有证据汇总，不能放入原始研究计数样本；Chien2025为肌肉特异性力量与体能变化；Ler2025为BMI和生物/功能衰老的双向联系；Candeloro2026为肌肉功能多维轨迹；GripInflammation2026为握力与炎症水平下的死亡关联。均不直接验证本稿阈值、自评交互或具体ADL机制。

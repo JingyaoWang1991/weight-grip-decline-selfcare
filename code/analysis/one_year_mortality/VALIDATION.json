@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "eligible_n": 19310,
+  "cohort_n": {
+    "CHARLS": 5353,
+    "HRS": 10764,
+    "ELSA": 3193
+  },
+  "unique_rosters": true,
+  "covariate_or_SRH_exclusion": false,
+  "boundary_unit_cases_passed": 10,
+  "manual_KM_and_Greenwood_CI_vs_lifelines_tolerance": 1e-12,
+  "all_eligible_assigned_to_bounds_categories": true,
+  "NDI_quarters_not_mislabeled_months": true,
+  "field_death_report_dates_are_upper_bounds_not_actual_events": true,
+  "field_report_upper_bound_audit": {
+    "source3_known_death_report_n": 195,
+    "identification_category_changes_n": 0,
+    "interpretation": "Known-deceased field-report date supplies an upper bound only; never an actual event date or survival lower bound."
+  },
+  "frozen_nextwave_outcomes_changed": false,
+  "individual_data_distribution": "private/ excluded from public allowlist",
+  "source_conflicts_disclosed": {
+    "valid_ndi_year_n": 3338,
+    "valid_ndi_year_quarter_n": 3042,
+    "ndi_year_only_n": 296,
+    "ndi_quarter_without_interview_death_year_n": 572,
+    "ndi_year_without_interview_death_year_n": 634,
+    "ndi_quarter_disagrees_with_interview_month_n": 83,
+    "ndi_precedes_confirmed_living_month_n": 19,
+    "ndi_precedes_landmark_n": 0,
+    "ndi_before_frozen_living_target_interview_n": 0,
+    "ndi_definitely_before_one_year_but_interview_month_after_n": 4,
+    "interpretation": "NMONTH is a calendar quarter (1-4), not a month. No NDI date replaces a frozen main-analysis outcome."
+  },
+  "input_sha256": {
+    "<project>/analysis\\P06-weight-grip-paper\\v6_submission_strengthening\\02_analysis\\one_year_mortality\\private\\CHARLS_one_year_linkage.parquet": "6d78d82a33b460061d14d0c6f78501b539ab4224195fd5c40d54305a1ff9b775",
+    "<project>/analysis\\P06-weight-grip-paper\\v6_submission_strengthening\\02_analysis\\one_year_mortality\\private\\ELSA_one_year_linkage.parquet": "08f49374a3354ccf29599b64bc9d413646dd5fe8f70ffac17a3864eec60bce67",
+    "<project>/analysis\\P06-weight-grip-paper\\v6_submission_strengthening\\02_analysis\\one_year_mortality\\private\\HRS_one_year_linkage.parquet": "97e2e2a0c99adb38d615e70f6896f6a0d8b97ff7ef1ab56737746aff9c99fb90"
+  }
+}

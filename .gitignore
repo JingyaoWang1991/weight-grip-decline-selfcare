@@ -1,0 +1,43 @@
+# --- Restricted source data: never publish ---
+# Harmonised cohort extracts and any participant-level file
+*.parquet
+*.dta
+*.sav
+*.sas7bdat
+*.rds
+*.feather
+private/
+**/private/**
+inputs/
+**/cohorts/**
+
+# --- Journal submission artifacts (not part of the code release) ---
+*.docx
+*_submission*.pdf
+Supporting_Information.pdf
+
+# --- Rendered / intermediate output ---
+rendered/
+preview/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pixi/
+.venv/
+venv/
+
+# --- Large or transient QA renders ---
+render_*/
+contact_*.png
+page-*.png
+source0*.png
+assembled*.png
+*.log
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+~$*

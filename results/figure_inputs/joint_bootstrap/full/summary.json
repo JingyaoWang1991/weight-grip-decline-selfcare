@@ -1,0 +1,10 @@
+{
+  "B_requested": 1000,
+  "B_success": 1000,
+  "B_failed": 0,
+  "outcome_fits": 21000,
+  "fallback": 0,
+  "median_seconds": 49.08607449999545,
+  "pilot": false,
+  "imputations_per_bootstrap": 3
+}

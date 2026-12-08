@@ -1,0 +1,8 @@
+{
+  "unique_clusters_CR1_with_declared_parameter_count": true,
+  "manual_household_meat": true,
+  "manual_stratum_centered_meat": true,
+  "singleton_rejected": true,
+  "finite_df_formula": true,
+  "infinite_complete_df_reproduces_original_Rubin": true
+}

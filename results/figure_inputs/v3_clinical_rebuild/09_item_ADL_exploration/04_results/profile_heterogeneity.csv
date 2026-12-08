@@ -1,0 +1,4 @@
+﻿contrast,chi_square,df,p,m,method,Holm3_p
+P1_grip_vs_weight,15.491933936524049,4,0.003782484190094768,20,shared-person cross-model score covariance plus Rubin; fixed target and fitted IPW,0.011347452570284303
+P2_dual_vs_weight,7.275398481331024,4,0.1220309167087026,20,shared-person cross-model score covariance plus Rubin; fixed target and fitted IPW,0.16722701320908706
+P3_good_dual_vs_stable,8.226836683306287,4,0.08361350660454353,20,shared-person cross-model score covariance plus Rubin; fixed target and fitted IPW,0.16722701320908706

@@ -1,0 +1,91 @@
+{
+  "cohort_order": [
+    "CHARLS",
+    "HRS",
+    "ELSA",
+    "SHARE",
+    "KLOSA",
+    "MHAS",
+    "CLHLS",
+    "NHANES"
+  ],
+  "cohort_labels": {
+    "CHARLS": "CHARLS (China)",
+    "HRS": "HRS (United States)",
+    "ELSA": "ELSA (England)",
+    "SHARE": "SHARE (13 European countries)",
+    "KLOSA": "KLoSA (South Korea)",
+    "MHAS": "MHAS (Mexico)",
+    "CLHLS": "CLHLS (China)",
+    "NHANES": "NHANES (United States)"
+  },
+  "cohort_colors": {
+    "CHARLS": "#D55E00",
+    "HRS": "#0072B2",
+    "ELSA": "#009E73",
+    "SHARE": "#9B59B6",
+    "KLOSA": "#E69F00",
+    "MHAS": "#00A6A6",
+    "CLHLS": "#D55E00",
+    "NHANES": "#0072B2"
+  },
+  "pooled_label": "Pooled (China, United States and England)",
+  "ink": "#172B3A",
+  "muted": "#52616B",
+  "grid": "#E7EDF1",
+  "paper": "#FFFFFF",
+  "endpoint_colors": {
+    "none": "#E6EDF2",
+    "one": "#00A1C6",
+    "multiple": "#0072B2",
+    "difficulty": "#0072B2",
+    "death": "#9B59B6",
+    "unknown": "#BDC8D1"
+  },
+  "group_colors": {
+    "Stable_preserved": "#667680",
+    "Loss_preserved": "#D55E00",
+    "Stable_decline": "#0072B2",
+    "Loss_decline": "#9B59B6",
+    "Gain_preserved": "#009E73",
+    "Gain_decline": "#E69F00"
+  },
+  "SHARE_countries": [
+    "Austria",
+    "Germany",
+    "Sweden",
+    "Netherlands",
+    "Spain",
+    "Italy",
+    "France",
+    "Denmark",
+    "Switzerland",
+    "Belgium",
+    "Czech Republic",
+    "Slovenia",
+    "Estonia"
+  ],
+  "SHARE_country_codes": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    23,
+    28,
+    34,
+    35
+  ],
+  "SHARE_official_mapping": "https://share-eric.eu/fileadmin/pdf_documentation/SHARE_release_guide_7-1-0.pdf (Table3, pages8-9)",
+  "font": "Arial",
+  "base_font_pt": 8,
+  "width_mm": 180,
+  "raster_dpi": 600,
+  "note": "V5 palette retained in V6; not a journal-prescribed palette. Country colours and order remain consistent; text is dark on white, with country colour carried by marks and rules. Outcome/exposure scales have distinct keys. Text on coloured cells uses an audited contrast ratio of at least 4.5:1.",
+  "minimum_font_pt": 8,
+  "panel_letter_case": "lowercase"
+}

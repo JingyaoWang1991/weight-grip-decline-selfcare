@@ -1,0 +1,4 @@
+contrast,B,df,chi_square,p,method,Holm3_p
+P1_grip_vs_weight,1000,4,15.480558867289831,0.003801584700721063,Original MI20 RD vector; full-procedure bootstrap covariance; approximate Wald chi-square sensitivity,0.011404754102163189
+P2_dual_vs_weight,1000,4,6.88865368639486,0.14189067290251153,Original MI20 RD vector; full-procedure bootstrap covariance; approximate Wald chi-square sensitivity,0.1647713921997693
+P3_good_dual_vs_stable,1000,4,8.263599808700405,0.08238569609988465,Original MI20 RD vector; full-procedure bootstrap covariance; approximate Wald chi-square sensitivity,0.1647713921997693

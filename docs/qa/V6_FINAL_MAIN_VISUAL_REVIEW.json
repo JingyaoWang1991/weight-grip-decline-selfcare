@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "reviewer": "v4_figures independent visual reviewer",
+  "reviewed_utc": "2026-11-08T05:19:12.251052+00:00",
+  "review_plan_sha256": "65d9781e988917665130fa23250892c69748d82b54a8d7b5117812f5321b11f7",
+  "documents": [
+    {
+      "file": "Manuscript.docx",
+      "docx_sha256": "ca3a248a6e19fb848d201a573bbe53bd8fe07a5b30e8d2a9d276db676d4951a1",
+      "page_reviews": [
+        {
+          "page": 6,
+          "png_sha256": "7f6e5ee685d67b8da48c07689bac922b17c45667413def529942b1067b9576bd",
+          "status": "PASS",
+          "observation": "Updated 1000-resample methods paragraph and robustness text are legible; no clipping, overlap or blank page."
+        },
+        {
+          "page": 9,
+          "png_sha256": "4bff362234b9570186e54614d5b9ba20d016572a938bd31f0d1de05a28459b58",
+          "status": "PASS",
+          "observation": "Updated bootstrap intervals and cluster-sensitivity results are readable and remain within page margins; paragraph continuation is clean."
+        },
+        {
+          "page": 10,
+          "png_sha256": "9b499dc3bfc556d980a20b441881dae7fd7003f2a2ea50e3cc7b1ee7c550f4fb",
+          "status": "PASS",
+          "observation": "Sensitivity paragraph continues correctly and Discussion starts with adequate spacing; no orphan heading or clipping."
+        },
+        {
+          "page": 11,
+          "png_sha256": "1ea5bed990fec8f03b8b56fc720a13b862a31a10431d8f37e0ea90598040017a",
+          "status": "PASS",
+          "observation": "Discussion text is legible, with consistent spacing and intact diacritics and citations; no clipping."
+        },
+        {
+          "page": 12,
+          "png_sha256": "c3a10dc9c4b2a591ebf032baffb7ea00c89f7672c4015c79f9c707513915e951",
+          "status": "PASS",
+          "observation": "Clinical interpretation and limitations remain legible, with clean paragraph continuation and margins."
+        },
+        {
+          "page": 13,
+          "png_sha256": "fc2a23af72db478a283c3f4c1933a784b982fc38e8529baa3600677f6e029a61",
+          "status": "PASS",
+          "observation": "Limitations, conclusion and declarations transition cleanly; no blank page, orphan heading or clipped text."
+        },
+        {
+          "page": 14,
+          "png_sha256": "78be7993888f8cba6342e61f0dfb5ece73d603b67fd152ed32de443f30579490",
+          "status": "PASS",
+          "observation": "Author declarations and disclosure fields are readable, with adequate spacing; intentional author placeholders remain."
+        },
+        {
+          "page": 15,
+          "png_sha256": "8b99bd084477af57ec5b228a21e1e475894cf9b6de1329de053b7874c214a5a0",
+          "status": "PASS",
+          "observation": "References begin on a new page; entries 1–14 are legible and complete, without text cut off at the footer."
+        },
+        {
+          "page": 16,
+          "png_sha256": "9f30b0b2d90664fc98b8c9ff3b90de00244c74347988c076405b69ef73fafbff",
+          "status": "PASS",
+          "observation": "References 15–30 are legible and complete, with consistent hanging layout and no clipping."
+        },
+        {
+          "page": 17,
+          "png_sha256": "b0d60319feae3c1db5dee3b9042450c41e5e452f18e907be9fc57bff0abb0909",
+          "status": "PASS",
+          "observation": "References 31–38 are complete and readable; end-of-section whitespace is intentional, not an empty page."
+        },
+        {
+          "page": 18,
+          "png_sha256": "75a4544695d84b734e0c2498c1a87618ae47d613196cefa506555c996f14b61d",
+          "status": "PASS",
+          "observation": "All four main figure legends fit on one page; lowercase panel references, country labels and complete final lines are readable without overlap."
+        }
+      ]
+    },
+    {
+      "file": "Title_page_and_declarations.docx",
+      "docx_sha256": "643f5933bd13b3b4dc1a2978b93dc0ea4fe329353c67355414429a65fbc830dd",
+      "page_reviews": [
+        {
+          "page": 1,
+          "png_sha256": "b17736306b3d62f7a66ac2f929fa6966693857b57978996932a799f4a1f4fe33",
+          "status": "PASS",
+          "observation": "Updated main-text word count is readable; title, metadata and intentional author fields fit with clear spacing and no clipping."
+        }
+      ]
+    }
+  ],
+  "open_findings": [],
+  "scope": "Only the 12 changed pages listed below were directly opened and inspected at full available resolution. Unchanged pages, including Cover letter and STROBE, are not claimed as newly reviewed; root carries them forward by exact full-page pixel hashes."
+}

@@ -1,0 +1,137 @@
+cohort,pattern,n
+CHARLS,None,3813
+CHARLS,Toileting,283
+CHARLS,Getting in/out of bed,73
+CHARLS,Bathing,61
+CHARLS,Getting in/out of bed + Toileting,55
+CHARLS,Dressing,47
+CHARLS,Bathing + Toileting,38
+CHARLS,Bathing + Dressing + Getting in/out of bed + Toileting,36
+CHARLS,Bathing + Dressing + Eating + Getting in/out of bed + Toileting,36
+CHARLS,Dressing + Toileting,33
+CHARLS,Bathing + Dressing + Toileting,21
+CHARLS,Dressing + Getting in/out of bed + Toileting,19
+CHARLS,Bathing + Getting in/out of bed + Toileting,17
+CHARLS,Bathing + Dressing,16
+CHARLS,Eating,11
+CHARLS,Bathing + Getting in/out of bed,11
+CHARLS,Bathing + Dressing + Getting in/out of bed,8
+CHARLS,Dressing + Getting in/out of bed,7
+CHARLS,Bathing + Eating,6
+CHARLS,Bathing + Dressing + Eating + Toileting,6
+CHARLS,Eating + Getting in/out of bed + Toileting,4
+CHARLS,Bathing + Eating + Getting in/out of bed + Toileting,4
+CHARLS,Bathing + Dressing + Eating + Getting in/out of bed,4
+CHARLS,Bathing + Dressing + Eating,3
+CHARLS,Eating + Toileting,2
+CHARLS,Dressing + Eating + Getting in/out of bed + Toileting,2
+CHARLS,Eating + Getting in/out of bed,1
+CHARLS,Dressing + Eating,1
+CHARLS,Dressing + Eating + Toileting,1
+CHARLS,Dressing + Eating + Getting in/out of bed,1
+CHARLS,Bathing + Eating + Toileting,1
+CHARLS,Bathing + Eating + Getting in/out of bed,1
+ELSA,None,2576
+ELSA,Dressing,104
+ELSA,Bathing,73
+ELSA,Bathing + Dressing,39
+ELSA,Bathing + Dressing + Getting in/out of bed,17
+ELSA,Getting in/out of bed,16
+ELSA,Dressing + Getting in/out of bed,11
+ELSA,Bathing + Dressing + Getting in/out of bed + Toileting,7
+ELSA,Toileting,6
+ELSA,Dressing + Toileting,6
+ELSA,Bathing + Getting in/out of bed,6
+ELSA,Eating,4
+ELSA,Dressing + Getting in/out of bed + Toileting,3
+ELSA,Dressing + Eating,3
+ELSA,Bathing + Toileting,3
+ELSA,Bathing + Dressing + Toileting,3
+ELSA,Bathing + Dressing + Eating,3
+ELSA,Bathing + Dressing + Eating + Getting in/out of bed + Toileting,3
+ELSA,Getting in/out of bed + Toileting,2
+ELSA,Bathing + Eating,1
+ELSA,Bathing + Dressing + Eating + Toileting,1
+ELSA,Bathing + Dressing + Eating + Getting in/out of bed,1
+HRS,None,8269
+HRS,Dressing,208
+HRS,Toileting,114
+HRS,Bathing,102
+HRS,Getting in/out of bed,95
+HRS,Eating,45
+HRS,Bathing + Dressing,44
+HRS,Dressing + Getting in/out of bed,36
+HRS,Bathing + Dressing + Eating + Getting in/out of bed + Toileting,31
+HRS,Dressing + Toileting,25
+HRS,Bathing + Dressing + Getting in/out of bed,21
+HRS,Bathing + Dressing + Getting in/out of bed + Toileting,16
+HRS,Bathing + Toileting,13
+HRS,Getting in/out of bed + Toileting,12
+HRS,Bathing + Eating,12
+HRS,Bathing + Dressing + Eating,12
+HRS,Bathing + Dressing + Toileting,11
+HRS,Dressing + Eating,10
+HRS,Bathing + Getting in/out of bed,10
+HRS,Dressing + Getting in/out of bed + Toileting,8
+HRS,Bathing + Dressing + Eating + Getting in/out of bed,8
+HRS,Dressing + Eating + Getting in/out of bed,6
+HRS,Bathing + Getting in/out of bed + Toileting,5
+HRS,Bathing + Dressing + Eating + Toileting,5
+HRS,Eating + Getting in/out of bed,1
+HRS,Eating + Getting in/out of bed + Toileting,1
+HRS,Dressing + Eating + Toileting,1
+HRS,Dressing + Eating + Getting in/out of bed + Toileting,1
+HRS,Bathing + Eating + Toileting,1
+HRS,Bathing + Eating + Getting in/out of bed,1
+HRS,Bathing + Eating + Getting in/out of bed + Toileting,1
+KLOSA,None,6603
+KLOSA,Bathing + Dressing + Eating + Getting in/out of bed + Toileting,65
+KLOSA,Bathing,37
+KLOSA,Bathing + Dressing,8
+KLOSA,Getting in/out of bed,6
+KLOSA,Bathing + Getting in/out of bed,6
+KLOSA,Bathing + Eating + Getting in/out of bed + Toileting,5
+KLOSA,Bathing + Dressing + Getting in/out of bed,5
+KLOSA,Bathing + Dressing + Getting in/out of bed + Toileting,5
+KLOSA,Dressing,4
+KLOSA,Bathing + Toileting,4
+KLOSA,Toileting,3
+KLOSA,Bathing + Getting in/out of bed + Toileting,3
+KLOSA,Bathing + Dressing + Eating + Getting in/out of bed,3
+KLOSA,Getting in/out of bed + Toileting,2
+KLOSA,Eating,2
+KLOSA,Bathing + Eating + Getting in/out of bed,2
+KLOSA,Bathing + Dressing + Eating + Toileting,2
+KLOSA,Eating + Getting in/out of bed + Toileting,1
+KLOSA,Dressing + Getting in/out of bed,1
+KLOSA,Bathing + Dressing + Toileting,1
+SHARE,None,17748
+SHARE,Dressing,568
+SHARE,Bathing,299
+SHARE,Bathing + Dressing,143
+SHARE,Getting in/out of bed,102
+SHARE,Bathing + Dressing + Eating + Getting in/out of bed + Toileting,73
+SHARE,Dressing + Getting in/out of bed,66
+SHARE,Bathing + Dressing + Getting in/out of bed,49
+SHARE,Bathing + Dressing + Getting in/out of bed + Toileting,43
+SHARE,Eating,40
+SHARE,Toileting,32
+SHARE,Bathing + Dressing + Eating,29
+SHARE,Dressing + Getting in/out of bed + Toileting,21
+SHARE,Bathing + Getting in/out of bed,18
+SHARE,Bathing + Dressing + Toileting,18
+SHARE,Bathing + Eating,16
+SHARE,Dressing + Eating,12
+SHARE,Getting in/out of bed + Toileting,11
+SHARE,Dressing + Toileting,11
+SHARE,Bathing + Toileting,11
+SHARE,Bathing + Dressing + Eating + Getting in/out of bed,9
+SHARE,Bathing + Dressing + Eating + Toileting,8
+SHARE,Bathing + Getting in/out of bed + Toileting,4
+SHARE,Eating + Getting in/out of bed,3
+SHARE,Dressing + Eating + Getting in/out of bed + Toileting,2
+SHARE,Bathing + Eating + Toileting,2
+SHARE,Bathing + Eating + Getting in/out of bed + Toileting,2
+SHARE,Eating + Getting in/out of bed + Toileting,1
+SHARE,Dressing + Eating + Toileting,1
+SHARE,Bathing + Eating + Getting in/out of bed,1

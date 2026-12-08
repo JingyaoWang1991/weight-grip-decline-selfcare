@@ -1,0 +1,42 @@
+{
+  "started_utc": "2026-11-08T03:31:29.846974+00:00",
+  "finished_utc": "2026-11-08T03:51:55.728939+00:00",
+  "scope": "all",
+  "unique_mean_model_fits": 500,
+  "variance_branches": 1240,
+  "all_converged": true,
+  "fallback_mean_models": 0,
+  "original_result_max_errors": {
+    "point_error": 0.0,
+    "se_error": 6.938893903907228e-18,
+    "lower_error": 1.3877787807814457e-17,
+    "upper_error": 2.7755575615628914e-17
+  },
+  "inputs": {
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_01.parquet": "5d704713dc426d98b3009817505fbc7f2972223126874d35733f8b4131491b4c",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_02.parquet": "41c2a0ba71c2a55b8eed05c1b876a855bd1c96b6fb64656e4b893fc1c6b8b0b8",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_03.parquet": "0b4b05a5a6587d43e5821f44d4b7c890f89cbdfb542e54c4156acf0c80629f9f",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_04.parquet": "619e35132ff5a78f83e5c3bdb60eb1f22f6266f9876c981cb9a06312ef3e22af",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_05.parquet": "5421ab76ea9664a949b6dcdc964815ca2d5e7ac624b4b5435056ad698927d231",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_06.parquet": "b9e347ee7c11d83ebf8bc186f33809f76911a8736df66f922fd43178aa6c9a5b",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_07.parquet": "1cc0c54043809a1447f2ed2401ce9e81c90af0f32ee2c47b8016adaac42457a1",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_08.parquet": "269baf1bd9b7d0e5e51c98eb3f1b48f14302ffd7e5d1335aff448906be4a5280",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_09.parquet": "efe2ec4fd3eeb95a22080606792416c4caa37e381c663f882d06d868abf94658",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_10.parquet": "1030a3522e8899a89c1a7f41a6a1344591464ea41c7c4a2416d28018598befae",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_11.parquet": "4fd899fef93ec262ebb0460b853d39fb20304738300ffb0db015986a62079e22",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_12.parquet": "45199eb30d5d0d02d738ac53fe13fd920412d755c7aacf8f6f25506c158bd9ee",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_13.parquet": "d7ac7215ce0d178d77503ab50719242324e504ec4824b3a02785f66c643d1ab5",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_14.parquet": "cec2d65fb1a90a4d49f95a7a56c4db0510ce761f0542952504b9eab2e821d7cf",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_15.parquet": "1ad2426e10f4820890dd6e97bb86875d19a2e16243e29cd4e5ad6582abbf6e37",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_16.parquet": "9b0fa7e4c786e41f67959a77c3f6e5dd35eb1e44a893963f32695a644e6ce258",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_17.parquet": "3a40be7efe08a5f13722547fb3a4138eff4dee8683220df9b3a0e06bd42d7af8",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_18.parquet": "a0b30f5554eee983cd7ca4a420ea96fd1ada78c1424348fba8b238e06551333f",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_19.parquet": "52d69bc980be718e3868cfa79978ee4a18b7e4149f493f2cb968d53f8e4501bc",
+    "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\09_item_ADL_exploration\\03_data\\imputed\\primary_items_mi_20.parquet": "878acc0f0024a2202d76589eeb0881da3553b4ca287c8f6f168e499893ac1275"
+  },
+  "links_sha256": "4076b85a631bbf2d6d4c6b6c7d34fcee9b7383e6c079152b313c6e760b2286c0",
+  "script_sha256": "1d151025282b23973d8ae4a69ce88902987ea309e9cfc75995e706aa525c646b",
+  "item_models_sha256": "53f1674f1e900ffdf5b03a9b79cd56a884985ec7a977cf9980c0aee7ad281075",
+  "model_core_sha256": "240150d41e799f3292ccf1fa08b0c6ac130480a0ef21ccc8c2cf37cbbbe79d4a",
+  "conditional_scope": "Fitted observation weights and eligible empirical standardization targets held fixed; no national sampling weights; complements rather than replaces whole-procedure person bootstrap."
+}

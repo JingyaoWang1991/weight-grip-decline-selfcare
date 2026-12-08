@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code or the aggregate data, please cite the article once published, or this repository in the meantime."
+type: software
+title: "Weight and grip strength decline, self-rated health, and self-care difficulty or death in older adults: analysis code and aggregate data"
+abstract: "Analysis code, aggregate result tables and figure source data for a three-cohort study of weight and grip strength change and subsequent self-care difficulty or death in adults aged 60 years or older (CHARLS, HRS, ELSA). No participant-level data are included."
+authors:
+  - family-names: Wang
+    given-names: Jingyao
+    orcid: "https://orcid.org/0000-0003-1932-1931"
+  - family-names: Zhang
+    given-names: Beien
+  - family-names: Tang
+    given-names: Minghui
+  - family-names: Wang
+    given-names: Qin
+  - family-names: Zheng
+    given-names: Junchen
+  - family-names: Liu
+    given-names: Xin
+  - family-names: Zheng
+    given-names: Siqi
+  - family-names: Yang
+    given-names: DongHua
+  - family-names: Chen
+    given-names: Zhesheng
+  - family-names: Li
+    given-names: Jie
+    email: jieli1@stu.edu.cn
+license: MIT
+keywords:
+  - grip strength
+  - weight change
+  - activities of daily living
+  - self-rated health
+  - mortality
+  - CHARLS
+  - HRS
+  - ELSA

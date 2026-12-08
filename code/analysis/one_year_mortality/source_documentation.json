@@ -1,0 +1,16 @@
+{
+  "ELSA_source_files_metadata_reviewed": 95,
+  "ELSA_metadata_failures": [],
+  "HRS_release": "2022 Tracker Final Version 1, December 2025 (local VERSION=1)",
+  "HRS_official_matching_release_documentation": "https://hrsdata.isr.umich.edu/sites/default/files/documentation/data-descriptions/1765228614/trk22_DataDescription_Final_V1.pdf",
+  "CHARLS_official_2020_codebook": "https://charls.charlsdata.com/Public/ashelf/public/uploads/document/2020-charls-wave5/application/CHARLS_2020_Codebook.pdf",
+  "ELSA_official_linkage_context": "https://www.elsa-project.ac.uk/linking-your-data",
+  "critical_rules": [
+    "HRS NMONTH codes 1-4 denote calendar quarters. A missing quarter with a valid death year supplies year-only interval evidence.",
+    "KNOWNDECEASEDSOURCE 3 is a field-activity report; source 4 date is imputed. Both can confirm death but neither supplies an exact death month here.",
+    "LASTALIVESOURCE 1 respondent core, 2 spouse/partner report alive, 3 field-activity report alive, 4 imputed. Source 4 is excluded; none occurs in the selected HRS cohort.",
+    "ELSA death season 1 winter Dec-Feb, 2 spring Mar-May, 3 summer Jun-Aug, 4 autumn Sep-Nov; winter is treated as the disjoint calendar-year set Jan/Feb/Dec.",
+    "ELSA EOL interview year/month are not death year/month. Parent/spouse/child death dates are not substituted for respondent death."
+  ],
+  "data_access": "Local lawfully accessible sources only; no new restricted mortality linkage acquired."
+}

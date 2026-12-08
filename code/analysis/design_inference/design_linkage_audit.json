@@ -1,0 +1,189 @@
+{
+  "time_utc": "2026-11-08T03:23:21.286859+00:00",
+  "plan": "01_protocol/V6_STATISTICAL_STRENGTHENING_PLAN_EN.txt",
+  "base_sha256": "e09592dc1b6005199c037b043212f9bf6192ffa8524742ba946edd4cd7db32a3",
+  "private_link_sha256": "4076b85a631bbf2d6d4c6b6c7d34fcee9b7383e6c079152b313c6e760b2286c0",
+  "source_provenance": {
+    "CHARLS": {
+      "database": "<local>/<local-db>/CHARLS/charls_view.duckdb",
+      "read_only": true,
+      "table": "wharm_hcharlsddatadta",
+      "labels": [
+        {
+          "wave": "Harmonized_CHARLS",
+          "table_name": "wharm_hcharlsddatadta",
+          "column_name": "ID",
+          "var_label": "ID:person identifier/12-char"
+        },
+        {
+          "wave": "Harmonized_CHARLS",
+          "table_name": "wharm_hcharlsddatadta",
+          "column_name": "householdID",
+          "var_label": "householdID:hhold id /10-char"
+        },
+        {
+          "wave": "Harmonized_CHARLS",
+          "table_name": "wharm_hcharlsddatadta",
+          "column_name": "communityID",
+          "var_label": "communityID:community ID/7-char"
+        }
+      ],
+      "interpretation": "Original household and community identifiers; community covariance is an unstratified geographic cluster sensitivity, not a claim of recovered national sampling strata."
+    },
+    "HRS": {
+      "database": "<local>/<local-db>/HRS/HRS.duckdb",
+      "read_only": true,
+      "table": "hrs_2022_tracker_trk2022tr_r",
+      "labels": [
+        {
+          "table_name": "hrs_2022_tracker_trk2022tr_r",
+          "variable_name": "HHID",
+          "variable_label": "HOUSEHOLD IDENTIFIER",
+          "arrow_type": "string",
+          "source_type": "dta",
+          "value_labels_json": null,
+          "value_label_count": 0,
+          "codebook_source": null
+        },
+        {
+          "table_name": "hrs_2022_tracker_trk2022tr_r",
+          "variable_name": "PN",
+          "variable_label": "PERSON NUMBER",
+          "arrow_type": "string",
+          "source_type": "dta",
+          "value_labels_json": "{\"010\": \"Person number\", \"011\": \"Person number\", \"012\": \"Person number\", \"013\": \"Person number\", \"020\": \"Person number\", \"021\": \"Person number\", \"022\": \"Person number\", \"023\": \"Person number\", \"030\": \"Person number\", \"031\": \"Person number\", \"032\": \"Person number\", \"033\": \"Person number\", \"040\": \"Person number\", \"041\": \"Person number\", \"042\": \"Person number\", \"043\": \"Person number\"}",
+          "value_label_count": 16,
+          "codebook_source": "<local>/data/HRS/trk2022v1.zip::trk2022TR_R.txt"
+        },
+        {
+          "table_name": "hrs_2022_tracker_trk2022tr_r",
+          "variable_name": "SECU",
+          "variable_label": "SAMPLING ERROR COMPUTATION UNIT",
+          "arrow_type": "int64",
+          "source_type": "dta",
+          "value_labels_json": "{\"1\": \"HALF SAMPLE CODE\", \"2\": \"HALF SAMPLE CODE\", \"99\": \"New Cohort; Data Not Available\"}",
+          "value_label_count": 3,
+          "codebook_source": "<local>/data/HRS/trk2022v1.zip::trk2022TR_R.txt"
+        },
+        {
+          "table_name": "hrs_2022_tracker_trk2022tr_r",
+          "variable_name": "STRATUM",
+          "variable_label": "STRATUM ID",
+          "arrow_type": "int64",
+          "source_type": "dta",
+          "value_labels_json": "{\"99\": \"New Cohort; Data Not Available\"}",
+          "value_label_count": 1,
+          "codebook_source": "<local>/data/HRS/trk2022v1.zip::trk2022TR_R.txt"
+        }
+      ],
+      "official_source": "https://hrs.isr.umich.edu/sites/default/files/new-user-guide/HRS-New-User-Guide-May-2025.pdf",
+      "interpretation": "STRATUM and SECU are the public variance strata and two-per-stratum sampling-error computation units; HHID is the original household identifier. No survey weights introduced."
+    },
+    "ELSA": {
+      "database": "<local>/<local-db>/ELSA/ELSA.duckdb",
+      "read_only": true,
+      "harmonized": {
+        "table": "harmonized__h_elsa_g3",
+        "source": "<local>/5.<cohort-download>xy20260707182419/2. ELSA 英国\\Raw_data\\Harmonized ELSA\\h_elsa_g3.dta",
+        "source_size": 314860890,
+        "variables": {
+          "idauniq": {
+            "label": "Unique individual serial number",
+            "values": null
+          },
+          "hh4hhid": {
+            "label": "wave 4 specific household serial number /num",
+            "values": null
+          },
+          "r4clust": {
+            "label": "r4clust:w4 hse clustering variable",
+            "values": null
+          },
+          "r4strat": {
+            "label": "r4strat:w4 hse stratification variable",
+            "values": null
+          }
+        }
+      },
+      "raw_household": {
+        "table": "wave_standard__wave_4_elsa_data_v3",
+        "source": "<local>/5.<cohort-download>xy20260707182419/2. ELSA 英国\\Raw_data\\wave4\\wave_4_elsa_data_v3.dta",
+        "source_size": 106644546,
+        "variables": {
+          "idauniq": {
+            "label": "Unique individual serial number",
+            "values": null
+          },
+          "idahhw4": {
+            "label": "Analytical Wave 4 household serial number",
+            "values": null
+          }
+        }
+      },
+      "interpretation": "Wave4 household serial number is cross-checked against original core idahhw4; r4clust and r4strat label HSE clustering/stratification, whose completeness and actual variation are audited."
+    }
+  },
+  "SQL": {
+    "CHARLS": "select cast(cast(ID as bigint) as varchar) as id, householdID as household, communityID as psu from wharm_hcharlsddatadta",
+    "HRS": "select cast(cast(HHID||PN as bigint) as varchar) as id, HHID as household, STRATUM as stratum, SECU as psu from hrs_2022_tracker_trk2022tr_r",
+    "ELSA": "select cast(idauniq as varchar) as id, hh4hhid as household, r4strat as stratum, r4clust as psu from harmonized__h_elsa_g3"
+  },
+  "diagnostics": [
+    {
+      "cohort": "CHARLS",
+      "eligible_n": 5353,
+      "linked_n": 5353,
+      "household_missing_n": 0,
+      "households": 3953,
+      "household_max_size": 2,
+      "households_with_multiple_eligible_people": 1400,
+      "stratum_missing_n": 5353,
+      "strata": 0,
+      "psu_missing_n": 0,
+      "nested_psus": 436,
+      "households_spanning_multiple_psus": 0,
+      "candidate_strata_unique": 0,
+      "stratified_covariance_applicable": false
+    },
+    {
+      "cohort": "HRS",
+      "eligible_n": 10764,
+      "linked_n": 10764,
+      "household_missing_n": 0,
+      "households": 8233,
+      "household_max_size": 4,
+      "households_with_multiple_eligible_people": 2499,
+      "stratum_missing_n": 0,
+      "strata": 56,
+      "psu_missing_n": 0,
+      "nested_psus": 112,
+      "households_spanning_multiple_psus": 0,
+      "psus_per_stratum_min": 2,
+      "psus_per_stratum_max": 2,
+      "singleton_strata": 0,
+      "complete_eligible_design_df": 56,
+      "candidate_strata_unique": 56,
+      "stratified_covariance_applicable": true
+    },
+    {
+      "cohort": "ELSA",
+      "eligible_n": 3193,
+      "linked_n": 3193,
+      "household_missing_n": 0,
+      "households": 2526,
+      "household_max_size": 2,
+      "households_with_multiple_eligible_people": 667,
+      "stratum_missing_n": 0,
+      "strata": 0,
+      "psu_missing_n": 3193,
+      "nested_psus": 0,
+      "households_spanning_multiple_psus": 0,
+      "raw_household_missing_n": 0,
+      "harmonized_raw_household_mismatch_n": 0,
+      "candidate_strata_unique": 2526,
+      "stratified_covariance_applicable": false,
+      "unused_candidate_strata_note": "Raw r4strat labels have2526unique values, but r4clust is missing; these are not asserted as2526usable design strata and are not used for covariance."
+    }
+  ],
+  "no_outcome_estimates_examined": true
+}

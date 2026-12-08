@@ -1,0 +1,191 @@
+Leong2015PURE
+Leong DP, Teo KK, Rangarajan S, Lopez-Jaramillo P, Avezum A, Orlandini A, et al. Prognostic value of grip strength: findings from the Prospective Urban Rural Epidemiology (PURE) study. Lancet. 2015;386(9990):266-273. doi:10.1016/S0140-6736(14)62000-6.
+Use: Primary prospective evidence for grip strength as a broadly applicable prognostic signal; it does not establish incremental value of within-person change beyond current grip.
+
+Murphy2014HealthABC
+Murphy RA, Patel KV, Kritchevsky SB, Houston DK, Newman AB, Koster A, et al. Weight change, body composition, and risk of mobility disability and mortality in older adults: a population-based cohort study. J Am Geriatr Soc. 2014;62(8):1476-1483. doi:10.1111/jgs.12954.
+Use: Primary older-adult weight-change evidence and clinical context. Mobility disability differs from this project's ADL endpoint.
+
+McFadden2009SRH
+McFadden E, Luben R, Bingham S, Wareham N, Kinmonth AL, Khaw KT. Self-rated health does not explain the socioeconomic differential in mortality: a prospective study in the EPIC-Norfolk cohort. J Epidemiol Community Health. 2009;63(4):329-331. doi:10.1136/jech.2008.078139.
+Use: Primary prospective context for self-rated health and mortality. It is not evidence for the exact weight/grip/SRH discordance contrast proposed here.
+
+CruzJentoft2019EWGSOP2
+Cruz-Jentoft AJ, Bahat G, Bauer J, Boirie Y, Bruyère O, Cederholm T, et al. Sarcopenia: revised European consensus on definition and diagnosis. Age Ageing. 2019;48(1):16-31. doi:10.1093/ageing/afy169.
+Use: Distinguish low muscle strength/probable sarcopenia from confirmed sarcopenia; this project has no harmonized muscle mass endpoint and should not relabel all low grip as confirmed sarcopenia.
+
+Chen2025AWGS2025
+Chen LK, Hsiao FY, Akishita M, Assantachai P, Lee WJ, Lim WS, et al. A focus shift from sarcopenia to muscle health in the Asian Working Group for Sarcopenia 2025 Consensus Update. Nat Aging. 2025;5(11):2164-2175. doi:10.1038/s43587-025-01004-y.
+Use: Current Asian consensus context as of this audit. Any detailed threshold comparison needs full text; no outcome-driven replacement of frozen cutoffs.
+
+Hamer2017ELSAJoint
+Hamer M, O'Donovan G. Sarcopenic obesity, weight loss, and mortality: the English Longitudinal Study of Ageing. Am J Clin Nutr. 2017;106(1):125-129. doi:10.3945/ajcn.117.152488.
+Use: Closest prior joint-change mortality study; uses the same ELSA2004/05 to2008/09 measurement interval. Do not claim that joint change itself is new.
+
+Zhang2025SRHGripCHARLS
+Zhang M, Liu M, Guo W, Chang Y, Zhao S, Zhang L. A study of the predictive value of different health indicators on the risk of all-cause mortality in older adults living in communities. Geriatr Nurs. 2025;61:106-112. doi:10.1016/j.gerinurse.2024.10.084.
+Use: Closest prior baseline SRH and HGS combination study in CHARLS; do not claim novelty for their combination alone.
+
+Zhao2014CHARLS
+Zhao Y, Hu Y, Smith JP, Strauss J, Yang G. Cohort profile: the China Health and Retirement Longitudinal Study (CHARLS). Int J Epidemiol. 2014;43(1):61-68. doi:10.1093/ije/dys203.
+Use: CHARLS population, design, and data collection background; exact waves and item provenance remain specified in the ETL manifest.
+
+Sonnega2014HRS
+Sonnega A, Faul JD, Ofstedal MB, Langa KM, Phillips JW, Weir DR. Cohort Profile: the Health and Retirement Study (HRS). Int J Epidemiol. 2014;43(2):576-585. doi:10.1093/ije/dyu067.
+Use: HRS cohort design and sampling background; supplement with exact release and Tracker documentation.
+
+Steptoe2013ELSA
+Steptoe A, Breeze E, Banks J, Nazroo J. Cohort profile: the English longitudinal study of ageing. Int J Epidemiol. 2013;42(6):1640-1648. doi:10.1093/ije/dys168.
+Use: ELSA cohort structure and nurse assessment context; this does not establish interchangeability of core and nurse dates.
+
+Schomaker2018BootstrapMI
+Schomaker M, Heumann C. Bootstrap inference when using multiple imputation. Stat Med. 2018;37(14):2252-2266. doi:10.1002/sim.7654.
+Use: Methodological context for resampling incomplete data then imputing within each sample; not proof of exact coverage for the present MI3 bootstrap.
+
+BorschSupan2013SHARE
+Börsch-Supan A, Brandt M, Hunkler C, Kneip T, Korbmacher J, Malter F, et al. Data Resource Profile: the Survey of Health, Ageing and Retirement in Europe (SHARE). Int J Epidemiol. 2013;42(4):992-1001. doi:10.1093/ije/dyt088.
+Use: SHARE data resource background. Primary paper title is Data Resource Profile, not Cohort Profile. Add release-specific data DOIs required by SHARE.
+
+Wong2017MHAS
+Wong R, Michaels-Obregon A, Palloni A. Cohort Profile: The Mexican Health and Aging Study (MHAS). Int J Epidemiol. 2017;46(2):e2. doi:10.1093/ije/dyu263.
+Use: MHAS cohort and biomarker substudy background; online-first 2015, final issue 2017.
+
+NCHS2022LMF2019
+National Center for Health Statistics. Public-use Linked Mortality Files: updated May 2022. 2022. https://www.cdc.gov/nchs/data/datalinkage/public-use-linked-mortality-file-description.pdf (accessed 7 November 2026).
+Use: Official2019 public LMF documentation: selected follow-up durations may be synthetic; vital status is not perturbed. MEC-origin follow-up and linkage eligibility.
+
+Steyerberg2016IECV
+Steyerberg EW, Harrell FE. Prediction models need appropriate internal, internal-external, and external validation. J Clin Epidemiol. 2016;69:245-247. doi:10.1016/j.jclinepi.2015.04.005.
+Use: Rationale for source leaveout validation and distinction from internal validation; three heldout sources are not a large sample of geographical settings.
+
+Collins2024TRIPODAI
+Collins GS, Moons KGM, Dhiman P, Riley RD, Beam AL, Van Calster B, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024;385:e078378. doi:10.1136/bmj-2023-078378.
+Use: Use the current prediction reporting checklist, which explicitly covers regression and supersedes TRIPOD 2015; AI in the title does not restrict it to machine learning.
+
+Debray2023TRIPODCluster
+Debray TPA, Collins GS, Riley RD, Snell KIE, Van Calster B, Reitsma JB, et al. Transparent reporting of multivariable prediction models developed or validated using clustered data: TRIPOD-Cluster checklist. BMJ. 2023;380:e071018. doi:10.1136/bmj-2022-071018.
+Use: Additional reporting requirements for prediction models across cohorts and other clusters; this is not evidence that geographic transportability is assured.
+
+VanCalster2019Calibration
+Van Calster B, McLernon DJ, van Smeden M, Wynants L, Steyerberg EW, Topic Group ‘Evaluating diagnostic tests and prediction models’ of the STRATOS initiative. Calibration: the Achilles heel of predictive analytics. BMC Med. 2019;17(1):230. doi:10.1186/s12916-019-1466-7.
+Use: Calibration assessment and reporting, separate from discrimination. Methodological guidance, not a primary cohort effect estimate.
+
+Luijken2019Measurement
+Luijken K, Groenwold RHH, Van Calster B, Steyerberg EW, van Smeden M. Impact of predictor measurement heterogeneity across settings on the performance of prediction models: A measurement error perspective. Stat Med. 2019;38(18):3444-3459. doi:10.1002/sim.8183.
+Use: Original analytical/simulation evidence on transportability under predictor measurement differences; motivates measurement and timing caveats without proving those mechanisms caused this study's differences.
+
+Katz1963ADL
+KATZ S, FORD AB, MOSKOWITZ RW, JACKSON BA, JAFFE MW. Studies of illness in the aged: the index of ADL: a standardized measure of biological and psychosocial function. JAMA. 1963;185(12):914-919. doi:10.1001/jama.1963.03060120024016.
+Use: Classic six-task ADL construct; distinguish our harmonized five tasks from full Katz
+
+McGrath2018TaskADL
+McGrath RP, Vincent BM, Lee IM, Kraemer WJ, Peterson MD. Handgrip Strength, Function, and Mortality in Older Adults: A Time-varying Approach. Med Sci Sports Exerc. 2018;50(11):2259-2266. doi:10.1249/MSS.0000000000001683.
+Use: Direct prior HRS evidence on grip strength and specific ADL tasks; no first-ever item analysis claim
+
+Han2025CumulativeGrip
+Han B, Zeng Z, Wen Y, Chen C, Cheng D, Li Y, et al. Cumulative handgrip strength and longitudinal changes in cognitive function and daily functioning among people aged 50 years and older: evidence from two longitudinal cohort studies. Arch Public Health. 2025;83(1):150. doi:10.1186/s13690-025-01624-1.
+Use: Recent ELSA/SHARE cumulative grip and daily-function evidence; distinguish exposure/history and item question
+
+Rantanen1999MidlifeGrip
+Rantanen T, Guralnik JM, Foley D, Masaki K, Leveille S, Curb JD, et al. Midlife hand grip strength as a predictor of old age disability. JAMA. 1999;281(6):558-560. doi:10.1001/jama.281.6.558.
+Use: Original long-term prospective link between strength and late-life disability
+
+Goodpaster2006StrengthLoss
+Goodpaster BH, Park SW, Harris TB, Kritchevsky SB, Nevitt M, Schwartz AV, et al. The loss of skeletal muscle strength, mass, and quality in older adults: the health, aging and body composition study. J Gerontol A Biol Sci Med Sci. 2006;61(10):1059-1064. doi:10.1093/gerona/61.10.1059.
+Use: Original Health ABC strength versus mass decline; strength is not a direct proxy for muscle mass change
+
+Bhasin2020SDOC
+Bhasin S, Travison TG, Manini TM, Patel S, Pencina KM, Fielding RA, et al. Sarcopenia Definition: The Position Statements of the Sarcopenia Definition and Outcomes Consortium. J Am Geriatr Soc. 2020;68(7):1410-1418. doi:10.1111/jgs.16372.
+Use: Consensus separating strength/function from mass and clinically relevant outcomes
+
+Fried2001Frailty
+Fried LP, Tangen CM, Walston J, Newman AB, Hirsch C, Gottdiener J, et al. Frailty in older adults: evidence for a phenotype. J Gerontol A Biol Sci Med Sci. 2001;56(3):M146-56. doi:10.1093/gerona/56.3.M146.
+Use: Weight loss and weakness are related but distinct frailty components; this study does not diagnose frailty
+
+Idler1997SRH
+Idler EL, Benyamini Y. Self-rated health and mortality: a review of twenty-seven community studies. J Health Soc Behav. 1997;38(1):21-37. doi:10.2307/2955359.
+Use: Established synthesis of SRH and mortality; SRH has value but is not an objective measurement
+
+DeSalvo2006SRH
+DeSalvo KB, Bloser N, Reynolds K, He J, Muntner P. Mortality prediction with a single general self-rated health question. A meta-analysis. J Gen Intern Med. 2006;21(3):267-275. doi:10.1111/j.1525-1497.2005.00291.x.
+Use: SRH prognostic context; avoid claiming subjective reports are uninformative
+
+Wang2020ADLReview
+Wang DXM, Yao J, Zirek Y, Reijnierse EM, Maier AB. Muscle mass, strength, and physical performance predicting activities of daily living: a meta-analysis. J Cachexia Sarcopenia Muscle. 2020;11(1):3-25. doi:10.1002/jcsm.12502.
+Use: JCSM synthesis of muscle measures and future ADL; scope difference from joint change profiles
+
+Chien2025ILan
+Chien WK, Lee WJ, Liang CK, Yen KH, Peng LN, Lin MH, et al. Muscle-Specific Strength Better Predicts Physical Performance Decline Than Conventional Metrics: The I-Lan Longitudinal Aging Study. J Cachexia Sarcopenia Muscle. 2025;16(5):e70078. doi:10.1002/jcsm.70078.
+Use: Recent JCSM prospective functional-outcome study; metric choice matters, not direct validation of our joint decline thresholds
+
+Ler2025BMIAging
+Ler P, Mak JKL, Reynolds CA, Ploner A, Pedersen NL, Jylhävä J, et al. A Longitudinal Study of the Bidirectional Temporal Dynamics Between Body Mass Index and Biological Aging. J Cachexia Sarcopenia Muscle. 2025;16(3):e13824. doi:10.1002/jcsm.13824.
+Use: Recent JCSM longitudinal bidirectional body-size/aging evidence; reverse causality and nonspecific weight change
+
+Candeloro2026InCHIANTI
+Candeloro M, Candita C, Pellegrino R, Mariano G, Porreca E, Barassi G, et al. Skeletal Muscle Function Deficit Longitudinal Associations With Inflammation and Caloric Intake in Elderly. The InCHIANTI Study. J Cachexia Sarcopenia Muscle. 2026;17(4):e70353. doi:10.1002/jcsm.70353.
+Use: Recent JCSM multidimensional muscle function trajectory study; optional context not evidence for causal mechanisms here
+
+GripInflammation2026
+Tur-Boned A, Andersen LL, López-Bueno R, Núñez-Cortés R, Cruz-Montecinos C, Suso-Martí L, et al. Dose-Response Association Between Handgrip Strength and All-Cause Mortality Across Different Levels of Systemic Inflammation. J Cachexia Sarcopenia Muscle. 2026;17(2):e70272. doi:10.1002/jcsm.70272.
+Use: Recent JCSM strength/mortality across inflammation; clinical risk context not ADL or proof of effect modification here
+
+MuscleCancer2026
+Cereda E, Casirati A, Gonzalez MC, Souza NC, Prado CM, Ford KL, et al. Muscle Health and Prognosis in Patients With Cancer: New Insights. J Cachexia Sarcopenia Muscle. 2026;17(3):e70292. doi:10.1002/jcsm.70292.
+Use: Recent JCSM joint weight/strength prognostic study in cancer; distinct population, no extrapolation to community cachexia diagnosis
+
+Huang2024WeightMortality
+Huang QM, Shen D, Gao J, Chen H, Xie JH, Yan HY, et al. Association of weight change with all-cause and cause-specific mortality: an age-stratified analysis. BMC Med. 2024;22(1):438. doi:10.1186/s12916-024-03665-9.
+Use: Recent large Chinese measured weight-change/mortality cohort; age-dependent risks, no claim all observed loss is unintentional
+
+JCSMEthics2023
+von Haehling S, Coats AJS, Anker SD. Ethical guidelines for publishing in the Journal of Cachexia, Sarcopenia and Muscle: Update 2023. J Cachexia Sarcopenia Muscle. 2023;14(6):2981-2983. doi:10.1002/jcsm.13420.
+Use: Required journal ethics and authorship reference
+
+STROBE2007
+von Elm E, Altman DG, Egger M, Pocock SJ, Gøtzsche PC, Vandenbroucke JP, et al. The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies. PLoS Med. 2007;4(10):e296. doi:10.1371/journal.pmed.0040296.
+Use: Observational cohort reporting guideline
+
+SeamanWhite2013IPW
+Seaman SR, White IR. Review of inverse probability weighting for dealing with missing data. Stat Methods Med Res. 2013;22(3):278-295. doi:10.1177/0962280210395740.
+Use: Inverse-probability weighting for missing data and MAR assumptions
+
+WhiteRoystonWood2011MI
+White IR, Royston P, Wood AM. Multiple imputation using chained equations: Issues and guidance for practice. Stat Med. 2011;30(4):377-399. doi:10.1002/sim.4067.
+Use: Chained equations guidance; approximate imputation, not proof of substantive-model compatibility
+
+Rubin1987MI
+Rubin DB. Multiple Imputation for Nonresponse in Surveys. New York: John Wiley & Sons; 1987. doi:10.1002/9780470316696.
+Use: Multiple-imputation combining rules
+
+BenjaminiHochberg1995
+Benjamini Y, Hochberg Y. Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing. Journal of the Royal Statistical Society Series B: Statistical Methodology. 1995;57(1):289-300. doi:10.1111/j.2517-6161.1995.tb02031.x.
+Use: Exploratory false discovery rate control
+
+Pipper2012JointModels
+Pipper CB, Ritz C, Bisgaard H. A Versatile Method for Confirmatory Evaluation of the Effects of a Covariate in Multiple Models. Journal of the Royal Statistical Society Series C: Applied Statistics. 2012;61(2):315-326. doi:10.1111/j.1467-9876.2011.01005.x.
+Use: Shared-person score covariance across marginal models; conditional inference limitation
+
+Li1991MIWald
+Li KH, Raghunathan TE, Rubin DB. Large-Sample Significance Levels from Multiply Imputed Data Using Moment-Based Statistics and an F Reference Distribution. Journal of the American Statistical Association. 1991;86(416):1065-1073. doi:10.1080/01621459.1991.10475152.
+Use: Finite-M multiparameter MI tests; optional methodology contrast, not implemented by asymptotic chi-square
+
+Studenski2014FNIH
+Studenski SA, Peters KW, Alley DE, Cawthon PM, McLean RR, Harris TB, et al. The FNIH sarcopenia project: rationale, study description, conference recommendations, and final estimates. J Gerontol A Biol Sci Med Sci. 2014;69(5):547-558. doi:10.1093/gerona/glu010.
+Use: Muscle strength/mass cutpoint development; optional consensus context
+
+Dent2018ICFSR
+Dent E, Morley JE, Cruz-Jentoft AJ, Arai H, Kritchevsky SB, Guralnik J, et al. International Clinical Practice Guidelines for Sarcopenia (ICFSR): Screening, Diagnosis and Management. J Nutr Health Aging. 2018;22(10):1148-1161. doi:10.1007/s12603-018-1139-9.
+Use: Clinical practice framing for assessing muscle health; no intervention efficacy inferred from this cohort
+
+Hussain2023ASPREE
+Hussain SM, Newman AB, Beilin LJ, Tonkin AM, Woods RL, Neumann JT, et al. Associations of Change in Body Size With All-Cause and Cause-Specific Mortality Among Healthy Older Adults. JAMA Netw Open. 2023;6(4):e237482. doi:10.1001/jamanetworkopen.2023.7482.
+Use: Measured weight change and cause-specific mortality among initially healthy older adults; cannot identify intent of loss
+
+Holm1979
+Holm S. A simple sequentially rejective multiple test procedure. Scand J Stat. 1979;6(2):65-70. https://www.jstor.org/stable/4615733 (accessed 7 November 2026).
+Use: Familywise multiplicity correction; original article verified, no DOI asserted because Crossref lookup of commonly copied JSTOR-shaped identifier returned404
+
+KEISKLoSA
+Korea Employment Information Service. Korean Longitudinal Study of Aging: About KLoSA. https://survey.keis.or.kr/eng/klosa/klosa01.jsp (accessed 7 November 2026).
+Use: Official cohort source for KLoSA; website accessed2026, not an invented cohort profile paper

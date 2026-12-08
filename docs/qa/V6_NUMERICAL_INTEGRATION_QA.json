@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "created_utc": "2026-11-08T05:22:14.390753+00:00",
+  "bootstrap_successful_replicates": 1000,
+  "bootstrap_failed_replicates": 0,
+  "bootstrap_outcome_fits": 21000,
+  "independent_percentile_max_absolute_error": 1.0842021724855044e-19,
+  "all_original_primary_estimates_retained": true,
+  "original_supplementary_tables_retained": 27,
+  "new_supplementary_tables": 5,
+  "design_analysis_validated": true,
+  "mortality_analysis_validated": true,
+  "no_individual_data_in_release": true,
+  "release_scope_evidence": "release_file_plan.json; explicit new-analysis allowlists and recursive predecessor archive scan",
+  "primary_risk_target_unchanged": "Equal cohort empirical mixture; no national representativeness claim",
+  "residual_reporting_limitations": [
+    "A uniform one-year mortality point estimate with a 95% CI for all 19,310 participants is not identifiable from the available CHARLS/ELSA dates. The manuscript supplies a date-ascertained HRS estimate and full-denominator identification bounds, with a cover-letter explanation. No editorial waiver has been obtained.",
+    "Author, ethics, funding, conflicts and other author-supplied factual declarations remain intentionally incomplete by user instruction."
+  ],
+  "evidence_sha256": {
+    "06_manuscript\\manuscript_revised_content.json": "97e48f3ed2573ba776b529a7d9331f1cb6a2e49ef83ea6ab4515ca20682571c4",
+    "06_manuscript\\supplementary_content.json": "503a268bdd2dd4ca9fc6a37572c0bb6d91bf221c4374f60457ffa77b965fbf95",
+    "02_analysis\\joint_bootstrap\\BOOTSTRAP_1000_VALIDATION.json": "a9d28be3ae33cdb63e1630497073497979a3a66a8d0b81ff774b2551fd7142de",
+    "02_analysis\\design_inference\\design_inference_manifest.json": "9d27d6c305c4ccf1f19f87d93888115e1d48af9ebf0c42732a50d6854265016b",
+    "02_analysis\\one_year_mortality\\VALIDATION.json": "2f9fdcbfcc2174665a85eca336681367a6131f2fd656055904a5df0a3f8af426",
+    "05_quality\\V6_TABLE_INTEGRATION_REVIEW.json": "0af0677eac5a204a5b66cec8f6c557e20223d9905a55c5f48d472198d0fbd650"
+  }
+}

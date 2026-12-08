@@ -1,0 +1,91 @@
+{
+  "status": "PASS_CODE_REVIEW_FINAL_RUN_PENDING",
+  "reviewer": "v4_figures independent read-only review",
+  "reviewed_utc": "2026-11-08T04:24:05.668928+00:00",
+  "scope": "Static source review, syntax parsing, dependency and archive/header inspections only. No source files changed, no expensive models fitted, and no final packaging run before bootstrap completion.",
+  "reviewed_files": [
+    {
+      "path": "<project>/analysis\\P06-weight-grip-paper\\v6_submission_strengthening\\08_reproducibility\\package_v6.py",
+      "sha256": "ed4503864c151174fe9b81e0bdc910e25b4422cb489df66fbcd7b416090c48fc"
+    },
+    {
+      "path": "<project>/analysis\\P06-weight-grip-paper\\v6_submission_strengthening\\08_reproducibility\\validate_v6_integration.py",
+      "sha256": "c9dce4cf286a4e4d1c5178d3b8598d138d3d9c07faf65172b9004beb642d00c7"
+    },
+    {
+      "path": "<project>/analysis\\P06-weight-grip-paper\\v6_submission_strengthening\\08_reproducibility\\verify_v6.py",
+      "sha256": "e8ca952dfed72cda9f3530f2602931f9ca84b25fc34c165ffbd36f2464ef0871"
+    },
+    {
+      "path": "<project>/analysis\\P06-weight-grip-paper\\v6_submission_strengthening\\08_reproducibility\\build_supporting_pdf.py",
+      "sha256": "0163ade464f51b84fa05f5ba275f6d1134b033593d17cfd3328e0621777d0e79"
+    },
+    {
+      "path": "<project>/analysis\\P06-weight-grip-paper\\v6_submission_strengthening\\09_release\\REPRODUCTION_README_EN.txt",
+      "sha256": "0f7fe57ffb98f90e76500ab67cfe0859ace9b5f60561f2a792a2027f20b39110"
+    }
+  ],
+  "syntax_checks": {
+    "scripts": 4,
+    "passed": 4
+  },
+  "privacy_scope_checks": {
+    "predecessor_archive_hash_matches_manifest": true,
+    "predecessor_recursive_entries": 529,
+    "forbidden_extensions_or_private_paths": [],
+    "predecessor_csv_headers_checked": 141,
+    "V6_generic_csv_headers_checked": 18,
+    "individual_key_or_date_headers_found": [],
+    "new_analysis_directories_use_explicit_allowlists": true,
+    "mortality_private_directory_excluded": true,
+    "bootstrap_checkpoints_hold_aggregate_contrasts_and_summary_diagnostics": true,
+    "limitations": "Header/path checks and source inspection are a bounded disclosure audit, not an assertion about arbitrary future files. Final package plan and recursive archive checks must still run on final artifacts."
+  },
+  "dependencies": {
+    "V3_helper_explicitly_included": "<project>/analysis\\P06-weight-grip-paper\\v3_clinical_rebuild\\06_results\\bootstrap_primary_pipeline.py",
+    "V3_model_core_in_nested_archive": true,
+    "V3_item_models_in_nested_archive": true,
+    "restricted_inputs_and_machine_specific_runtimes_explicit_in_readme": true,
+    "self_contained_raw_data_reproduction_claimed": false
+  },
+  "resolved_findings": [
+    {
+      "id": "R1",
+      "issue": "Technical and visual figure PASS records were not bound to current PDFs",
+      "resolution": "verify_v6 now compares every PDF to technical SHA and corresponding visual-review PDF SHA",
+      "status": "RESOLVED_AND_SOURCE_REVIEWED"
+    },
+    {
+      "id": "R2",
+      "issue": "Combined supporting PDF could retain stale source segments",
+      "resolution": "verify_v6 binds the combined PDF, current supplementary DOCX and every source-segment PDF SHA",
+      "status": "RESOLVED_AND_SOURCE_REVIEWED"
+    },
+    {
+      "id": "R3",
+      "issue": "Independent table-review PASS was not bound to its reviewed inputs",
+      "resolution": "validate_v6_integration now validates every input_sha256 value",
+      "status": "RESOLVED_AND_SOURCE_REVIEWED"
+    },
+    {
+      "id": "R4",
+      "issue": "zip-based table comparisons could silently omit trailing rows",
+      "resolution": "Explicit length equality now precedes S9A/S9B and S13A/S13B comparisons",
+      "status": "RESOLVED_AND_SOURCE_REVIEWED"
+    },
+    {
+      "id": "R5",
+      "issue": "Packaging accepted final PASS without rechecking current final artifact hashes",
+      "resolution": "package_v6 now rechecks all final DOCX hashes, supporting PDF, numerical integration record and 13 figure PDFs before ZIP writes",
+      "status": "RESOLVED_AND_SOURCE_REVIEWED"
+    }
+  ],
+  "open_findings": [],
+  "pending_execution": [
+    "Complete B=1000 and S7; rebuild final text/figures without draft mode",
+    "Refresh independent table/narrative review and all final document/figure visual hashes",
+    "Build and visually verify complete Supporting_Information.pdf",
+    "Run plan-only packaging, numerical integration validation, final verification and then final ZIP packaging; inspect final manifests and CRC/hash checks"
+  ],
+  "conclusion": "No remaining actual dependency-path omission or disclosure finding in the inspected current candidate set. Release gates correctly prevent finalization before 1000 resamples and completed document/figure review. This review is not the final release PASS."
+}

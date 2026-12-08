@@ -1,0 +1,14 @@
+{
+  "script_sha256": "93f0630964fa6d22ff20b04b4259791fa827231c96dae0405812336218e15699",
+  "input_sha256": "e09592dc1b6005199c037b043212f9bf6192ffa8524742ba946edd4cd7db32a3",
+  "helper_sha256": "53f1674f1e900ffdf5b03a9b79cd56a884985ec7a977cf9980c0aee7ad281075",
+  "model_core_sha256": "240150d41e799f3292ccf1fa08b0c6ac130480a0ef21ccc8c2cf37cbbbe79d4a",
+  "first200_seed_pairs_match": true,
+  "source_checkpoints": 200,
+  "cpu_count": 12,
+  "python_version": "3.12.14 (main, Sep 24 2026, 17:57:31) [MSC v.1944 64 bit (AMD64)]",
+  "total_memory_GB": 31.937885284423828,
+  "available_memory_GB": 21.537063598632812,
+  "time_utc": "2026-11-08T03:15:39.870619+00:00",
+  "plan_sha256": "9d964c2cfcc4f4e6f971c70a89e7ab33048947b17280c15f22f1532f7d19e15f"
+}

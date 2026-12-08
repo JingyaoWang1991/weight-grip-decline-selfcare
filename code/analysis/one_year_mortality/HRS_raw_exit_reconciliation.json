@@ -1,0 +1,15 @@
+{
+  "raw_exit_tables_reviewed": 10,
+  "matched_primary_records": 2735,
+  "unique_primary_people_matched": 2735,
+  "raw_tracker_month_disagreement_records": 2,
+  "raw_tracker_month_disagreement_unique_people": 2,
+  "raw_month_available_but_Tracker_EX_month_missing_n": 24,
+  "additional_raw_months_preceding_confirmed_living_n": 24,
+  "usable_additional_raw_months_n": 0,
+  "raw_death_before_landmark_n": 7,
+  "raw_dates_preceding_frozen_living_target_n": 6,
+  "raw_tracker_disagreement_with_raw_before_living_n": 1,
+  "raw_tracker_disagreement_both_dates_after_one_year_n": 2,
+  "interpretation": "All 24 potentially additional raw dates contradict subsequent confirmed living evidence and are not usable replacements. Two raw/Tracker month differences both occur after the one-year horizon (one raw date also contradicts later living). Consolidated Tracker dates remain the prespecified interview source; individual discrepancies are retained privately. These raw date errors do not overturn confirmed main-study living interviews."
+}

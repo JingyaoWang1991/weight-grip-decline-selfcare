@@ -1,0 +1,217 @@
+{
+  "tables": [
+    {
+      "label": "S13A",
+      "title": "HRS one-year mortality: full eligible roster, date ascertainment and month-boundary sensitivity",
+      "headers": [
+        "analysis",
+        "source",
+        "eligible_n",
+        "km_included_n",
+        "unresolved_known_deaths_excluded_n",
+        "deaths_by_12_months",
+        "censored_before_12_months",
+        "zero_post_landmark_followup_n",
+        "at_risk_immediately_before_12_months",
+        "mortality_percent",
+        "lower95_percent",
+        "upper95_percent",
+        "method",
+        "horizon"
+      ],
+      "rows": [
+        {
+          "analysis": "primary_interview_months",
+          "source": "HRS (United States)",
+          "eligible_n": 10764,
+          "km_included_n": 10723,
+          "unresolved_known_deaths_excluded_n": 41,
+          "deaths_by_12_months": 166,
+          "censored_before_12_months": 40,
+          "zero_post_landmark_followup_n": 39,
+          "at_risk_immediately_before_12_months": 10530,
+          "mortality_percent": 1.5537367518525191,
+          "lower95_percent": 1.335947526225334,
+          "upper95_percent": 1.8067041751884783,
+          "method": "Unweighted interview-date Kaplan-Meier; Greenwood log-log 95% CI; independent censoring assumed",
+          "horizon": "12 calendar months, not source-wave annualization"
+        },
+        {
+          "analysis": "anniversary_month_deaths_after_horizon",
+          "source": "HRS (United States)",
+          "eligible_n": 10764,
+          "km_included_n": 10723,
+          "unresolved_known_deaths_excluded_n": 41,
+          "deaths_by_12_months": 153,
+          "censored_before_12_months": 40,
+          "zero_post_landmark_followup_n": 39,
+          "at_risk_immediately_before_12_months": 10530,
+          "mortality_percent": 1.4320479221266447,
+          "lower95_percent": 1.2234869600324494,
+          "upper95_percent": 1.6758584476808558,
+          "method": "Unweighted interview-date Kaplan-Meier; Greenwood log-log 95% CI; independent censoring assumed",
+          "horizon": "12 calendar months, not source-wave annualization"
+        },
+        {
+          "analysis": "same_month_death_at_month_zero",
+          "source": "HRS (United States)",
+          "eligible_n": 10764,
+          "km_included_n": 10723,
+          "unresolved_known_deaths_excluded_n": 41,
+          "deaths_by_12_months": 166,
+          "censored_before_12_months": 40,
+          "zero_post_landmark_followup_n": 39,
+          "at_risk_immediately_before_12_months": 10530,
+          "mortality_percent": 1.5537032356882419,
+          "lower95_percent": 1.3359186341531215,
+          "upper95_percent": 1.8066653090560658,
+          "method": "Unweighted interview-date Kaplan-Meier; Greenwood log-log 95% CI; independent censoring assumed",
+          "horizon": "12 calendar months, not source-wave annualization"
+        },
+        {
+          "analysis": "same_month_death_at_month_one",
+          "source": "HRS (United States)",
+          "eligible_n": 10764,
+          "km_included_n": 10723,
+          "unresolved_known_deaths_excluded_n": 41,
+          "deaths_by_12_months": 166,
+          "censored_before_12_months": 40,
+          "zero_post_landmark_followup_n": 39,
+          "at_risk_immediately_before_12_months": 10530,
+          "mortality_percent": 1.5537367518525191,
+          "lower95_percent": 1.335947526225334,
+          "upper95_percent": 1.8067041751884783,
+          "method": "Unweighted interview-date Kaplan-Meier; Greenwood log-log 95% CI; independent censoring assumed",
+          "horizon": "12 calendar months, not source-wave annualization"
+        }
+      ],
+      "denominator_flow": [
+        {
+          "reason": "documented_living_censoring",
+          "n": 7372
+        },
+        {
+          "reason": "interview_month_death_or_after_horizon",
+          "n": 2718
+        },
+        {
+          "reason": "known_death_without_identifiable_event_time_or_horizon",
+          "n": 41
+        },
+        {
+          "reason": "later_living_or_later_death_interval",
+          "n": 633
+        }
+      ],
+      "notes": [
+        "All 10,764 eligible HRS participants were assessed; missing covariates or self-rated health did not restrict this roster.",
+        "The 41 exclusions are confirmed deaths without sufficient interview event-time or horizon evidence, not assumed surviving persons.",
+        "CI is the unweighted Kaplan–Meier Greenwood log-log 95% interval and assumes independent censoring. It does not account for unresolved date ascertainment.",
+        "Deaths in anniversary month 12 count in the primary calendar-month convention; the sensitivity moves all 13 to after the horizon. The single landmark-month death is assigned month 0.5, with 0- and 1-month alternatives."
+      ],
+      "source_files": [
+        "HRS_one_year_KM_estimates.csv",
+        "HRS_one_year_denominator_flow.csv"
+      ]
+    },
+    {
+      "label": "S13B",
+      "title": "One-year mortality identification bounds in all eligible participants",
+      "headers": [
+        "source",
+        "analysis",
+        "eligible_n",
+        "definitely_dead_by_one_year_n",
+        "definitely_alive_at_one_year_n",
+        "unresolved_n",
+        "anniversary_month_possible_n",
+        "date_source_disagreement_n",
+        "date_vs_living_conflict_n",
+        "lower_identification_bound_percent",
+        "upper_identification_bound_percent",
+        "interval_type"
+      ],
+      "rows": [
+        {
+          "source": "CHARLS (China)",
+          "analysis": "all_available_sources",
+          "eligible_n": 5353,
+          "definitely_dead_by_one_year_n": 0,
+          "definitely_alive_at_one_year_n": 5097,
+          "unresolved_n": 256,
+          "anniversary_month_possible_n": 0,
+          "date_source_disagreement_n": 0,
+          "date_vs_living_conflict_n": 0,
+          "lower_identification_bound_percent": 0.0,
+          "upper_identification_bound_percent": 4.782365028955725,
+          "interval_type": "Identification bounds, NOT a 95% confidence interval"
+        },
+        {
+          "source": "HRS (United States)",
+          "analysis": "interview_sources_only",
+          "eligible_n": 10764,
+          "definitely_dead_by_one_year_n": 154,
+          "definitely_alive_at_one_year_n": 10516,
+          "unresolved_n": 94,
+          "anniversary_month_possible_n": 13,
+          "date_source_disagreement_n": 0,
+          "date_vs_living_conflict_n": 0,
+          "lower_identification_bound_percent": 1.4306949089557786,
+          "upper_identification_bound_percent": 2.303976217019695,
+          "interval_type": "Identification bounds, NOT a 95% confidence interval"
+        },
+        {
+          "source": "HRS (United States)",
+          "analysis": "including_NDI_year_or_quarter",
+          "eligible_n": 10764,
+          "definitely_dead_by_one_year_n": 163,
+          "definitely_alive_at_one_year_n": 10537,
+          "unresolved_n": 64,
+          "anniversary_month_possible_n": 15,
+          "date_source_disagreement_n": 101,
+          "date_vs_living_conflict_n": 22,
+          "lower_identification_bound_percent": 1.5143069490895578,
+          "upper_identification_bound_percent": 2.1088814567075436,
+          "interval_type": "Identification bounds, NOT a 95% confidence interval"
+        },
+        {
+          "source": "ELSA (England)",
+          "analysis": "all_available_sources",
+          "eligible_n": 3193,
+          "definitely_dead_by_one_year_n": 6,
+          "definitely_alive_at_one_year_n": 2995,
+          "unresolved_n": 192,
+          "anniversary_month_possible_n": 2,
+          "date_source_disagreement_n": 0,
+          "date_vs_living_conflict_n": 0,
+          "lower_identification_bound_percent": 0.18791105543376135,
+          "upper_identification_bound_percent": 6.201064829314125,
+          "interval_type": "Identification bounds, NOT a 95% confidence interval"
+        },
+        {
+          "source": "All three primary cohorts",
+          "analysis": "sample_count_weighted_identification_bounds",
+          "eligible_n": 19310,
+          "definitely_dead_by_one_year_n": 169,
+          "definitely_alive_at_one_year_n": 18629,
+          "unresolved_n": 512,
+          "anniversary_month_possible_n": 17,
+          "date_source_disagreement_n": 101,
+          "date_vs_living_conflict_n": 22,
+          "lower_identification_bound_percent": 0.8751941998964268,
+          "upper_identification_bound_percent": 3.5266701191092698,
+          "interval_type": "Identification bounds, NOT a pooled KM estimate or 95% CI; sample-count weighting"
+        }
+      ],
+      "notes": [
+        "Bounds are D/N to (D+U)/N, not 95% confidence intervals; D denotes definitely dead before the anniversary and U unresolved. Anniversary-month deaths remain unresolved when days are unavailable.",
+        "The all-source HRS row includes NDI year/quarter intervals and source-3 death-report upper bounds; report dates do not prove survival to that date.",
+        "The combined row weights by sample counts and does not use the equal-source target of the main adjusted analyses.",
+        "Zero as the CHARLS lower bound does not mean that there were no deaths. Available dates could not establish which known deaths occurred within one year."
+      ],
+      "source_files": [
+        "one_year_identification_bounds.csv"
+      ]
+    }
+  ]
+}

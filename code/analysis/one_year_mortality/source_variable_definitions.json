@@ -1,0 +1,282 @@
+[
+  {
+    "table_name": "hrs_2022_tracker_trk2022tr_r",
+    "variable_name": "EXDEATHMO",
+    "variable_label": "MONTH OF DEATH",
+    "arrow_type": "int64",
+    "source_type": "dta",
+    "value_labels_json": "{\"1\": \"January\", \"2\": \"February\", \"3\": \"March\", \"4\": \"April\", \"5\": \"May\", \"6\": \"June\", \"7\": \"July\", \"8\": \"August\", \"9\": \"September\", \"10\": \"October\", \"11\": \"November\", \"12\": \"December\", \"Blank\": \"No Information\"}",
+    "value_label_count": 13,
+    "codebook_source": "<local>/data/HRS/trk2022v1.zip::trk2022TR_R.txt"
+  },
+  {
+    "table_name": "hrs_2022_tracker_trk2022tr_r",
+    "variable_name": "EXDEATHYR",
+    "variable_label": "YEAR OF DEATH",
+    "arrow_type": "int64",
+    "source_type": "dta",
+    "value_labels_json": "{\"Blank\": \"No Information\"}",
+    "value_label_count": 1,
+    "codebook_source": "<local>/data/HRS/trk2022v1.zip::trk2022TR_R.txt"
+  },
+  {
+    "table_name": "hrs_2022_tracker_trk2022tr_r",
+    "variable_name": "EXDODSOURCE",
+    "variable_label": "SOURCE OF EXIT DATE OF DEATH",
+    "arrow_type": "int64",
+    "source_type": "dta",
+    "value_labels_json": "{\"1\": \"Respondent's Exit Interview\", \"2\": \"Spouse's Core Interview\", \"Blank\": \"Not known to be deceased through an exit interview\"}",
+    "value_label_count": 3,
+    "codebook_source": "<local>/data/HRS/trk2022v1.zip::trk2022TR_R.txt"
+  },
+  {
+    "table_name": "hrs_2022_tracker_trk2022tr_r",
+    "variable_name": "KNOWNDECEASEDMO",
+    "variable_label": "KNOWN DECEASED - MONTH",
+    "arrow_type": "int64",
+    "source_type": "dta",
+    "value_labels_json": "{\"1\": \"January\", \"2\": \"February\", \"3\": \"March\", \"4\": \"April\", \"5\": \"May\", \"6\": \"June\", \"7\": \"July\", \"8\": \"August\", \"9\": \"September\", \"10\": \"October\", \"11\": \"November\", \"12\": \"December\", \"98\": \"Month unknown\", \"Blank\": \"Blank (Inapp.)\"}",
+    "value_label_count": 14,
+    "codebook_source": "<local>/data/HRS/trk2022v1.zip::trk2022TR_R.txt"
+  },
+  {
+    "table_name": "hrs_2022_tracker_trk2022tr_r",
+    "variable_name": "KNOWNDECEASEDSOURCE",
+    "variable_label": "KNOWN DECEASED - SOURCE",
+    "arrow_type": "int64",
+    "source_type": "dta",
+    "value_labels_json": "{\"1\": \"Respondent's exit interview\", \"2\": \"Core interview of respondent's spouse/partner\", \"3\": \"Date respondent was reported deceased during field activity\", \"4\": \"Imputed date\", \"Blank\": \"Blank (Inapp.)\"}",
+    "value_label_count": 5,
+    "codebook_source": "<local>/data/HRS/trk2022v1.zip::trk2022TR_R.txt"
+  },
+  {
+    "table_name": "hrs_2022_tracker_trk2022tr_r",
+    "variable_name": "KNOWNDECEASEDYR",
+    "variable_label": "KNOWN DECEASED - YEAR",
+    "arrow_type": "int64",
+    "source_type": "dta",
+    "value_labels_json": "{\"Blank\": \"Blank (Inapp.)\"}",
+    "value_label_count": 1,
+    "codebook_source": "<local>/data/HRS/trk2022v1.zip::trk2022TR_R.txt"
+  },
+  {
+    "table_name": "hrs_2022_tracker_trk2022tr_r",
+    "variable_name": "LASTALIVEMO",
+    "variable_label": "LAST ALIVE - MONTH",
+    "arrow_type": "int64",
+    "source_type": "dta",
+    "value_labels_json": "{\"1\": \"January\", \"2\": \"February\", \"3\": \"March\", \"4\": \"April\", \"5\": \"May\", \"6\": \"June\", \"7\": \"July\", \"8\": \"August\", \"9\": \"September\", \"10\": \"October\", \"11\": \"November\", \"12\": \"December\"}",
+    "value_label_count": 12,
+    "codebook_source": "<local>/data/HRS/trk2022v1.zip::trk2022TR_R.txt"
+  },
+  {
+    "table_name": "hrs_2022_tracker_trk2022tr_r",
+    "variable_name": "LASTALIVESOURCE",
+    "variable_label": "LAST ALIVE - SOURCE",
+    "arrow_type": "int64",
+    "source_type": "dta",
+    "value_labels_json": "{\"1\": \"Respondent's core interview\", \"2\": \"Core interview of respondent's spouse/partner (during which respondent was reported alive)\", \"3\": \"Date respondent was last contacted or reported alive during field activity\", \"4\": \"Imputed date\"}",
+    "value_label_count": 4,
+    "codebook_source": "<local>/data/HRS/trk2022v1.zip::trk2022TR_R.txt"
+  },
+  {
+    "table_name": "hrs_2022_tracker_trk2022tr_r",
+    "variable_name": "LASTALIVEYR",
+    "variable_label": "LAST ALIVE - YEAR",
+    "arrow_type": "int64",
+    "source_type": "dta",
+    "value_labels_json": NaN,
+    "value_label_count": 0,
+    "codebook_source": NaN
+  },
+  {
+    "table_name": "hrs_2022_tracker_trk2022tr_r",
+    "variable_name": "NMONTH",
+    "variable_label": "NDI MONTH OF DEATH",
+    "arrow_type": "int64",
+    "source_type": "dta",
+    "value_labels_json": "{\"1\": \"Quarter 1 (Jan, Feb, March)\", \"2\": \"Quarter 2 (April, May, June)\", \"3\": \"Quarter 3 (July , Aug, Sept)\", \"4\": \"Quarter 4 (Oct, Nov, Dec)\", \"Blank\": \"No Information\"}",
+    "value_label_count": 5,
+    "codebook_source": "<local>/data/HRS/trk2022v1.zip::trk2022TR_R.txt"
+  },
+  {
+    "table_name": "hrs_2022_tracker_trk2022tr_r",
+    "variable_name": "NSCORE",
+    "variable_label": "NDI MATCH SCORE",
+    "arrow_type": "int64",
+    "source_type": "dta",
+    "value_labels_json": "{\"Blank\": \"Not listed as deceased\"}",
+    "value_label_count": 1,
+    "codebook_source": "<local>/data/HRS/trk2022v1.zip::trk2022TR_R.txt"
+  },
+  {
+    "table_name": "hrs_2022_tracker_trk2022tr_r",
+    "variable_name": "NYEAR",
+    "variable_label": "NDI YEAR OF DEATH",
+    "arrow_type": "int64",
+    "source_type": "dta",
+    "value_labels_json": NaN,
+    "value_label_count": 0,
+    "codebook_source": NaN
+  },
+  {
+    "table_name": "hrs_2022_tracker_trk2022tr_r",
+    "variable_name": "VERSION",
+    "variable_label": "TRACKER FILE VERSION NUMBER",
+    "arrow_type": "int64",
+    "source_type": "dta",
+    "value_labels_json": "{\"1\": \"HRS 2022 Final Tracker December 2025\"}",
+    "value_label_count": 1,
+    "codebook_source": "<local>/data/HRS/trk2022v1.zip::trk2022TR_R.txt"
+  },
+  {
+    "wave": "2020charls",
+    "table_name": "w2020_exitmoduledta",
+    "column_name": "exb001_1",
+    "var_label": "Year of Death"
+  },
+  {
+    "wave": "2020charls",
+    "table_name": "w2020_exitmoduledta",
+    "column_name": "exb001_2",
+    "var_label": "Month of Death"
+  },
+  {
+    "wave": "2020charls",
+    "table_name": "w2020_exitmoduledta",
+    "column_name": "exb001_3",
+    "var_label": "Day of Death"
+  },
+  {
+    "wave": "2020charls",
+    "table_name": "w2020_sampleinfordta",
+    "column_name": "died",
+    "var_label": "Whether Individual Died"
+  },
+  {
+    "wave": "2020charls",
+    "table_name": "w2020_sampleinfordta",
+    "column_name": "iyear",
+    "var_label": "Interview Year"
+  },
+  {
+    "wave": "2020charls",
+    "table_name": "w2020_sampleinfordta",
+    "column_name": "imonth",
+    "var_label": "Interview Month"
+  },
+  {
+    "wave": "2020charls",
+    "table_name": "w2020_sampleinfordta",
+    "column_name": "died",
+    "code": "0",
+    "label": "0 Alive"
+  },
+  {
+    "wave": "2020charls",
+    "table_name": "w2020_sampleinfordta",
+    "column_name": "died",
+    "code": "1",
+    "label": "1 Died"
+  },
+  {
+    "cohort": "ELSA",
+    "table": "wave_standard__h_elsa_eol_a2",
+    "variable": "raxseason",
+    "label": "raxseason: r death season in eol ivw",
+    "value_labels": {
+      "-4": ".d:DK",
+      "1": "1.Winter (Dec to Feb)",
+      "2": "2.Spring (March to May)",
+      "3": "3.Summer (June to Aug)",
+      "4": "4.Autumn (Sept to Nov)"
+    },
+    "source": "<local>/5.<cohort-download>xy20260707182419/2. ELSA 英国\\Raw_data\\h_elsa_eol_a2.dta"
+  },
+  {
+    "cohort": "ELSA",
+    "table": "wave_standard__h_elsa_eol_a2",
+    "variable": "raxyear",
+    "label": "raxyear: r death year in eol ivw",
+    "value_labels": null,
+    "source": "<local>/5.<cohort-download>xy20260707182419/2. ELSA 英国\\Raw_data\\h_elsa_eol_a2.dta"
+  },
+  {
+    "cohort": "ELSA",
+    "table": "wave_standard__h_elsa_eol_a2",
+    "variable": "raxtiwy",
+    "label": "raxtiwy: r eol interview year",
+    "value_labels": null,
+    "source": "<local>/5.<cohort-download>xy20260707182419/2. ELSA 英国\\Raw_data\\h_elsa_eol_a2.dta"
+  },
+  {
+    "cohort": "ELSA",
+    "table": "wave_standard__h_elsa_eol_a2",
+    "variable": "raxtiwm",
+    "label": "raxtiwm: r eol interview month",
+    "value_labels": null,
+    "source": "<local>/5.<cohort-download>xy20260707182419/2. ELSA 英国\\Raw_data\\h_elsa_eol_a2.dta"
+  },
+  {
+    "cohort": "ELSA",
+    "table": "wave_standard__elsa_endoflife_w6archive",
+    "variable": "DVEiDateS",
+    "label": "DV: Season of death (recoded for non-disclosure)",
+    "value_labels": {
+      "-8": "Don't know",
+      "1": "Winter (Dec to Feb)",
+      "2": "Spring (March to May)",
+      "3": "Summer (June to Aug)",
+      "4": "Autumn (Sept to Nov)"
+    },
+    "source": "<local>/5.<cohort-download>xy20260707182419/2. ELSA 英国\\Raw_data\\wave6\\elsa_endoflife_w6archive.dta"
+  },
+  {
+    "cohort": "ELSA",
+    "table": "wave_standard__elsa_endoflife_w6archive",
+    "variable": "EiDateY",
+    "label": "Year of death",
+    "value_labels": {
+      "-9": "Refused",
+      "-8": "Don't know",
+      "-1": "Not applicable"
+    },
+    "source": "<local>/5.<cohort-download>xy20260707182419/2. ELSA 英国\\Raw_data\\wave6\\elsa_endoflife_w6archive.dta"
+  },
+  {
+    "cohort": "ELSA",
+    "table": "wave_standard__elsa_endoflife_w6archive",
+    "variable": "EIDatLaMM",
+    "label": "Date of last ELSA interview for the deceased (Month)",
+    "value_labels": {
+      "-9": "Refused",
+      "-8": "Don't know",
+      "-1": "Not applicable",
+      "1": "January",
+      "2": "February",
+      "3": "March",
+      "4": "April",
+      "5": "May",
+      "6": "June",
+      "7": "July",
+      "8": "August",
+      "9": "September",
+      "10": "October",
+      "11": "November",
+      "12": "December"
+    },
+    "source": "<local>/5.<cohort-download>xy20260707182419/2. ELSA 英国\\Raw_data\\wave6\\elsa_endoflife_w6archive.dta"
+  },
+  {
+    "cohort": "ELSA",
+    "table": "wave_standard__elsa_endoflife_w6archive",
+    "variable": "EIDatLaYY",
+    "label": "Date of last ELSA interview for the deceased (Year)",
+    "value_labels": {
+      "-9": "Refused",
+      "-8": "Don't know",
+      "-1": "Not applicable"
+    },
+    "source": "<local>/5.<cohort-download>xy20260707182419/2. ELSA 英国\\Raw_data\\wave6\\elsa_endoflife_w6archive.dta"
+  }
+]

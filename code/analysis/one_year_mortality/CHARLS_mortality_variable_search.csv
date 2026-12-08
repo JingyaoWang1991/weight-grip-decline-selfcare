@@ -1,0 +1,396 @@
+﻿wave,table_name,column_name,var_label
+2008charls,w2008_demographics20101118dta,A042,WHAT WAS THE CAUSE OF HIS/HER DEATH?
+2008charls,w2008_family20101118dta,BD002,THE NUMBER OF SIBLINGS DIED BEYOND AGE 10
+2008charls,w2008_family20101118dta,BD012,THE NUMBER OF SIBLINGS OF YOUR SPOUSE DIED BEYOND AGE 10
+2008charls,w2008_parents20101118dta,BA024,the cause of DEATH
+2008charls,w2008_sibling20101118dta,BD003,HOW OLD WAS HE OR SHE WHEN HE OR SHE DIED
+2008charls,w2008_sibling20101118dta,BD013,HOW OLD WAS HE OR SHE WHEN HE OR SHE DIED
+2011charls,w2011_communitydta,jf017_1,Num. of Deaths In the Past 3 Years
+2011charls,w2011_communitydta,jf017_2,Num. of People Who are Died of Suicide in the Past 3 Years
+2011charls,w2011_communitydta,jf018_2_1_,Num. of Deaths
+2011charls,w2011_communitydta,jf018_2_2_,Num. of Deaths
+2011charls,w2011_communitydta,jf018_2_3_,Num. of Deaths
+2011charls,w2011_familyinformationdta,cb043,Num. of Adopted or Forster Children Who are Died
+2012charls,w2012_familyinformationdta,cb043,Num. of Adopted or Forster Children Who are Died
+2013charls,w2013_exitinterviewdta,exb001_1,The Date on Which R Died (Year)
+2013charls,w2013_exitinterviewdta,exb001_2,The Date on Which R Died (Month)
+2013charls,w2013_exitinterviewdta,exb003,R'S Death Place
+2013charls,w2013_exitinterviewdta,exb007,R Have the Death Certificate
+2013charls,w2013_exitinterviewdta,exb008,Where Did R'S Death Certificate Filed
+2013charls,w2013_exitinterviewdta,exb009,Death Was Expected
+2013charls,w2013_exitinterviewdta,exb010,How Long Was It between the Illness and the Death
+2013charls,w2013_exitinterviewdta,exeg000_w2,Death in Hospital
+2013charls,w2013_exitinterviewdta,exeg003_w2,In Hospital One Month Before Death
+2013charls,w2013_exitinterviewdta,exeg004_w2,In Hospital One Year Before Death
+2013charls,w2013_exitinterviewdta,exf004,Proceed Retirement Before He/She Died
+2013charls,w2013_exitinterviewdta,exf017,Life Insurance Pay Upon the Death (Yuan)
+2013charls,w2013_exitinterviewdta,exg001,Own the House Before Death
+2013charls,w2013_exitinterviewdta,exg010_1_,Own the House Before Death
+2013charls,w2013_exitinterviewdta,exg010_2_,Own the House Before Death
+2013charls,w2013_exitinterviewdta,exg021,Have Will Before Death
+2013charls,w2013_familyinformationdta,cc004_1_1_,Number of Your Deceased Older Brothers
+2013charls,w2013_familyinformationdta,cc004_1_2_,Number of Your Spouse's Deceased Older Brothers
+2013charls,w2013_familyinformationdta,cc004_2_1_,Number of Your Deceased Younger Brothers
+2013charls,w2013_familyinformationdta,cc004_2_2_,Number of Your Spouse's Deceased Younger Brothers
+2013charls,w2013_familyinformationdta,cc004_3_1_,Number of Your Deceased Older Sisters
+2013charls,w2013_familyinformationdta,cc004_3_2_,Number of Your Spouse's Deceased Older Sisters
+2013charls,w2013_familyinformationdta,cc004_4_1_,Number of Your Deceased Younger Sisters
+2013charls,w2013_familyinformationdta,cc004_4_2_,Number of Your Spouse's Deceased Younger Sisters
+2013charls,w2013_familyinformationdta,cb003,Num of Deceased Biological Children
+2013charls,w2013_familyinformationdta,cb003_w2_1_1_,Indicator of Deceased Biological Children
+2013charls,w2013_familyinformationdta,cb003_w2_1_2_,Indicator of Deceased Biological Children
+2013charls,w2013_familyinformationdta,cb003_w2_1_3_,Indicator of Deceased Biological Children
+2013charls,w2013_familyinformationdta,cb003_w2_1_4_,Indicator of Deceased Biological Children
+2013charls,w2013_familyinformationdta,cb003_w2_1_5_,Indicator of Deceased Biological Children
+2013charls,w2013_familyinformationdta,cb007_1_1_,Death Year
+2013charls,w2013_familyinformationdta,cb007_2_1_,Death Month
+2013charls,w2013_familyinformationdta,cb007_1_2_,Death Year
+2013charls,w2013_familyinformationdta,cb007_2_2_,Death Month
+2013charls,w2013_familyinformationdta,cb007_1_3_,Death Year
+2013charls,w2013_familyinformationdta,cb007_2_3_,Death Month
+2013charls,w2013_familyinformationdta,cb007_1_4_,Death Year
+2013charls,w2013_familyinformationdta,cb007_2_4_,Death Month
+2013charls,w2013_familyinformationdta,cb011,Number of Deceased Adopted/Foster/Step Children
+2013charls,w2013_familyinformationdta,cb011_w2_1_1_,Indicator of Deceased Adopted/Foster/Step Children
+2013charls,w2013_familyinformationdta,cb011_w2_1_2_,Indicator of Deceased Adopted/Foster/Step Children
+2013charls,w2013_familyinformationdta,cb011_w2_1_3_,Indicator of Deceased Adopted/Foster/Step Children
+2013charls,w2013_familyinformationdta,cb011_w2_1_4_,Indicator of Deceased Adopted/Foster/Step Children
+2013charls,w2013_familyinformationdta,cb015_1_1_,Death Year
+2013charls,w2013_familyinformationdta,cb015_2_1_,Death Month
+2013charls,w2013_familyinformationdta,cb015_1_2_,Death Year
+2013charls,w2013_familyinformationdta,cb015_2_2_,Death Month
+2013charls,w2013_familyinformationdta,cb019,Number of Deceased Biological Children
+2013charls,w2013_familyinformationdta,cb019_w2_1_1_,Indicator of Deceased Biological Children
+2013charls,w2013_familyinformationdta,cb019_w2_1_2_,Indicator of Deceased Biological Children
+2013charls,w2013_familyinformationdta,cb019_w2_1_3_,Indicator of Deceased Biological Children
+2013charls,w2013_familyinformationdta,cb019_w2_1_4_,Indicator of Deceased Biological Children
+2013charls,w2013_familyinformationdta,cb019_w2_1_5_,Indicator of Deceased Biological Children
+2013charls,w2013_familyinformationdta,cb023_1_1_,Death Year
+2013charls,w2013_familyinformationdta,cb023_2_1_,Death Month
+2013charls,w2013_familyinformationdta,cb023_1_2_,Death Year
+2013charls,w2013_familyinformationdta,cb023_2_2_,Death Month
+2013charls,w2013_familyinformationdta,cb023_1_3_,Death Year
+2013charls,w2013_familyinformationdta,cb023_2_3_,Death Month
+2013charls,w2013_familyinformationdta,cb023_1_4_,Death Year
+2013charls,w2013_familyinformationdta,cb023_2_4_,Death Month
+2013charls,w2013_familyinformationdta,cb023_1_5_,Death Year
+2013charls,w2013_familyinformationdta,cb023_2_5_,Death Month
+2013charls,w2013_familyinformationdta,cb027,Number of Deceased Your Own Biological Children
+2013charls,w2013_familyinformationdta,cb027_w2_1_1_,Indicator of Deceased Your Own Biological Children
+2013charls,w2013_familyinformationdta,cb027_w2_1_2_,Indicator of Deceased Your Own Biological Children
+2013charls,w2013_familyinformationdta,cb027_w2_1_3_,Indicator of Deceased Your Own Biological Children
+2013charls,w2013_familyinformationdta,cb031_1_1_,Death Year
+2013charls,w2013_familyinformationdta,cb031_2_1_,Death Month
+2013charls,w2013_familyinformationdta,cb031_1_2_,Death Year
+2013charls,w2013_familyinformationdta,cb031_2_2_,Death Month
+2013charls,w2013_familyinformationdta,cb035,Number of Deceased Your Own Biological Children
+2013charls,w2013_familyinformationdta,cb035_w2_1_1_,Indicator of Deceased Your Spouse's Own Biological Children
+2013charls,w2013_familyinformationdta,cb035_w2_1_2_,Indicator of Deceased Your Spouse's Own Biological Children
+2013charls,w2013_familyinformationdta,cb035_w2_1_3_,Indicator of Deceased Your Spouse's Own Biological Children
+2013charls,w2013_familyinformationdta,cb039_1_1_,Death Year
+2013charls,w2013_familyinformationdta,cb039_2_1_,Death Month
+2013charls,w2013_familyinformationdta,cb039_1_2_,Death Year
+2013charls,w2013_familyinformationdta,cb039_2_2_,Death Month
+2013charls,w2013_familyinformationdta,cb039_1_3_,Death Year
+2013charls,w2013_familyinformationdta,cb039_2_3_,Death Month
+2013charls,w2013_familyinformationdta,cb043,Number of Deceased Your and Your Spouse's Adopted/Foster/Step Children
+2013charls,w2013_familyinformationdta,cb043_w2_1_1_,Indicator of Deceased Your Spouse's Adopted/Foster/Step Children
+2013charls,w2013_familyinformationdta,cb047_1_1_,Death Year
+2013charls,w2013_familyinformationdta,cb047_2_1_,Death Month
+2013charls,w2013_householdincomedta,ha007_w2_1,Ownership Status Changes Beacuse of Death
+2013charls,w2013_householdincomedta,ha007_w2_2,Proportion of Ownership Before Death
+2013charls,w2013_verbalautopsydta,va2a110,What Is Your Relationship to the Deceased?
+2013charls,w2013_verbalautopsydta,va2a115,Ever Lived with Deceased
+2013charls,w2013_verbalautopsydta,va1a210_1,Year of the Deceased Birthday
+2013charls,w2013_verbalautopsydta,va1a210_2,Month of the Deceased Birthday
+2013charls,w2013_verbalautopsydta,va1a210_3,Day of the Deceased Birthday
+2013charls,w2013_verbalautopsydta,va1a240,How Old Was The Deceased When S/He Died?
+2013charls,w2013_verbalautopsydta,va1a400,Died 42 Days~1 Year After Being Pregnant or Delivering a Baby?
+2013charls,w2013_verbalautopsydta,va1a540,Normal Residence 1 to 5 Years Before Death
+2013charls,w2013_verbalautopsydta,va1a540_1,Province of Normal Residence 1 to 5 Years Before Death
+2013charls,w2013_verbalautopsydta,va1a720,the Death Registered Place
+2013charls,w2013_verbalautopsydta,va1a720_1,Province of the Death Registered Place
+2013charls,w2013_verbalautopsydta,vas41, the Illness/Events That Led to Her/His Death?
+2013charls,w2013_verbalautopsydta,vas42,Cause of Death 1 According to Respondent
+2013charls,w2013_verbalautopsydta,vas43,Cause of Death 2 According to Respondent
+2013charls,w2013_verbalautopsydta,va3a300,For How Long Was S/He Ill Before S/He Died?
+2013charls,w2013_verbalautopsydta,va3a300_1,Number of Days of Illness Before S/He Died
+2013charls,w2013_verbalautopsydta,va3a300_2,Number of Weeks of Illness Before S/He Died
+2013charls,w2013_verbalautopsydta,va3e100,Suffer from Any Injury or Accident That Led to Her/His Death?
+2013charls,w2013_verbalautopsydta,va3e340,Did Any Plant/Animal/Insect Bite or Sting Led to Her/His Death?
+2013charls,w2013_verbalautopsydta,va3c100,"Was She Neither Pregnant, Nor Delivered, Within 6 Weeks of Her Death?"
+2013charls,w2013_verbalautopsydta,va3b350,For How Long Before Death Did S/He Have Severe Abdominal Pain?
+2013charls,w2013_verbalautopsydta,va3b560,"During the Illness That Led to Death, Did S/He Have Any Skin Rash?"
+2013charls,w2013_verbalautopsydta,va3g110,Did S/He Receive any Treatment for the Illness That Led to Death?
+2013charls,w2013_verbalautopsydta,va3g180,Did S/He Have the Operation within 1 Month Before Death?
+2013charls,w2013_verbalautopsydta,va4a100,"In the Final Days Before Death, did S/He go to a Hospital or Health Facility?"
+2013charls,w2013_verbalautopsydta,va4a170,"In the Final Days Before Death, Was Traditional Medicine Used?"
+2013charls,w2013_verbalautopsydta,va4a180,"In the Final Days Before Death, Did Anyone Use a Phone to Call for Help?"
+2013charls,w2013_weightsdta,HH_L_Died,Whether All Respondents Died in Longitudinal Household
+2013charls,w2013_weightsdta,INDV_L_Died,Whether Respondent Died in Longitudinal Sample
+2014charls,w2014_demographicbackgroundsdta,p009_1_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,p009_2_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,p009_3_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,p019_1_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,p019_2_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,p019_3_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,childyear_1_,The Birth Year of Child
+2014charls,w2014_demographicbackgroundsdta,childyear_2_,The Birth Year of Child
+2014charls,w2014_demographicbackgroundsdta,childyear_3_,The Birth Year of Child
+2014charls,w2014_demographicbackgroundsdta,childyear_4_,The Birth Year of Child
+2014charls,w2014_demographicbackgroundsdta,childyear_5_,The Birth Year of Child
+2014charls,w2014_demographicbackgroundsdta,childyear_6_,The Birth Year of Child
+2014charls,w2014_demographicbackgroundsdta,childyear_7_,The Birth Year of Child
+2014charls,w2014_demographicbackgroundsdta,childyear_8_,The Birth Year of Child
+2014charls,w2014_demographicbackgroundsdta,childyear_9_,The Birth Year of Child
+2014charls,w2014_demographicbackgroundsdta,childyear_10_,The Birth Year of Child
+2014charls,w2014_demographicbackgroundsdta,childyear_11_,The Birth Year of Child
+2014charls,w2014_demographicbackgroundsdta,childyear_12_,The Birth Year of Child
+2014charls,w2014_demographicbackgroundsdta,childyear_13_,The Birth Year of Child
+2014charls,w2014_demographicbackgroundsdta,childyear_14_,The Birth Year of Child
+2014charls,w2014_demographicbackgroundsdta,childyear_15_,The Birth Year of Child
+2014charls,w2014_demographicbackgroundsdta,childyear_16_,The Birth Year of Child
+2014charls,w2014_demographicbackgroundsdta,childyear_17_,The Birth Year of Child
+2014charls,w2014_demographicbackgroundsdta,childyear_18_,The Birth Year of Child
+2014charls,w2014_demographicbackgroundsdta,childmonth_1_,The Birth Month of Child
+2014charls,w2014_demographicbackgroundsdta,childmonth_2_,The Birth Month of Child
+2014charls,w2014_demographicbackgroundsdta,childmonth_3_,The Birth Month of Child
+2014charls,w2014_demographicbackgroundsdta,childmonth_4_,The Birth Month of Child
+2014charls,w2014_demographicbackgroundsdta,childmonth_5_,The Birth Month of Child
+2014charls,w2014_demographicbackgroundsdta,childmonth_6_,The Birth Month of Child
+2014charls,w2014_demographicbackgroundsdta,childmonth_7_,The Birth Month of Child
+2014charls,w2014_demographicbackgroundsdta,childmonth_8_,The Birth Month of Child
+2014charls,w2014_demographicbackgroundsdta,childmonth_9_,The Birth Month of Child
+2014charls,w2014_demographicbackgroundsdta,childmonth_10_,The Birth Month of Child
+2014charls,w2014_demographicbackgroundsdta,childmonth_11_,The Birth Month of Child
+2014charls,w2014_demographicbackgroundsdta,childmonth_12_,The Birth Month of Child
+2014charls,w2014_demographicbackgroundsdta,childmonth_13_,The Birth Month of Child
+2014charls,w2014_demographicbackgroundsdta,childmonth_14_,The Birth Month of Child
+2014charls,w2014_demographicbackgroundsdta,childmonth_15_,The Birth Month of Child
+2014charls,w2014_demographicbackgroundsdta,childmonth_16_,The Birth Month of Child
+2014charls,w2014_demographicbackgroundsdta,childmonth_17_,The Birth Month of Child
+2014charls,w2014_demographicbackgroundsdta,childmonth_18_,The Birth Month of Child
+2014charls,w2014_demographicbackgroundsdta,c001a_1_1_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_1_2_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_1_3_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_1_4_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_1_5_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_1_6_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_1_7_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_1_8_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_1_9_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_1_10_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_1_11_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_2_1_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_2_2_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_2_3_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_2_4_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_2_5_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_2_6_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_2_7_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_2_8_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_2_9_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_2_10_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c001a_2_11_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c014_1_1_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c014_1_2_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c014_1_3_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c014_1_4_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c014_1_5_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c014_1_6_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c014_1_8_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c014_2_1_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c014_2_2_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c014_2_3_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c014_2_4_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c014_2_5_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c014_2_6_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c014_2_8_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c023_1_1_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c023_1_2_,The Year of Death
+2014charls,w2014_demographicbackgroundsdta,c023_2_1_,The Month of Death
+2014charls,w2014_demographicbackgroundsdta,c023_2_2_,The Month of Death
+2014charls,w2014_familyinformationdta,b1,Number of Died Siblings
+2014charls,w2014_familyinformationdta,b11_1_,Death Year of the 1_th Sibling
+2014charls,w2014_familyinformationdta,b11_2_,Death Year of the 2_th Sibling
+2014charls,w2014_familyinformationdta,b11_3_,Death Year of the 3_th Sibling
+2014charls,w2014_familyinformationdta,b11_4_,Death Year of the 4_th Sibling
+2014charls,w2014_familyinformationdta,b11_5_,Death Year of the 5_th Sibling
+2014charls,w2014_familyinformationdta,b11_6_,Death Year of the 6_th Sibling
+2014charls,w2014_familyinformationdta,b11_7_,Death Year of the 7_th Sibling
+2014charls,w2014_familyinformationdta,b11_8_,Death Year of the 8_th Sibling
+2014charls,w2014_familyinformationdta,b11_9_,Death Year of the 9_th Sibling
+2014charls,w2014_familyinformationdta,b11_10_,Death Year of the 10_th Sibling
+2014charls,w2014_familyinformationdta,b11_11_,Death Year of the 11_th Sibling
+2014charls,w2014_familyinformationdta,b11_12_,Death Year of the 12_th Sibling
+2014charls,w2014_familyinformationdta,b11_13_,Death Year of the 13_th Sibling
+2014charls,w2014_familyinformationdta,b11_14_,Death Year of the 14_th Sibling
+2014charls,w2014_familyinformationdta,b11_15_,Death Year of the 15_th Sibling
+2014charls,w2014_familyinformationdta,c7,Starved to Death
+2014charls,w2014_sampleinfordta,died,Whether Died
+2014charls,w2014_wealthhistorydta,c6s1,Relatives Died for Political Reasons During 1950s to 1970s: Biological Mother
+2014charls,w2014_wealthhistorydta,c6s2,Relatives Died for Political Reasons During 1950s to 1970s: Biological Father
+2014charls,w2014_wealthhistorydta,c6s3,Relatives Died for Political Reasons During 1950s to 1970s: Foster Mother
+2014charls,w2014_wealthhistorydta,c6s4,Relatives Died for Political Reasons During 1950s to 1970s: Foster Father
+2014charls,w2014_wealthhistorydta,c6s5,Relatives Died for Political Reasons During 1950s to 1970s: Grandparents
+2014charls,w2014_wealthhistorydta,c6s6,Relatives Died for Political Reasons During 1950s to 1970s: Maternal Grandparent
+2014charls,w2014_wealthhistorydta,c6s7,Relatives Died for Political Reasons During 1950s to 1970s: Siblings
+2014charls,w2014_wealthhistorydta,c6s8,Relatives Died for Political Reasons During 1950s to 1970s: Children
+2014charls,w2014_wealthhistorydta,c6s9,Relatives Died for Political Reasons During 1950s to 1970s: None
+2015charls,w2015_childdta,cb052_w3_death_1,When Did Decreased Child Pass Away
+2015charls,w2015_familyinformationdta,cb052_w3_death_1_1_,When Did R's No.1 Decreased Child Pass Away
+2015charls,w2015_familyinformationdta,cb052_w3_death_1_2_,When Did R's No.2 Decreased Child Pass Away
+2015charls,w2015_familyinformationdta,cb052_w3_death_1_3_,When Did R's No.3 Decreased Child Pass Away
+2015charls,w2015_familyinformationdta,cb052_w3_death_1_4_,When Did R's No.4 Decreased Child Pass Away
+2015charls,w2015_familyinformationdta,cb052_w3_death_1_5_,When Did R's No.5 Decreased Child Pass Away
+2015charls,w2015_familyinformationdta,cb052_w3_death_1_6_,When Did R's No.6 Decreased Child Pass Away
+2015charls,w2015_familyinformationdta,cb052_w3_death_1_7_,When Did R's No.7 Decreased Child Pass Away
+2015charls,w2015_familyinformationdta,cb052_w3_death_1_8_,When Did R's No.8 Decreased Child Pass Away
+2015charls,w2015_familyinformationdta,cb052_w3_death_1_9_,When Did R's No.9 Decreased Child Pass Away
+2015charls,w2015_familyinformationdta,cc001_w3s1,R's Sibling(s) Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3s2,R's Sibling(s) Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3s3,R's Sibling(s) Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3s4,R's Sibling(s) Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3s5,R's Sibling(s) Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3s6,R's Sibling(s) Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3s7,R's Sibling(s) Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3s8,R's Sibling(s) Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3s9,R's Sibling(s) Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3s10,R's Sibling(s) Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3s11,R's Sibling(s) Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3s12,R's Sibling(s) Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3s13,R's Sibling(s) Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3s14,R's Sibling(s) Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3s15,R's Sibling(s) Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3s97,R's Sibling(s) Died Since 2014
+2015charls,w2015_familyinformationdta,xsdied,Spouse Died
+2015charls,w2015_familyinformationdta,cc001_w3_ss1,Spouse's Sibling Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3_ss2,Spouse's Sibling Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3_ss3,Spouse's Sibling Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3_ss4,Spouse's Sibling Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3_ss5,Spouse's Sibling Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3_ss6,Spouse's Sibling Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3_ss7,Spouse's Sibling Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3_ss8,Spouse's Sibling Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3_ss9,Spouse's Sibling Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3_ss10,Spouse's Sibling Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3_ss11,Spouse's Sibling Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3_ss12,Spouse's Sibling Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3_ss13,Spouse's Sibling Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3_ss14,Spouse's Sibling Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3_ss15,Spouse's Sibling Died Since 2014
+2015charls,w2015_familyinformationdta,cc001_w3_ss97,Spouse's Sibling Died Since 2014
+2015charls,w2015_householdincomedta,ha007_w2_1,Ownership Status Changes Beacuse of Death
+2015charls,w2015_householdincomedta,ha007_w2_2,Proportion of Ownership before Death
+2015charls,w2015_parentdta,dyear,Death Year
+2015charls,w2015_parentdta,dage,Death Age
+2015charls,w2015_sampleinfordta,died,Whether Individual Died
+2018charls,w2018_familyinformationdta,ca000_w3_3_2_1_,The Age of Biological Father When He Died
+2018charls,w2018_familyinformationdta,ca000_w3_3_2_2_,The Age of Biological Father When He Died
+2018charls,w2018_familyinformationdta,ca001_w3_3_2_1_,The Age of Biological Mother When He Died
+2018charls,w2018_familyinformationdta,ca001_w3_3_2_2_,The Age of Biological Mother When He Died
+2018charls,w2018_familyinformationdta,cb039_2_1_,How Old was [XChildName[1]] When Died
+2018charls,w2018_familyinformationdta,cb039_2_2_,How Old was [XChildName[2]] When Died
+2018charls,w2018_familyinformationdta,cb039_2_3_,How Old was [XChildName[3]] When Died
+2018charls,w2018_familyinformationdta,cb039_2_4_,How Old was [XChildName[4]] When Died
+2018charls,w2018_familyinformationdta,cb039_2_5_,How Old was [XChildName[5]] When Died
+2018charls,w2018_familyinformationdta,cb039_2_6_,How Old was [XChildName[6]] When Died
+2018charls,w2018_familyinformationdta,cb039_2_7_,How Old was [XChildName[7]] When Died
+2018charls,w2018_familyinformationdta,cb039_2_8_,How Old was [XChildName[8]] When Died
+2018charls,w2018_familyinformationdta,cb039_2_9_,How Old was [XChildName[9]] When Died
+2018charls,w2018_familyinformationdta,cb039_2_10_,How Old was [XChildName[10]] When Died
+2018charls,w2018_familyinformationdta,cb039_2_11_,How Old was [XChildName[11]] When Died
+2018charls,w2018_familyinformationdta,zpardyear_1_,ZParDYear[1]
+2018charls,w2018_familyinformationdta,zpardyear_2_,ZParDYear[2]
+2018charls,w2018_sampleinfordta,died,Whether Individual Died
+2020charls,w2020_exitmoduledta,exb001_1,Year of Death
+2020charls,w2020_exitmoduledta,exb001_2,Month of Death
+2020charls,w2020_exitmoduledta,exb001_3,Day of Death
+2020charls,w2020_exitmoduledta,exb003,"Residence, Before Death"
+2020charls,w2020_exitmoduledta,exb004,"Type of Residence, Before Death"
+2020charls,w2020_exitmoduledta,exb005,Address of Death
+2020charls,w2020_exitmoduledta,exb006,Type of Address of Death
+2020charls,w2020_exitmoduledta,exb007,Was the Death Expected at About the Time It Occurred?
+2020charls,w2020_exitmoduledta,exb008,How Long Is the Time Between the Start of the Final Illness and Death?
+2020charls,w2020_exitmoduledta,exb009,Marital Status at the Time of R Died
+2020charls,w2020_exitmoduledta,exb010,Live With His/Her Spouse or Cohabitant When R Died
+2020charls,w2020_exitmoduledta,exb011,Death Certificate
+2020charls,w2020_exitmoduledta,exb012,Where Did R's Death Certificate Filed
+2020charls,w2020_exitmoduledta,exda006_s1,Treatments for Cancer Two Years Before Death
+2020charls,w2020_exitmoduledta,exda006_s2,Treatments for Cancer Two Years Before Death
+2020charls,w2020_exitmoduledta,exda006_s3,Treatments for Cancer Two Years Before Death
+2020charls,w2020_exitmoduledta,exda006_s4,Treatments for Cancer Two Years Before Death
+2020charls,w2020_exitmoduledta,exda006_s5,Treatments for Cancer Two Years Before Death
+2020charls,w2020_exitmoduledta,exda006_s6,Treatments for Cancer Two Years Before Death
+2020charls,w2020_exitmoduledta,exda006_s7,Treatments for Cancer Two Years Before Death
+2020charls,w2020_exitmoduledta,exef001,Take Any Purchased Medicine in the Month before Death
+2020charls,w2020_exitmoduledta,exeg001,How Long Been A Patient in that Hospital before Death
+2020charls,w2020_exitmoduledta,exeg003,"In Addition to that Hospital Stay, in the One Month before His/Her Death Had He/"
+2020charls,w2020_exitmoduledta,exeg004,In the One Year before His/Her Death Had He/She Been A Patient in A Hospital Ove
+2020charls,w2020_exitmoduledta,exf011,How Much Did the Life Insurance Pay Upon the Death of R
+2020charls,w2020_exitmoduledta,ex005,Relationship to the Deceased?
+2020charls,w2020_sampleinfordta,died,Whether Individual Died
+Harmonized_CHARLS,wharm_hcharlsddatadta,radyear,radyear:r death year
+Harmonized_CHARLS,wharm_hcharlsddatadta,s1dyear,s1dyear:w1 s death year
+Harmonized_CHARLS,wharm_hcharlsddatadta,radmonth,radmonth:r death month
+Harmonized_CHARLS,wharm_hcharlsddatadta,s1dmonth,s1dmonth:w1 s death month
+Harmonized_CHARLS,wharm_hcharlsddatadta,h1dson,h1dson:w1 number of deceased sons
+Harmonized_CHARLS,wharm_hcharlsddatadta,h2dson,h2dson:w2 number of deceased sons
+Harmonized_CHARLS,wharm_hcharlsddatadta,h3dson,h3dson:w3 number of deceased sons
+Harmonized_CHARLS,wharm_hcharlsddatadta,h4dson,h4dson:w4 number of deceased sons
+Harmonized_CHARLS,wharm_hcharlsddatadta,h1ddau,h1ddau:w1 number of deceased daughters
+Harmonized_CHARLS,wharm_hcharlsddatadta,h2ddau,h2ddau:w2 number of deceased daughters
+Harmonized_CHARLS,wharm_hcharlsddatadta,h3ddau,h3ddau:w3 number of deceased daughters
+Harmonized_CHARLS,wharm_hcharlsddatadta,h4ddau,h4ddau:w4 number of deceased daughters
+Harmonized_CHARLS,wharm_hcharlsddatadta,h1dchild,h1dchild:w1 total number of deceased children
+Harmonized_CHARLS,wharm_hcharlsddatadta,h2dchild,h2dchild:w2 total number of deceased children
+Harmonized_CHARLS,wharm_hcharlsddatadta,h3dchild,h3dchild:w3 total number of deceased children
+Harmonized_CHARLS,wharm_hcharlsddatadta,h4dchild,h4dchild:w4 total number of deceased children
+Harmonized_CHARLS,wharm_hcharlsddatadta,r1decbro,r1decbro:w1 r number of deceased brothers
+Harmonized_CHARLS,wharm_hcharlsddatadta,r2decbro,r2decbro:w2 r number of deceased brothers
+Harmonized_CHARLS,wharm_hcharlsddatadta,r3decbro,r3decbro:w3 r number of deceased brothers
+Harmonized_CHARLS,wharm_hcharlsddatadta,r4decbro,r4decbro:w4 r number of deceased brothers
+Harmonized_CHARLS,wharm_hcharlsddatadta,s1decbro,s1decbro:w1 s number of deceased brothers
+Harmonized_CHARLS,wharm_hcharlsddatadta,s2decbro,s2decbro:w2 s number of deceased brothers
+Harmonized_CHARLS,wharm_hcharlsddatadta,s3decbro,s3decbro:w3 s number of deceased brothers
+Harmonized_CHARLS,wharm_hcharlsddatadta,s4decbro,s4decbro:w4 s number of deceased brothers
+Harmonized_CHARLS,wharm_hcharlsddatadta,r1decsis,r1decsis:w1 r number of deceased sisters
+Harmonized_CHARLS,wharm_hcharlsddatadta,r2decsis,r2decsis:w2 r number of deceased sisters
+Harmonized_CHARLS,wharm_hcharlsddatadta,r3decsis,r3decsis:w3 r number of deceased sisters
+Harmonized_CHARLS,wharm_hcharlsddatadta,r4decsis,r4decsis:w4 r number of deceased sisters
+Harmonized_CHARLS,wharm_hcharlsddatadta,s1decsis,s1decsis:w1 s number of deceased sisters
+Harmonized_CHARLS,wharm_hcharlsddatadta,s2decsis,s2decsis:w2 s number of deceased sisters
+Harmonized_CHARLS,wharm_hcharlsddatadta,s3decsis,s3decsis:w3 s number of deceased sisters
+Harmonized_CHARLS,wharm_hcharlsddatadta,s4decsis,s4decsis:w4 s number of deceased sisters
+Harmonized_CHARLS,wharm_hcharlsddatadta,r1decsib,r1decsib:w1 r number of deceased siblings
+Harmonized_CHARLS,wharm_hcharlsddatadta,r2decsib,r2decsib:w2 r number of deceased siblings
+Harmonized_CHARLS,wharm_hcharlsddatadta,r3decsib,r3decsib:w3 r number of deceased siblings
+Harmonized_CHARLS,wharm_hcharlsddatadta,r4decsib,r4decsib:w4 r number of deceased siblings
+Harmonized_CHARLS,wharm_hcharlsddatadta,s1decsib,s1decsib:w1 s number of deceased siblings
+Harmonized_CHARLS,wharm_hcharlsddatadta,s2decsib,s2decsib:w2 s number of deceased siblings
+Harmonized_CHARLS,wharm_hcharlsddatadta,s3decsib,s3decsib:w3 s number of deceased siblings
+Harmonized_CHARLS,wharm_hcharlsddatadta,s4decsib,s4decsib:w4 s number of deceased siblings
+Harmonized_CHARLS,wharm_hcharlsddatadta,r1momage,r1momage:w1 r mother's age current/at death
+Harmonized_CHARLS,wharm_hcharlsddatadta,r2momage,r2momage:w2 r mother's age current/at death
+Harmonized_CHARLS,wharm_hcharlsddatadta,r3momage,r3momage:w3 r mother's age current/at death
+Harmonized_CHARLS,wharm_hcharlsddatadta,r4momage,r4momage:w4 r mother's age current/at death
+Harmonized_CHARLS,wharm_hcharlsddatadta,s1momage,s1momage:w1 s mother's age current/at death
+Harmonized_CHARLS,wharm_hcharlsddatadta,s2momage,s2momage:w2 s mother's age current/at death
+Harmonized_CHARLS,wharm_hcharlsddatadta,s3momage,s3momage:w3 s mother's age current/at death
+Harmonized_CHARLS,wharm_hcharlsddatadta,s4momage,s4momage:w4 s mother's age current/at death
+Harmonized_CHARLS,wharm_hcharlsddatadta,r1dadage,r1dadage:w1 r father's age current/at death
+Harmonized_CHARLS,wharm_hcharlsddatadta,r2dadage,r2dadage:w2 r father's age current/at death
+Harmonized_CHARLS,wharm_hcharlsddatadta,r3dadage,r3dadage:w3 r father's age current/at death
+Harmonized_CHARLS,wharm_hcharlsddatadta,r4dadage,r4dadage:w4 r father's age current/at death
+Harmonized_CHARLS,wharm_hcharlsddatadta,s1dadage,s1dadage:w1 s father's age current/at death
+Harmonized_CHARLS,wharm_hcharlsddatadta,s2dadage,s2dadage:w2 s father's age current/at death
+Harmonized_CHARLS,wharm_hcharlsddatadta,s3dadage,s3dadage:w3 s father's age current/at death
+Harmonized_CHARLS,wharm_hcharlsddatadta,s4dadage,s4dadage:w4 s father's age current/at death
+Harmonized_CHARLS,wharm_hcharlsddatadta,r1chdeathe,r1chdeathe:w1 r ever experienced death of own child
+Harmonized_CHARLS,wharm_hcharlsddatadta,r2chdeathe,r2chdeathe:w2 r ever experienced death of own child
+Harmonized_CHARLS,wharm_hcharlsddatadta,r3chdeathe,r3chdeathe:w3 r ever experienced death of own child
+Harmonized_CHARLS,wharm_hcharlsddatadta,r4chdeathe,r4chdeathe:w4 r ever experienced death of own child
+Harmonized_CHARLS,wharm_hcharlsddatadta,s1chdeathe,s1chdeathe:w1 s ever experienced death of own child
+Harmonized_CHARLS,wharm_hcharlsddatadta,s2chdeathe,s2chdeathe:w2 s ever experienced death of own child
+Harmonized_CHARLS,wharm_hcharlsddatadta,s3chdeathe,s3chdeathe:w3 s ever experienced death of own child
+Harmonized_CHARLS,wharm_hcharlsddatadta,s4chdeathe,s4chdeathe:w4 s ever experienced death of own child

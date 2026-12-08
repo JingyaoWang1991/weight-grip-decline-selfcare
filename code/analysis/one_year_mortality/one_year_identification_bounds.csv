@@ -1,0 +1,6 @@
+source,analysis,eligible_n,definitely_dead_by_one_year_n,definitely_alive_at_one_year_n,unresolved_n,anniversary_month_possible_n,date_source_disagreement_n,date_vs_living_conflict_n,lower_identification_bound_percent,upper_identification_bound_percent,interval_type
+CHARLS (China),all_available_sources,5353,0,5097,256,0,0,0,0.0,4.782365028955725,"Identification bounds, NOT a 95% confidence interval"
+HRS (United States),interview_sources_only,10764,154,10516,94,13,0,0,1.4306949089557786,2.303976217019695,"Identification bounds, NOT a 95% confidence interval"
+HRS (United States),including_NDI_year_or_quarter,10764,163,10537,64,15,101,22,1.5143069490895578,2.1088814567075436,"Identification bounds, NOT a 95% confidence interval"
+ELSA (England),all_available_sources,3193,6,2995,192,2,0,0,0.18791105543376135,6.201064829314125,"Identification bounds, NOT a 95% confidence interval"
+All three primary cohorts,sample_count_weighted_identification_bounds,19310,169,18629,512,17,101,22,0.8751941998964268,3.5266701191092698,"Identification bounds, NOT a pooled KM estimate or 95% CI; sample-count weighting"

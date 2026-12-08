@@ -1,0 +1,26 @@
+All 500 retained mean-model fits converged; 0 required the predeclared stronger penalty. The maximal difference from frozen individual-sandwich risk differences was 0. Cluster covariance changes inference, not point estimates.
+The following intervals are pointwise and retain the original primary/secondary/exploratory hierarchy.
+Pooled; overall; P1_grip_vs_weight; adl; person_original: RD 2.40 percentage points (95% CI 0.60 to 4.20); SE ratio versus person covariance 1.000; inference df 194921882.6.
+Pooled; overall; P1_grip_vs_weight; adl; household_CR1: RD 2.40 percentage points (95% CI 0.60 to 4.20); SE ratio versus person covariance 1.003; inference df 13234.0.
+Pooled; overall; P1_grip_vs_weight; death; person_original: RD -1.05 percentage points (95% CI -2.00 to -0.10); SE ratio versus person covariance 1.000; inference df 204563903.5.
+Pooled; overall; P1_grip_vs_weight; death; household_CR1: RD -1.05 percentage points (95% CI -2.00 to -0.10); SE ratio versus person covariance 1.000; inference df 13234.1.
+Pooled; overall; P1_grip_vs_weight; adverse; person_original: RD 1.35 percentage points (95% CI -0.60 to 3.30); SE ratio versus person covariance 1.000; inference df 190542931.1.
+Pooled; overall; P1_grip_vs_weight; adverse; household_CR1: RD 1.35 percentage points (95% CI -0.60 to 3.30); SE ratio versus person covariance 1.002; inference df 13233.9.
+Pooled; overall; P2_dual_vs_weight; adverse; person_original: RD 4.80 percentage points (95% CI 2.41 to 7.18); SE ratio versus person covariance 1.000; inference df 149084268.2.
+Pooled; overall; P2_dual_vs_weight; adverse; household_CR1: RD 4.80 percentage points (95% CI 2.39 to 7.20); SE ratio versus person covariance 1.009; inference df 13233.2.
+Pooled; overall; P3_good_dual_vs_stable; adverse; person_original: RD 5.93 percentage points (95% CI 3.73 to 8.12); SE ratio versus person covariance 1.000; inference df 563496.9.
+Pooled; overall; P3_good_dual_vs_stable; adverse; household_CR1: RD 5.93 percentage points (95% CI 3.70 to 8.15); SE ratio versus person covariance 1.014; inference df 12879.4.
+Pooled; dressing; P1_grip_vs_weight; adl; person_original: RD 2.04 percentage points (95% CI 0.78 to 3.30); SE ratio versus person covariance 1.000; inference df 496645445.1.
+Pooled; dressing; P1_grip_vs_weight; adl; household_CR1: RD 2.04 percentage points (95% CI 0.78 to 3.30); SE ratio versus person covariance 0.999; inference df 13258.0.
+HRS; overall; P1_grip_vs_weight; adl; person_original: RD 2.13 percentage points (95% CI 0.17 to 4.09); SE ratio versus person covariance 1.000; inference df 12283236829.7.
+HRS; overall; P1_grip_vs_weight; adl; household_CR1: RD 2.13 percentage points (95% CI 0.16 to 4.09); SE ratio versus person covariance 1.002; inference df 7329.7.
+HRS; overall; P1_grip_vs_weight; adl; HRS_stratified_SECU: RD 2.13 percentage points (95% CI 0.16 to 4.10); SE ratio versus person covariance 0.981; inference df 54.1.
+HRS; overall; P1_grip_vs_weight; death; person_original: RD -1.65 percentage points (95% CI -2.92 to -0.39); SE ratio versus person covariance 1.000; inference df 972684647.5.
+HRS; overall; P1_grip_vs_weight; death; household_CR1: RD -1.65 percentage points (95% CI -2.91 to -0.39); SE ratio versus person covariance 0.998; inference df 7328.9.
+HRS; overall; P1_grip_vs_weight; death; HRS_stratified_SECU: RD -1.65 percentage points (95% CI -3.01 to -0.30); SE ratio versus person covariance 1.049; inference df 54.1.
+HRS; overall; P3_good_dual_vs_stable; adverse; person_original: RD 5.42 percentage points (95% CI 3.15 to 7.68); SE ratio versus person covariance 1.000; inference df 9227333.3.
+HRS; overall; P3_good_dual_vs_stable; adverse; household_CR1: RD 5.42 percentage points (95% CI 3.11 to 7.72); SE ratio versus person covariance 1.018; inference df 7314.5.
+HRS; overall; P3_good_dual_vs_stable; adverse; HRS_stratified_SECU: RD 5.42 percentage points (95% CI 2.93 to 7.90); SE ratio versus person covariance 1.073; inference df 54.0.
+HRS; dressing; P1_grip_vs_weight; adl; person_original: RD 2.28 percentage points (95% CI 0.75 to 3.82); SE ratio versus person covariance 1.000; inference df 20780384101.8.
+HRS; dressing; P1_grip_vs_weight; adl; household_CR1: RD 2.28 percentage points (95% CI 0.75 to 3.82); SE ratio versus person covariance 0.998; inference df 7345.8.
+HRS; dressing; P1_grip_vs_weight; adl; HRS_stratified_SECU: RD 2.28 percentage points (95% CI 0.77 to 3.80); SE ratio versus person covariance 0.964; inference df 54.1.

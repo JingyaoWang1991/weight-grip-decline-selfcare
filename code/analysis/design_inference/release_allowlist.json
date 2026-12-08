@@ -1,0 +1,61 @@
+{
+  "scope": "Aggregate results and code only; private/ and individual linkage parquet excluded",
+  "files": [
+    {
+      "path": "design_contrasts.csv",
+      "sha256": "142e57fd3543e45379cfffb01bb6019ec2f2d1a4051ab35e46f6459b300ed474"
+    },
+    {
+      "path": "design_overall_and_dressing_full_summary.csv",
+      "sha256": "ca43c08ff2b23103fa4af231f9f74bb58567f483ac8e5276793b3d05c15873dd"
+    },
+    {
+      "path": "original_result_reproduction.csv",
+      "sha256": "174b9bac61e71890835e62be0596aa94b667c4932571418122aa298ef729b27b"
+    },
+    {
+      "path": "design_linkage_counts.csv",
+      "sha256": "dac0191b81ccdea8d827a2a60c388ac2a93577a080041212c1cee6e2be0bf8b5"
+    },
+    {
+      "path": "outcome_cluster_support.csv",
+      "sha256": "a31bd2162963102b8a70d0305d6f047c28f91c08ce496d67d0ce5571eb413063"
+    },
+    {
+      "path": "design_linkage_audit.json",
+      "sha256": "64cb7b6c0c8b05ea672f79495704aa01ec11d75cf006d93c245cbeb48958c073"
+    },
+    {
+      "path": "design_model_diagnostics.json",
+      "sha256": "5b6414e2f72411336e1707902b41c45e81eeaba7490e2b78fc38a3f599c99560"
+    },
+    {
+      "path": "design_inference_manifest.json",
+      "sha256": "9d27d6c305c4ccf1f19f87d93888115e1d48af9ebf0c42732a50d6854265016b"
+    },
+    {
+      "path": "covariance_primitive_validation.json",
+      "sha256": "d84dfb510106e816f8551f552d3579f9f459b67ee97bec48ec79528150348e8a"
+    },
+    {
+      "path": "DESIGN_METHODS_EN.txt",
+      "sha256": "5ea5f43d27e5aac6681ef34f2442ae52aba0b6cf1162f1d03ded11726c558858"
+    },
+    {
+      "path": "DESIGN_RESULTS_FACTS_EN.txt",
+      "sha256": "9095ee31ee387baa0bfffdbb6d1e4d4e45c9ca0bc09a215af89c6cec274666f9"
+    },
+    {
+      "path": "audit_design_linkage.py",
+      "sha256": "4dc031da970196ded0a45f27833f4e21604ee2e9bdb0cec09728276136675283"
+    },
+    {
+      "path": "run_design_covariance.py",
+      "sha256": "1d151025282b23973d8ae4a69ce88902987ea309e9cfc75995e706aa525c646b"
+    },
+    {
+      "path": "finalize_design_handoff.py",
+      "sha256": "8ca459ecfe37b1ab60bb6aab543b724da99b4648536e10bed4f7f906253c284b"
+    }
+  ]
+}

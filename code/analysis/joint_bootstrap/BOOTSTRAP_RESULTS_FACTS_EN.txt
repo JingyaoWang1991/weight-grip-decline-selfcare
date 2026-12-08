@@ -1,0 +1,12 @@
+The complete run retained 1000 successful resamples, 0 failures, 21000 outcome-model fits and 0 predeclared penalty fallbacks.
+overall; P1_grip_vs_weight; adl: canonical RD 2.40 percentage points, conditional 95% CI 0.60 to 4.20; full-procedure 1,000-resample percentile CI 0.57 to 4.02.
+overall; P1_grip_vs_weight; death: canonical RD -1.05 percentage points, conditional 95% CI -2.00 to -0.10; full-procedure 1,000-resample percentile CI -2.07 to -0.09.
+overall; P2_dual_vs_weight; adverse: canonical RD 4.80 percentage points, conditional 95% CI 2.41 to 7.18; full-procedure 1,000-resample percentile CI 2.26 to 7.23.
+overall; P3_good_dual_vs_stable; adverse: canonical RD 5.93 percentage points, conditional 95% CI 3.73 to 8.12; full-procedure 1,000-resample percentile CI 3.82 to 8.17.
+dressing; P1_grip_vs_weight; adl: canonical RD 2.04 percentage points, conditional 95% CI 0.78 to 3.30; full-procedure 1,000-resample percentile CI 0.76 to 3.29.
+burden; P1_grip_vs_weight; multiple: canonical RD 2.11 percentage points, conditional 95% CI 0.96 to 3.26; full-procedure 1,000-resample percentile CI 0.98 to 3.27.
+The P1 death upper percentile was -0.086 percentage points; its finite-B Monte Carlo order-statistic band was -0.152 to -0.013. This is a precision diagnostic, not a second effect interval.
+Across all 69 contrast-endpoint combinations, 3 component/exploratory percentile intervals changed their inclusion of zero between 200 and 1,000 resamples; the three prioritized overall composite contrasts did not change their inclusion of zero. These are pointwise sensitivity intervals.
+Changed zero inclusion: burden; P2_dual_vs_weight; adl; 200-resample CI 0.223 to 4.386 percentage points; 1,000-resample CI -0.067 to 4.458.
+Changed zero inclusion: eating; P1_grip_vs_weight; adverse; 200-resample CI -2.490 to -0.162 percentage points; 1,000-resample CI -2.276 to 0.109.
+Changed zero inclusion: overall; P2_dual_vs_weight; adl; 200-resample CI 0.152 to 4.397 percentage points; 1,000-resample CI -0.045 to 4.435.

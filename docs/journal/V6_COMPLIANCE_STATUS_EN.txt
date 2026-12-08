@@ -1,0 +1,17 @@
+P06 V6 technical/reporting crosswalk, 8 November 2026
+
+Official guide: https://onlinelibrary.wiley.com/page/journal/1353921906009/homepage/forauthors.html
+The guide was checked during the readiness review and V6 work. This record separates document compliance from scientific and source-data limitations.
+
+Title: 14 words / 91 characters.
+Structured abstract: 319 words (limit 400); age, SD, sex distribution, sample size, events and source-limited one-year mortality/CI reported.
+Main text: 3485 words (limit 4,500).
+Main references: 38 (limit 40); original verified references retained.
+Main displays: 4 figures + 3 tables = 7 (limit 8); no figure exceeds 6 panels.
+Figures: lowercase panels; PDF embedded fonts; 600-dpi RGB TIFF; consistent source/country labels and order; no claimed mandatory journal colour palette.
+Supplement: 32 tables and 9 figures; a complete PDF with article/journal and author-completion front matter is included in the upload package; editable Word and original figures retained separately.
+STROBE: locations and caveats updated. Statement on generative artificial intelligence use present. Author factual fields intentionally pending.
+
+Residual journal-specific reporting limitation: the HRS date-ascertained one-year estimate is not a complete three-cohort estimate. CHARLS/ELSA date precision and missingness do not identify a uniform one-year point with a 95% CI. Complete-cohort identification bounds and source audit are supplied; the draft cover letter explains the arrangement. No editorial waiver or acceptance has been obtained.
+
+Final technical quality records and archive checks must pass separately. Passing these checks does not certify absence of the stated reporting limitation or of observational-study limitations.

@@ -1,0 +1,140 @@
+{
+  "reviewer": "v4_statistics",
+  "reviewed_utc": "2026-11-08T05:20:09.709715+00:00",
+  "basis": "Each original full-resolution PNG was opened directly and visually inspected; no contact sheets, resizing, text-only substitution or statistical recomputation.",
+  "status": "PASS",
+  "documents": [
+    {
+      "file": "Supplementary_material.docx",
+      "docx_sha256": "164f33f3834ac414a04b5bb5331c93e3fa1efb302afcfe20a8ec2796143041a9",
+      "page_reviews": [
+        {
+          "page": 5,
+          "png_sha256": "cca745b59d6571e5c7663e6ea66b089d9031901089dc534749696241c1e9c656",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: multiplicity/profile/interaction text and completed 1,000-resample methods are legible; headings, citations, margins and footer are clean; no clipping or overlap."
+        },
+        {
+          "page": 6,
+          "png_sha256": "9ad5fad0a693354b7c27cc9302a6547ab340d467fe015ce1bbfca017c87009e8",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: sensitivities, spline/MNAR limitations and supporting-source definitions are readable; long headings wrap naturally; no clipping, overlap or stranded heading."
+        },
+        {
+          "page": 7,
+          "png_sha256": "186f06778a88c3c2f4f913877ba803ad79df74c202dfd0ccd51cf664f1a32238",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: historical auxiliary/HRS and clinical-prediction methods remain legible; paragraph continuation at page end is orderly; margins, citations and footer are clear."
+        },
+        {
+          "page": 8,
+          "png_sha256": "70de79c9e799d5b6d533d20cd787a80fed695a2463fcb7b626d75e1ed3e2a345",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: audit chronology, strict-window correction and one-year mortality introduction render cleanly; page continuation, section headings and citations are well separated."
+        },
+        {
+          "page": 9,
+          "png_sha256": "0402765a1035dd64b86c7a4c208041b2c62f4c8d90af7288a014624a1f35d5ce",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: death-date ascertainment, Kaplan\u2013Meier and identification-bound methods are readable throughout; formula text and long variable names fit; no clipping or overlap."
+        },
+        {
+          "page": 10,
+          "png_sha256": "f3a13a4264330bdc1ca50f19ecbee93be7cc701b454345c2ddba115fd8b038d1",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: household/SECU covariance formulas, finite-df explanation and death-date audit results fit correctly; subscripts and minus signs are legible; headings and footer are unobstructed."
+        },
+        {
+          "page": 11,
+          "png_sha256": "186d7494ae97bae53562da071b38909a69a9baeea73217d5abf242090e2b47e9",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: final B=1,000 results, Monte Carlo limits and all three changed secondary intervals are clearly printed with correct signs; clean end of prose section before landscape tables."
+        },
+        {
+          "page": 12,
+          "png_sha256": "033749dcbbd50635cfeebf25e2ef2fe2b8c9a1b88de449560ca2346fdf2b7560",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: Table S1A fits on the landscape page; all five source/country labels, multi-line headers, coding arrows and both footnote paragraphs remain readable and unclipped."
+        },
+        {
+          "page": 13,
+          "png_sha256": "44f0cdabbb278f0afd6a367b25a8af33645831ec9b212190f1ea7bd30922b827",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: Table S1B has clear aligned counts, cohort/country headers and complete selection footnote; strict counts and the 322 unknown observations are visible; no clipping or overlap."
+        },
+        {
+          "page": 14,
+          "png_sha256": "81b9afba310e00605cc8c93cb34164783b95fbd47eb81520ac1d618c3d65922c",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: Table S2A missing-covariate counts, multi-line headings and explanatory footnote fit cleanly with clear source labels and no text clipping."
+        },
+        {
+          "page": 15,
+          "png_sha256": "03f0ce1fe78590efbfe7149892983cba0409f72d1aa33a38a039e631fbf49bd5",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: Table S2B diagnostic rows, numeric ranges and two-line HRS labels remain legible; rows are intact at the page break with adequate footer clearance."
+        },
+        {
+          "page": 16,
+          "png_sha256": "4b4e5d6a7b6b8440560ab1a0f13a2f0cb11b2c3f939667fed31dafab39f773eb",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: Table S2B continuation repeats all column headers correctly; remaining ELSA rows and full weighting footnote are intact and unobstructed."
+        },
+        {
+          "page": 17,
+          "png_sha256": "25c6b8b673fbb3c2d9a22d8c36a13568509f7c9cc1fe67a68dd4df3e2dfc087d",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: Table S2C activity denominators and source labels are fully legible; dense table fits within margins with intact rows and no footer overlap."
+        },
+        {
+          "page": 18,
+          "png_sha256": "96fd4d0ab673073765e93528c76967ea7699e3cc6006f24fe0a11f1985d6ee42",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: Table S2C continuation repeats headers, preserves SHARE and KLoSA rows, and clearly explains survivor-only zero deaths and dependence; footnote is complete."
+        },
+        {
+          "page": 19,
+          "png_sha256": "d8ab5343e5cf8fcfde0307bb0ff5b984cb7ee30c07fd14c4d4f8226e326d73bb",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: Table S2D baseline/ascertainment comparison has aligned denominators, percentages and signed standardized differences; row pagination is clean and no cells are clipped."
+        },
+        {
+          "page": 20,
+          "png_sha256": "9dbba04813ec379b21c8b4860c30b1df1bba794f722f75edeb5753f38c1eb1b3",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: Table S2D continuation preserves repeated headings and remaining ELSA rows; selection/missingness footnote is complete and readable."
+        },
+        {
+          "page": 21,
+          "png_sha256": "caabbbaf635a2951024ac0bed0fce8adf155eb7940eb09531c9ae83d1529603d",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: Table S2E supporting-source missingness rows and counts fit on one page; technical covariate labels and final footnote are visible with no crowding against the footer."
+        },
+        {
+          "page": 22,
+          "png_sha256": "ac75de1f10241443e0554af4fe90ce471e1d692869ddad2c40a093d5b4b8ac3a",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: Table S3 raw group/SRH cells are clearly aligned across eight columns; signs, counts and source labels are intact; first continuation break falls between complete rows."
+        },
+        {
+          "page": 23,
+          "png_sha256": "f62383febabea4e3a021f9dcebba53c1a768f5efa0591b835865df1ad958988b",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: Table S3 continued HRS/ELSA cells retain the repeated eight-column header; all rows and numeric values are readable with ample margin/footer clearance."
+        },
+        {
+          "page": 24,
+          "png_sha256": "fc6181fc098c71479634bdfa6314d8a9c402f34dbc167ee4e0df38f52685d913",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: Table S3 final ELSA rows and full crude-count/missing-SRH footnote are clean; table continuation and end are unambiguous; no overlap."
+        },
+        {
+          "page": 25,
+          "png_sha256": "a1802b11b279e2a50a676ae06d2a40a3e499dc3e6f6a45da18c2d144d86c6438",
+          "status": "PASS",
+          "observation": "Direct full-resolution review: Table S4A source-specific contrasts show aligned risk percentages, signed RD intervals, RR intervals and composite Holm P values; rows remain intact at the continuation and no values are clipped."
+        }
+      ]
+    }
+  ]
+}

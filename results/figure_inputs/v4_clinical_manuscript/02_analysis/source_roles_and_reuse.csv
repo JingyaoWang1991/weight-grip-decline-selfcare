@@ -1,0 +1,11 @@
+source,role,input_n,target_n,refresh
+CHARLS,strict common primary difficulty/death,5353,5353,full overall and prediction refit; strict items imported
+HRS,strict common primary difficulty/death,10764,10764,full overall and prediction refit; strict items imported
+ELSA,strict common primary difficulty/death,3193,3193,full overall and prediction refit; strict items imported
+SHARE,documented-survivor difficulty,25315,19989,corrected20MI full12cell overall; existing corrected item models imported
+KLOSA,assistance-dependence/death,7291,7291,corrected20MI full12cell overall; additive-SRH sensitivity separate; existing corrected additive item models imported
+MHAS_lagged,"historical2012–16change,2018/19landmark,2021/22outcome",585,579,unchanged complete-covariate auxiliary; no primary PMM or CHARLS window
+MHAS_single,"single2012lowgrip/SRH,2015outcome",929,911,unchanged complete-covariate auxiliary; overlaps lagged people
+CLHLS_weight,"weight-only,approximately4ydependence/death",4266,3805,unchanged complete-covariate auxiliary; not strict18–36month estimate
+NHANES,"single-visit2/5ymortality,not five-ADL-free target",3086,2890,unchanged complete-covariate survey auxiliary
+HRS_longterm,"calendar survival,overlaps HRS core",10764,10593,unchanged complete-covariate Cox; short-term window not used

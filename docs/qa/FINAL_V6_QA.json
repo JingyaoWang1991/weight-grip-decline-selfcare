@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "created_utc": "2026-11-08T05:26:04.065497+00:00",
+  "version": "V6",
+  "scope_retained": true,
+  "primary_point_estimates_unchanged": true,
+  "main_format": {
+    "title_words": 14,
+    "title_characters": 91,
+    "abstract_words_excluding_headings": 319,
+    "main_words": 3485,
+    "main_references": 38,
+    "main_figures": 4,
+    "main_tables": 3,
+    "main_display_total": 7,
+    "citation_order": [
+      "Rantanen1999MidlifeGrip",
+      "Leong2015PURE",
+      "Murphy2014HealthABC",
+      "CruzJentoft2019EWGSOP2",
+      "Bhasin2020SDOC",
+      "Chen2025AWGS2025",
+      "Fried2001Frailty",
+      "Idler1997SRH",
+      "DeSalvo2006SRH",
+      "Hamer2017ELSAJoint",
+      "Zhang2025SRHGripCHARLS",
+      "McGrath2018TaskADL",
+      "Han2025CumulativeGrip",
+      "Zhao2014CHARLS",
+      "Sonnega2014HRS",
+      "Steptoe2013ELSA",
+      "STROBE2007",
+      "Katz1963ADL",
+      "WhiteRoystonWood2011MI",
+      "SeamanWhite2013IPW",
+      "Rubin1987MI",
+      "Holm1979",
+      "BenjaminiHochberg1995",
+      "Pipper2012JointModels",
+      "Schomaker2018BootstrapMI",
+      "BorschSupan2013SHARE",
+      "KEISKLoSA",
+      "Goodpaster2006StrengthLoss",
+      "Wang2020ADLReview",
+      "Chien2025ILan",
+      "McFadden2009SRH",
+      "Hussain2023ASPREE",
+      "Huang2024WeightMortality",
+      "Ler2025BMIAging",
+      "Dent2018ICFSR",
+      "Candeloro2026InCHIANTI",
+      "GripInflammation2026",
+      "JCSMEthics2023"
+    ],
+    "author_fields_intentionally_pending": true,
+    "scientific_placeholder_present": false,
+    "language_editing_statement_in_manuscript": true
+  },
+  "supplementary_tables": 32,
+  "figures": 13,
+  "documents": [
+    {
+      "file": "Cover_letter.docx",
+      "pages": 2,
+      "sha256": "e16e23f657066c092f2b4dba69308f5c84e805319cb70bb1c48db8ed3e1fe01c"
+    },
+    {
+      "file": "Manuscript.docx",
+      "pages": 18,
+      "sha256": "ca3a248a6e19fb848d201a573bbe53bd8fe07a5b30e8d2a9d276db676d4951a1"
+    },
+    {
+      "file": "STROBE_checklist.docx",
+      "pages": 3,
+      "sha256": "557616008a86923bf72d5f1d02044089cb215eb1b19ceb896aa97752bc29cf28"
+    },
+    {
+      "file": "Supplementary_material.docx",
+      "pages": 67,
+      "sha256": "164f33f3834ac414a04b5bb5331c93e3fa1efb302afcfe20a8ec2796143041a9"
+    },
+    {
+      "file": "Table_1.docx",
+      "pages": 1,
+      "sha256": "b34387d59e1110a4a979dc68d2515a255f7773f3195a9b4b27d6aa170dd2ba5c"
+    },
+    {
+      "file": "Table_2.docx",
+      "pages": 1,
+      "sha256": "e729115fd2bd8386f8fc407c5992056e91c32e88c40541f72fd0d8b3bdbe733f"
+    },
+    {
+      "file": "Table_3.docx",
+      "pages": 1,
+      "sha256": "c360b0c649ec5bc93876957105bb1eac7d344476fbca3b363625819153302432"
+    },
+    {
+      "file": "Title_page_and_declarations.docx",
+      "pages": 2,
+      "sha256": "643f5933bd13b3b4dc1a2978b93dc0ea4fe329353c67355414429a65fbc830dd"
+    }
+  ],
+  "complete_supporting_pdf": "d76470f68dd99e123240a259a43ccd066e7f74e447afce20676e509497970c9b",
+  "numerical_integration_sha256": "5c301520eb6c17265fcdaa36b65e63a128c652a79718fef2eb0caf0a3a5e71d4",
+  "author_fields_intentionally_pending": true,
+  "journal_submission_performed": false,
+  "residual_reporting_limitations": [
+    "A uniform one-year mortality point estimate with a 95% CI for all 19,310 participants is not identifiable from the available CHARLS/ELSA dates. The manuscript supplies a date-ascertained HRS estimate and full-denominator identification bounds, with a cover-letter explanation. No editorial waiver has been obtained.",
+    "Author, ethics, funding, conflicts and other author-supplied factual declarations remain intentionally incomplete by user instruction."
+  ]
+}

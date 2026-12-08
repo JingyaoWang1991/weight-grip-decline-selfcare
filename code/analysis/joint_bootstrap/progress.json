@@ -1,0 +1,13 @@
+{
+  "time_utc": "2026-11-08T05:10:28.473686+00:00",
+  "requested": 1000,
+  "complete": 1000,
+  "failed": 0,
+  "fallbacks": 0,
+  "current_workers": 6,
+  "design_inference": "complete; independently validated",
+  "status": "COMPLETE_VALIDATED",
+  "process_exit_code": 0,
+  "outcome_fits": 21000,
+  "finalized_utc": "2026-11-08T05:12:56.979827+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "max_absolute_contrast_difference": 0.0,
+  "fit_diagnostics_identical": true,
+  "imputation_diagnostics_identical": true,
+  "contrast_count": 69,
+  "elapsed_seconds": 26.65893230002257,
+  "thread_environment_set_before_numpy_import": true,
+  "pass": true
+}

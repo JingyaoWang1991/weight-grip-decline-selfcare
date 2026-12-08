@@ -1,0 +1,22 @@
+cohort,outcome,eligible_n,observed_n,eligible_households,observed_households,eligible_psus,observed_psus,observed_strata,singleton_observed_strata,candidate_observed_strata_unique,stratified_covariance_applicable,design_note
+CHARLS,overall,5353,4804,3953,3558,436,427,0,0,0,False,No validated strata; community and household covariance only
+CHARLS,bathing,5353,4804,3953,3558,436,427,0,0,0,False,No validated strata; community and household covariance only
+CHARLS,dressing,5353,4812,3953,3564,436,427,0,0,0,False,No validated strata; community and household covariance only
+CHARLS,eating,5353,4812,3953,3564,436,427,0,0,0,False,No validated strata; community and household covariance only
+CHARLS,transferring,5353,4812,3953,3564,436,427,0,0,0,False,No validated strata; community and household covariance only
+CHARLS,toileting,5353,4812,3953,3564,436,427,0,0,0,False,No validated strata; community and household covariance only
+CHARLS,burden,5353,4804,3953,3558,436,427,0,0,0,False,No validated strata; community and household covariance only
+ELSA,overall,3193,2966,2526,2351,0,0,0,0,2351,False,HSE clustering field missing; candidate stratum labels not used as design strata; household covariance only
+ELSA,bathing,3193,2966,2526,2351,0,0,0,0,2351,False,HSE clustering field missing; candidate stratum labels not used as design strata; household covariance only
+ELSA,dressing,3193,2966,2526,2351,0,0,0,0,2351,False,HSE clustering field missing; candidate stratum labels not used as design strata; household covariance only
+ELSA,eating,3193,2966,2526,2351,0,0,0,0,2351,False,HSE clustering field missing; candidate stratum labels not used as design strata; household covariance only
+ELSA,transferring,3193,2966,2526,2351,0,0,0,0,2351,False,HSE clustering field missing; candidate stratum labels not used as design strata; household covariance only
+ELSA,toileting,3193,2966,2526,2351,0,0,0,0,2351,False,HSE clustering field missing; candidate stratum labels not used as design strata; household covariance only
+ELSA,burden,3193,2966,2526,2351,0,0,0,0,2351,False,HSE clustering field missing; candidate stratum labels not used as design strata; household covariance only
+HRS,overall,10764,9508,8233,7333,112,112,56,0,56,True,Validated Tracker STRATUM/SECU; all56strata and112units represented
+HRS,bathing,10764,9532,8233,7352,112,112,56,0,56,True,Validated Tracker STRATUM/SECU; all56strata and112units represented
+HRS,dressing,10764,9530,8233,7349,112,112,56,0,56,True,Validated Tracker STRATUM/SECU; all56strata and112units represented
+HRS,eating,10764,9528,8233,7346,112,112,56,0,56,True,Validated Tracker STRATUM/SECU; all56strata and112units represented
+HRS,transferring,10764,9531,8233,7351,112,112,56,0,56,True,Validated Tracker STRATUM/SECU; all56strata and112units represented
+HRS,toileting,10764,9527,8233,7347,112,112,56,0,56,True,Validated Tracker STRATUM/SECU; all56strata and112units represented
+HRS,burden,10764,9508,8233,7333,112,112,56,0,56,True,Validated Tracker STRATUM/SECU; all56strata and112units represented

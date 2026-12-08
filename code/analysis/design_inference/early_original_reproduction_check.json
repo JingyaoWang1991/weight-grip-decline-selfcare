@@ -1,0 +1,7 @@
+{
+  "source": "CHARLS",
+  "imputation": 1,
+  "comparisons": 54,
+  "max_point_or_variance_difference": 2.7755575615628914e-17,
+  "passed": true
+}

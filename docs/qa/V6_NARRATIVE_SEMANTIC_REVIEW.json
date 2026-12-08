@@ -1,0 +1,139 @@
+{
+  "review_date": "2026-11-08",
+  "reviewer": "independent journal/references subagent",
+  "status": "PASS_FINAL_NARRATIVE_SEMANTIC_REVIEW",
+  "scope": "Read-only final semantic review following integration of the 1000-resample results; both earlier pending sentences are now present in the manuscript. Original broad review is retained and final additions are inspected explicitly. No manuscript file edited.",
+  "input_sha256": {
+    "06_manuscript/manuscript_revised_content.json": "97e48f3ed2573ba776b529a7d9331f1cb6a2e49ef83ea6ab4515ca20682571c4",
+    "06_manuscript/supplementary_content.json": "503a268bdd2dd4ca9fc6a37572c0bb6d91bf221c4374f60457ffa77b965fbf95",
+    "08_reproducibility/integrate_v6_results.py": "06cb79bd7b86e6eab389238dd7b137c34e1814df55f8cd07585a34f9443fa7d6",
+    "02_analysis/joint_bootstrap/full/bootstrap_intervals.csv": "d02239da63ad5c96eb2536b219d7677ceff9e7a2e0c49b061038cc4ee625ee52",
+    "02_analysis/joint_bootstrap/full/summary.json": "b333e2c72431fa21f4e959bcc9be7f4a02f574d948010c5a6ce1e2a8b4c17fa0",
+    "02_analysis/joint_bootstrap/monte_carlo_quantile_audit.csv": "9855f018588752620375725221d1d00ff0d2e03c2938ce37b30cc22a98416e4a",
+    "02_analysis/joint_bootstrap/interval_zero_crossing_changes.csv": "2f05fca90f94f63dc84e548e217ab7ff0413b8be3704a450bf8fa5691bf2d25d"
+  },
+  "snapshot_status": "Integrated final 1000-resample numerical and narrative content. Visual acceptance is recorded separately.",
+  "reviewed_content": {
+    "main_abstract": true,
+    "main_sections": {
+      "Introduction": 4,
+      "Methods": 8,
+      "Results": 9,
+      "Discussion": 10
+    },
+    "supplement_sections": 14,
+    "additional_table_notes": [
+      "S13A",
+      "S13B",
+      "S14A",
+      "S14B",
+      "S14C"
+    ],
+    "pending_script_lines": []
+  },
+  "checks": [
+    {
+      "topic": "Clinical meaning and causality",
+      "result": "PASS",
+      "detail": "Objective changes are described as associations and potential prompts for assessment. Diagnosis of sarcopenia/cachexia, benefits of restoring weight, and benefit from measurement-guided care are not claimed. Prospective evaluation is explicitly required."
+    },
+    {
+      "topic": "Evidence hierarchy",
+      "result": "PASS",
+      "detail": "Good-health dual-decline composite comparison leads the abstract and discussion. Component differences are secondary; all five task comparisons and burden are retained as exploratory/secondary. The absence of an overall self-rated-health interaction is retained and is not converted into evidence of effect modification."
+    },
+    {
+      "topic": "Functional endpoint and survival",
+      "result": "PASS",
+      "detail": "Five harmonized difficulties are distinguished from full Katz dependence; stable weight and preserved grip are not called normal BMI or normal strength. Next-wave living-state probabilities are distinguished from disability onset, cumulative incidence and episodes preceding death."
+    },
+    {
+      "topic": "Time boundaries",
+      "result": "PASS",
+      "detail": "Living ADL observations use 18–36 months, while death retains verified source-wave rules. Main manuscript and supplement do not claim a common exact 36-month mortality horizon. The one-year addendum does not redefine frozen next-wave outcomes."
+    },
+    {
+      "topic": "One-year denominator and uncertainty",
+      "result": "PASS",
+      "detail": "The HRS Kaplan–Meier estimate is explicitly date-ascertained (10,723 of 10,764), unweighted, dependent on censoring assumptions, and distinct from all-cohort identification bounds. The 19,310-person bounds are not presented as a pooled Kaplan–Meier rate or sampling confidence interval. Month-12 event convention and unresolved exact anniversary ordering in bounds are separately explained."
+    },
+    {
+      "topic": "Death-date source interpretation",
+      "result": "PASS",
+      "detail": "Interview death dates, actual living contacts, NDI quarters/years and report-date upper bounds are distinguished. KNOWNDECEASEDSOURCE 3 is not treated as an actual death date or proof of survival until its reporting month. Imputed source-4 times are not event dates. Source conflicts and unresolved deaths remain explicit."
+    },
+    {
+      "topic": "Cohort agreement and supporting targets",
+      "result": "PASS",
+      "detail": "Common positive P3 direction in the three primary cohorts is qualified by precision. SHARE is restricted to documented survivors and cannot validate mortality. KLoSA assistance/dependence is more restrictive and its main full-cell result remains inconclusive. Neither supporting cohort is claimed as an identical-target replication."
+    },
+    {
+      "topic": "Missingness and analytical uncertainty",
+      "result": "PASS",
+      "detail": "Corrected 20-imputation PMM, response weights, conditional model intervals, shared-person resampling and covariance-only design checks have distinct roles. Household/sampling-unit analyses do not claim national weighting, recovery of selection into physical testing, or a new design-based cross-item profile test."
+    },
+    {
+      "topic": "Prediction boundaries",
+      "result": "PASS",
+      "detail": "Small inconsistent added performance is not converted into a clinical risk score. Prediction preprocessing is training-only; paired held-out bootstrap intervals keep fitted training models and weights fixed and are not described as development or new-cohort uncertainty. The out-of-support planned horizon is acknowledged."
+    },
+    {
+      "topic": "Retaining the original scientific content",
+      "result": "PASS",
+      "detail": "All original clinical comparisons, three primary cohorts, supporting/auxiliary designs, five tasks, burden, null findings and prediction limitations remain represented. Introduction is identical to V5; discussion changes reorder and clarify the clinical interpretation while retaining the prior scientific caveats. The separate completed table audit establishes retention of numerical tables; no new numerical audit was substituted here."
+    },
+    {
+      "topic": "Integrated household-FDR sentence",
+      "result": "PASS",
+      "detail": "The integrated sentence correctly limits robustness: isolated-grip versus isolated-weight dressing remains supported under both corrections, whereas borderline P1 bathing and P3 good-health dressing no longer pass household-adjusted false-discovery control. It does not replace the original primary family or profile test."
+    },
+    {
+      "topic": "Integrated HRS-dependent mortality sentence",
+      "result": "PASS",
+      "detail": "The integrated sentence states that P1 mortality is clearest in HRS and uncertain on omitting HRS. It neither erases the pooled component finding nor claims formal cohort interaction from differences in significance."
+    },
+    {
+      "topic": "Final 1000-resample methods consistency",
+      "result": "PASS",
+      "detail": "Main and supplementary methods distinguish the 20-imputation primary estimates from 1000 shared-person resamples with three fresh imputations each. Completion counts are 1000 successes, zero failures, 21000 outcome fits and zero stronger-penalty fallback. Pointwise percentile intervals and approximate covariance-Wald profiles remain sensitivity analyses."
+    },
+    {
+      "topic": "Final bootstrap findings are not described as uniformly robust",
+      "result": "PASS",
+      "detail": "Results name the supported P3 composite, P1 ADL and P1 dressing comparisons. P1 mortality is explicitly close to zero. Some secondary component intervals include no difference. Supplement lists all three changed zero-crossings among 69 contrasts: P2 overall ADL, P2 derived burden any-difficulty and P1 eating-or-death. This does not conceal the original conditional P2 ADL finding or alter the priority composite family."
+    },
+    {
+      "topic": "Monte Carlo precision distinguished from clinical uncertainty",
+      "result": "PASS",
+      "detail": "Supplement explains that 95% binomial order-statistic bands quantify simulation uncertainty in percentile endpoints, not an additional clinical confidence interval. P1 mortality upper endpoint and first/last 500 diagnostics are accurately characterized as negative but close to zero, with HRS-dependent inference retained."
+    },
+    {
+      "topic": "Abstract primary estimates retained",
+      "result": "PASS",
+      "detail": "Abstract retains the original 20-imputation P3 5.93 (3.73–8.12), P1 ADL 2.40 (0.60–4.20), P1 mortality −1.05 (−2.00 to −0.10) and P1 dressing 2.04 (0.78–3.30). It does not substitute bootstrap means or redefine the HRS date-ascertained one-year estimate."
+    },
+    {
+      "topic": "Final household and source-dependence wording",
+      "result": "PASS",
+      "detail": "The integrated household-FDR sentence explicitly identifies P1 bathing and P3 good-health dressing as no longer passing false-discovery control. The HRS-omission mortality sentence remains secondary and does not imply a formal cohort interaction."
+    },
+    {
+      "topic": "Prediction wording",
+      "result": "PASS",
+      "detail": "Results and Discussion now use small and inconsistent changes in predictive performance, allowing for deterioration as well as improvement; they do not promise an individual clinical risk score."
+    }
+  ],
+  "required_changes": [],
+  "optional_precision_edit": {
+    "priority": "low; non-blocking",
+    "location": "08_reproducibility/integrate_v6_results.py, pending household-FDR sentence at line 50",
+    "current_phrase": "the borderline bathing comparison",
+    "suggested_phrase": "the bathing comparison between the isolated-decline groups",
+    "reason": "Naming P1 explicitly avoids a hurried reader interpreting this as all bathing comparisons; the P2/P3 bathing results are not the comparison meant here. The surrounding sentence already supplies the intended contrast, so this is a precision refinement rather than a semantic error.",
+    "status": "Resolved in final manuscript: the bathing comparison between the isolated-decline groups."
+  },
+  "final_refresh_needed": [],
+  "preserved_draft_table_audit": "05_quality/V6_TABLE_INTEGRATION_REVIEW_DRAFT_20261108.json",
+  "reviewed_utc": "2026-11-08T05:20:09.838696+00:00",
+  "linked_final_numerical_review": "05_quality/V6_TABLE_INTEGRATION_REVIEW.json; 192 checks, zero mismatches; original 27 tables retained."
+}

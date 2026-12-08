@@ -1,0 +1,27 @@
+Supplementary results: one-year mortality and date ascertainment
+
+
+
+All 10,764 HRS participants were considered. The interview-date Kaplan-Meier analysis included 10,723; 41 confirmed deaths lacked an identifiable event time or sufficient interview evidence to determine survival through one year. There were 166 deaths by month 12 and 40 earlier censoring records, including 39 with no post-landmark follow-up. The number at risk immediately before month 12 was 10,530. Estimated one-year mortality was 1.55% (95% CI 1.34–1.81%). This is a source-limited, date-ascertained estimate, not an observed rate for the complete three-cohort population.
+
+Placing the 13 anniversary-month deaths after the horizon yielded 1.43% (95% CI 1.22–1.68%); moving the single same-month death between months 0 and 1 changed the displayed rate by less than 0.01 percentage points.
+
+The HRS roster included 3,338 NDI death years: 3,042 had a disclosed calendar quarter and 296 were year-only. Eighty-three NDI quarters disagreed with the interview-reported death month, and 19 preceded a later confirmed living contact. Four NDI intervals placed death before one year when the interview month placed it after one year. None placed death before the eligible landmark, and none preceded a frozen target interview in a participant classified alive at that target. These discrepancies therefore required sensitivity disclosure but did not justify silently replacing main-study outcomes.
+
+The raw HRS exit audit reviewed 10 files and linked 2,735 participants. All 24 candidate raw months unavailable in Tracker preceded a confirmed living observation; 7 even preceded the landmark. These dates could not validly fill the missing event times. Two other raw/Tracker differences both placed death after one year; one raw date also preceded a confirmed living observation. Six raw dates preceded a frozen target interview at which the participant was documented alive. The contradiction lay in the raw date, not in the observed living interview; the frozen outcomes were retained. The 195 source-3 known-death reports supplied only report-date upper bounds, and their inclusion did not change any one-year identification category.
+
+The CHARLS 2020 exit module supplied valid death months for 33 eligible participants; no new date preceded an established living observation. ELSA supplied 51 death-year/season records; none provided a recorded exact death month. Fourteen intervals could be narrowed to a single possible month by a later living interview, which is a logical constraint rather than newly observed month precision. Neither source supported a complete, source-wide one-year Kaplan-Meier estimate without strong additional assumptions.
+
+
+
+CHARLS (China): N=5,353; definitely dead 0, definitely alive 5,097, unresolved 256; one-year identification bounds 0.00–4.78%.
+
+HRS (United States): N=10,764; definitely dead 163, definitely alive 10,537, unresolved 64; one-year identification bounds 1.51–2.11%.
+
+ELSA (England): N=3,193; definitely dead 6, definitely alive 2,995, unresolved 192; one-year identification bounds 0.19–6.20%.
+
+All three primary cohorts: N=19,310; definitely dead 169, definitely alive 18,629, unresolved 512; one-year identification bounds 0.88–3.53%.
+
+
+
+A lower bound of zero in CHARLS does not mean that no deaths occurred: the main follow-up contained confirmed deaths, but their available dates did not establish death within the first year. Identification bounds are distinct from the 95% confidence interval around the HRS date-ascertained estimate. The additional analysis provides the strongest one-year description supported by the available dates while preserving the broader functional and mortality study.

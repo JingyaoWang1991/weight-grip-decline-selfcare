@@ -1,0 +1,806 @@
+{
+  "checked_on": "2026-11-07",
+  "sampling": "Purposive sample of ten recent original observational JCSM articles: eight retained from the earlier reference benchmark, plus two relevant 2026 cohorts. Not a random sample, journal-wide mean or acceptance predictor.",
+  "n": 10,
+  "statistics": {
+    "main_figures": {
+      "mean": 2.2,
+      "median": 2.0,
+      "minimum": 0,
+      "maximum": 4
+    },
+    "main_tables": {
+      "mean": 3.2,
+      "median": 3.5,
+      "minimum": 1,
+      "maximum": 5
+    },
+    "total_main_displays": {
+      "mean": 5.4,
+      "median": 5.0,
+      "minimum": 3,
+      "maximum": 8
+    }
+  },
+  "population_community_subset": {
+    "n": 7,
+    "statistics": {
+      "main_figures": {
+        "mean": 2.4285714285714284,
+        "median": 2,
+        "minimum": 0,
+        "maximum": 4
+      },
+      "main_tables": {
+        "mean": 3,
+        "median": 3,
+        "minimum": 1,
+        "maximum": 5
+      },
+      "total_main_displays": {
+        "mean": 5.428571428571429,
+        "median": 5,
+        "minimum": 5,
+        "maximum": 7
+      }
+    }
+  },
+  "articles": [
+    {
+      "title": "Hand Grip Strength Cut‐Off Points as a Discriminator of Sarcopenia and Sarcopenic Obesity: Results from the ELSA‐Brasil Cohort",
+      "doi": "10.1002/jcsm.13723",
+      "year": "2025",
+      "publication_dates": [
+        {
+          "date": "2025-02-18",
+          "precision": "day",
+          "attributes": {
+            "pub-type": "epub"
+          }
+        },
+        {
+          "date": "2025-02-01",
+          "precision": "month",
+          "attributes": {
+            "pub-type": "collection"
+          }
+        }
+      ],
+      "pmcid": "PMC11835543",
+      "article_type": "research-article",
+      "article_categories": [
+        "Original Article",
+        "Original Article"
+      ],
+      "sample_origin": "V4 eight-paper reference benchmark",
+      "population_stratum": "Population/community cohort",
+      "main_figures": 0,
+      "main_tables": 5,
+      "total_main_displays": 5,
+      "figures": [],
+      "tables": [
+        {
+          "id": "jcsm13723-tbl-0001",
+          "label": "TABLE 1",
+          "caption": "Characteristics of the size and body composition of the population of younger and healthy adult men and women, considered as a reference for classification of normal muscle mass, sarcopenia and sarcopenic obesity. ELSA‐Brasil, 2012–2014.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm13723-tbl-0002",
+          "label": "TABLE 2",
+          "caption": "Characteristics of body size and composition, muscular strength and prevalence of sarcopenia/sarcopenic obesity, according to the age range in men of women. ELSA‐Brasil, 2012–2014.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm13723-tbl-0003",
+          "label": "TABLE 3",
+          "caption": "Areas under the ROC curve and respective confidence intervals (CI95%) of HGS and biomarkers of muscle mass as discriminator of sarcopenia and sarcopenic obesity, according to the age range in men and women. ELSA‐Brasil, 2012–2014.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm13723-tbl-0004",
+          "label": "TABLE 4",
+          "caption": "Hand grip strength cut points estimated by different strategies, their respective values of sensitivity, specificity and Brier score for sarcopenia and sarcopenic obesity, according to the age range in men and women. ELSA‐Brasil, 2012–2014.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm13723-tbl-0005",
+          "label": "TABLE 5",
+          "caption": "Odds ratio (OR) and 95% confidence intervals (95% CI) of hand grip for the occurrence of sarcopenia and sarcopenic obesity, according to the age range in men and women. ELSA‐Brasil, 2012–2014.",
+          "graphics": []
+        }
+      ],
+      "main_figure_crossreference_ids": [],
+      "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11835543/",
+      "doi_url": "https://doi.org/10.1002/jcsm.13723",
+      "xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11835543/fullTextXML",
+      "xml_file": "<project>/analysis\\P06-weight-grip-paper\\v5_editorial_refinement\\00_journal\\primary_xml\\PMC11835543.xml",
+      "xml_sha256": "074bf3cbf53b4dbfb0b29d1d136052f36d1366c9645333749ed808ee21961993",
+      "counting_method": "Primary article JATS fig/table-wrap with consecutive Arabic main labels; ancestors supplementary-material/app/ref-list/sub-article excluded; no supplementary attached files counted; all subpanels remain one numbered figure."
+    },
+    {
+      "title": "Longitudinal Cohort Study Investigating Fall Risk Across Diverse Muscle Health Statuses Among Older People in the Community",
+      "doi": "10.1002/jcsm.13788",
+      "year": "2025",
+      "publication_dates": [
+        {
+          "date": "2025-03-31",
+          "precision": "day",
+          "attributes": {
+            "pub-type": "epub"
+          }
+        },
+        {
+          "date": "2025-04-01",
+          "precision": "month",
+          "attributes": {
+            "pub-type": "collection"
+          }
+        }
+      ],
+      "pmcid": "PMC11955838",
+      "article_type": "research-article",
+      "article_categories": [
+        "Original Article",
+        "Original Article"
+      ],
+      "sample_origin": "V4 eight-paper reference benchmark",
+      "population_stratum": "Population/community cohort",
+      "main_figures": 3,
+      "main_tables": 4,
+      "total_main_displays": 7,
+      "figures": [
+        {
+          "id": "jcsm13788-fig-0001",
+          "label": "FIGURE 1",
+          "caption": "Flow chart of participants' enrollment.",
+          "graphics": [
+            "JCSM-16-e13788-g002.jpg"
+          ]
+        },
+        {
+          "id": "jcsm13788-fig-0002",
+          "label": "FIGURE 2",
+          "caption": "Accumulative risk of fall event among participants with different muscle health statuses.",
+          "graphics": [
+            "JCSM-16-e13788-g003.jpg"
+          ]
+        },
+        {
+          "id": "jcsm13788-fig-0003",
+          "label": "FIGURE 3",
+          "caption": "Accumulative risk of fall event between dynapenic participants with high risk factors and low risk factors.",
+          "graphics": [
+            "JCSM-16-e13788-g001.jpg"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "jcsm13788-tbl-0001",
+          "label": "TABLE 1",
+          "caption": "Characteristics of the participants categorized by different muscle health statuses.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm13788-tbl-0002",
+          "label": "TABLE 2",
+          "caption": "Hazard ratio of fall event among participants with different muscle health statuses.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm13788-tbl-0003",
+          "label": "TABLE 3",
+          "caption": "Hazard of covariates to fall event among participants with dynapenia.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm13788-tbl-0004",
+          "label": "TABLE 4",
+          "caption": "Hazard ratio of fall event among dynapenic participants with high risk factors.",
+          "graphics": []
+        }
+      ],
+      "main_figure_crossreference_ids": [
+        "jcsm13788-fig-0001",
+        "jcsm13788-fig-0002",
+        "jcsm13788-fig-0003"
+      ],
+      "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11955838/",
+      "doi_url": "https://doi.org/10.1002/jcsm.13788",
+      "xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11955838/fullTextXML",
+      "xml_file": "<project>/analysis\\P06-weight-grip-paper\\v5_editorial_refinement\\00_journal\\primary_xml\\PMC11955838.xml",
+      "xml_sha256": "5e9010a33d0b20edcb2ea21863b5a920ef66c1f3abbfb5e0234869a737c321d0",
+      "counting_method": "Primary article JATS fig/table-wrap with consecutive Arabic main labels; ancestors supplementary-material/app/ref-list/sub-article excluded; no supplementary attached files counted; all subpanels remain one numbered figure."
+    },
+    {
+      "title": "Muscle‐Specific Strength Better Predicts Physical Performance Decline Than Conventional Metrics: The I‐Lan Longitudinal Aging Study",
+      "doi": "10.1002/jcsm.70078",
+      "year": "2025",
+      "publication_dates": [
+        {
+          "date": "2025-10-01",
+          "precision": "day",
+          "attributes": {}
+        }
+      ],
+      "pmcid": "PMC12485295",
+      "article_type": "research-article",
+      "article_categories": [],
+      "sample_origin": "V4 eight-paper reference benchmark",
+      "population_stratum": "Population/community cohort",
+      "main_figures": 4,
+      "main_tables": 1,
+      "total_main_displays": 5,
+      "figures": [
+        {
+          "id": "jcsm70078-fig-0001",
+          "label": "FIGURE 1",
+          "caption": "Participant recruitment flowchart.",
+          "graphics": [
+            "JCSM-16-e70078-g004.jpg"
+          ]
+        },
+        {
+          "id": "jcsm70078-fig-0002",
+          "label": "FIGURE 2",
+          "caption": "Impact of different strengths and different types of sarcopenia on physical functional impairment.",
+          "graphics": [
+            "JCSM-16-e70078-g001.jpg"
+          ]
+        },
+        {
+          "id": "jcsm70078-fig-0003",
+          "label": "FIGURE 3",
+          "caption": "Impact of muscle‐specific strength subgroup on physical performance impairment.",
+          "graphics": [
+            "JCSM-16-e70078-g002.jpg"
+          ]
+        },
+        {
+          "id": "jcsm70078-fig-0004",
+          "label": "FIGURE 4",
+          "caption": "Multinomial logistic regressions explore associations between muscle‐specific strength and biomarkers.",
+          "graphics": [
+            "JCSM-16-e70078-g003.jpg"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "jcsm70078-tbl-0001",
+          "label": "TABLE 1",
+          "caption": "Baseline characteristics of participants stratified by muscle strength.",
+          "graphics": []
+        }
+      ],
+      "main_figure_crossreference_ids": [
+        "jcsm70078-fig-0001",
+        "jcsm70078-fig-0002",
+        "jcsm70078-fig-0003",
+        "jcsm70078-fig-0004"
+      ],
+      "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12485295/",
+      "doi_url": "https://doi.org/10.1002/jcsm.70078",
+      "xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12485295/fullTextXML",
+      "xml_file": "<project>/analysis\\P06-weight-grip-paper\\v5_editorial_refinement\\00_journal\\primary_xml\\PMC12485295.xml",
+      "xml_sha256": "4b74708a83c2a4b9c5d184e9bbc4f141a7902c2d78598ce75b087301f980a30a",
+      "counting_method": "Primary article JATS fig/table-wrap with consecutive Arabic main labels; ancestors supplementary-material/app/ref-list/sub-article excluded; no supplementary attached files counted; all subpanels remain one numbered figure."
+    },
+    {
+      "title": "A Longitudinal Study of the Bidirectional Temporal Dynamics Between Body Mass Index and Biological Aging",
+      "doi": "10.1002/jcsm.13824",
+      "year": "2025",
+      "publication_dates": [
+        {
+          "date": "2025-05-08",
+          "precision": "day",
+          "attributes": {}
+        }
+      ],
+      "pmcid": "PMC12059470",
+      "article_type": "research-article",
+      "article_categories": [],
+      "sample_origin": "V4 eight-paper reference benchmark",
+      "population_stratum": "Population/community cohort",
+      "main_figures": 2,
+      "main_tables": 3,
+      "total_main_displays": 5,
+      "figures": [
+        {
+          "id": "jcsm13824-fig-0001",
+          "label": "FIGURE 1",
+          "caption": "Path diagram of a bivariate dual change score model of body mass index (BMI) and biological age (BA). BMI 60, BMI 62, BMI 64 and BMI 66 denote BMI levels at the first to fourth time point, which corresponds to BMI levels at ages 60–61.9, 62–63.9, 64–65.9 and 66–67.9, respectively. BA 60 to BA 66 denote BA levels from the first to the fourth time point corresponding to BA levels at ages 60–61.9, 62–63.9, 64–65.9 and 66–67.9, respectively. The figure illustrates levels of BMI and BA and the change of BMI and BA from ages 60 to 67.9, while the full model includes levels and changes from ages 60.0–91.9 years. BMI0, BA0, BMIslope and BAslope represent intercepts and slopes of BMI and BA. The estimated mean levels are denoted by μ, variance by σ 2 and covariance by σ. Change in BMI and BA from one time point to the next is represented by ΔBMI 62–66 and ΔBA 62–66 and is made up of respective slopes together with β BMI and β BA, which represent the proportional changes that link change in BMI and BA to the level at the previous time point. γ BMI⟶ΔBA represents the coupling parameter that links BA change to BMI level at the previous time point, and γ BA⟶ΔBMI represents the coupling parameter that links BA change to BMI level at the previous time point. The models were adjusted for sex, smoking status, study and twin relatedness, although only adjustments for sex and study are represented in the path diagrams. β sexBMI0 and β smokeBMIslope denote coefficients of sex and smoking on BMI intercepts and slopes, and β sexBA0 and β smokeBAslope denote coefficients of sex and smoking on BA intercepts and slopes. BA—biological age, BMI—body mass index.",
+          "graphics": [
+            "JCSM-16-e13824-g001.jpg"
+          ]
+        },
+        {
+          "id": "jcsm13824-fig-0002",
+          "label": "FIGURE 2",
+          "caption": "BMI and FI trajectories (A,B) and BMI and FAI trajectories (C,D) from bivariate dual change score models with and without coupling effects. Longitudinal trajectories without coupling effects are shown in blue dotted lines, and trajectories considering coupling are shown in red. Trajectories were generated with estimated mean levels of BMI, FI and FAI at ages 60–91.9 from bivariate dual change score models. All estimates were adjusted for sex, smoking status, study and twin relatedness. BMI, FI and FAI trajectories included a linear slope and a proportional change parameter. The bidirectional FI–BMI coupling model included one coupling parameter linking BMI to FI change and one coupling parameter linking FI to BMI change. The FAI to BMI coupling model was unidirectional and included one coupling parameter linking FAI to BMI change. BMI—body mass index, FAI—functional aging index, FI—frailty index.",
+          "graphics": [
+            "JCSM-16-e13824-g002.jpg"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "jcsm13824-tbl-0001",
+          "label": "TABLE 1",
+          "caption": "Characteristics of the analytical sample at first measurement.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm13824-tbl-0002",
+          "label": "TABLE 2",
+          "caption": "Estimates from dual change score models of BMI and FI.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm13824-tbl-0003",
+          "label": "TABLE 3",
+          "caption": "Estimates from dual change score models of BMI and FAI.",
+          "graphics": []
+        }
+      ],
+      "main_figure_crossreference_ids": [
+        "jcsm13824-fig-0001",
+        "jcsm13824-fig-0002"
+      ],
+      "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12059470/",
+      "doi_url": "https://doi.org/10.1002/jcsm.13824",
+      "xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12059470/fullTextXML",
+      "xml_file": "<project>/analysis\\P06-weight-grip-paper\\v5_editorial_refinement\\00_journal\\primary_xml\\PMC12059470.xml",
+      "xml_sha256": "51e1be91eeeb5129d76feb39ed3efbdae6f08125ca67dfed935be9c6d73baa61",
+      "counting_method": "Primary article JATS fig/table-wrap with consecutive Arabic main labels; ancestors supplementary-material/app/ref-list/sub-article excluded; no supplementary attached files counted; all subpanels remain one numbered figure."
+    },
+    {
+      "title": "Skeletal Muscle Function Deficit Longitudinal Associations With Inflammation and Caloric Intake in Elderly. The InCHIANTI Study",
+      "doi": "10.1002/jcsm.70353",
+      "year": "2026",
+      "publication_dates": [
+        {
+          "date": "2026-08-05",
+          "precision": "day",
+          "attributes": {
+            "pub-type": "epub"
+          }
+        },
+        {
+          "date": "2026-08-01",
+          "precision": "month",
+          "attributes": {
+            "pub-type": "collection"
+          }
+        }
+      ],
+      "pmcid": "PMC13439984",
+      "article_type": "research-article",
+      "article_categories": [
+        "Original Article",
+        "Original Article"
+      ],
+      "sample_origin": "V4 eight-paper reference benchmark",
+      "population_stratum": "Population/community cohort",
+      "main_figures": 2,
+      "main_tables": 3,
+      "total_main_displays": 5,
+      "figures": [
+        {
+          "id": "jcsm70353-fig-0001",
+          "label": "FIGURE 1",
+          "caption": "SMFD‐score trajectories by IL‐6 (Panel A) and by caloric intake tertiles (Panel B).",
+          "graphics": [
+            "JCSM-17-e70353-g002.jpg"
+          ]
+        },
+        {
+          "id": "jcsm70353-fig-0002",
+          "label": "FIGURE 2",
+          "caption": "Heatmap of the joint association between tertile of distribution of IL‐6 and caloric intake with SMFD‐score. Footnote Figure 2: Each column represents a time wave. Darker red represents higher mean value of the SMFD‐score; each rectangle is the result of IL‐6 and caloric intake combination. Abbreviation: FU—follow up.",
+          "graphics": [
+            "JCSM-17-e70353-g001.jpg"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "jcsm70353-tbl-0001",
+          "label": "TABLE 1",
+          "caption": "Descriptive characteristics of the study population across study waves.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm70353-tbl-0002",
+          "label": "TABLE 2",
+          "caption": "Linear Mixed‐Effects Models of SMFD‐score trajectories over time according to IL‐6 tertiles.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm70353-tbl-0003",
+          "label": "TABLE 3",
+          "caption": "Linear Mixed‐Effects Models of SMFD‐score trajectories over time according to energy intake tertiles.",
+          "graphics": []
+        }
+      ],
+      "main_figure_crossreference_ids": [
+        "jcsm70353-fig-0001",
+        "jcsm70353-fig-0002"
+      ],
+      "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13439984/",
+      "doi_url": "https://doi.org/10.1002/jcsm.70353",
+      "xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13439984/fullTextXML",
+      "xml_file": "<project>/analysis\\P06-weight-grip-paper\\v5_editorial_refinement\\00_journal\\primary_xml\\PMC13439984.xml",
+      "xml_sha256": "9148bcb621a4fe02347ef024746037e1213444c4719a42d2a73463983ad30729",
+      "counting_method": "Primary article JATS fig/table-wrap with consecutive Arabic main labels; ancestors supplementary-material/app/ref-list/sub-article excluded; no supplementary attached files counted; all subpanels remain one numbered figure."
+    },
+    {
+      "title": "Dose–Response Association Between Handgrip Strength and All‐Cause Mortality Across Different Levels of Systemic Inflammation",
+      "doi": "10.1002/jcsm.70272",
+      "year": "2026",
+      "publication_dates": [
+        {
+          "date": "2026-03-27",
+          "precision": "day",
+          "attributes": {}
+        }
+      ],
+      "pmcid": "PMC13054673",
+      "article_type": "research-article",
+      "article_categories": [],
+      "sample_origin": "V4 eight-paper reference benchmark",
+      "population_stratum": "Population/community cohort",
+      "main_figures": 4,
+      "main_tables": 1,
+      "total_main_displays": 5,
+      "figures": [
+        {
+          "id": "jcsm70272-fig-0001",
+          "label": "FIGURE 1",
+          "caption": "Flow of participants through the study.",
+          "graphics": [
+            "JCSM-17-e70272-g004.jpg"
+          ]
+        },
+        {
+          "id": "jcsm70272-fig-0002",
+          "label": "FIGURE 2",
+          "caption": "Dose response associations (Adjusted hazard ratios and associated 95% confidence interval band) between handgrip strength (kg) and all‐cause mortality in participants with CRP > 3 mg/L. Model adjusted for age, sex, body mass index (BMI), smoking status, education level, marital status, geographical region and the number of medications. Reference 30 kg (median handgrip strength). The continuous line represents hazard ratio values, whereas dotted lines represent 95% CI.",
+          "graphics": [
+            "JCSM-17-e70272-g001.jpg"
+          ]
+        },
+        {
+          "id": "jcsm70272-fig-0003",
+          "label": "FIGURE 3",
+          "caption": "Dose response associations (Adjusted hazard ratios and associated 95% confidence interval band) between handgrip strength (kg) and all‐cause mortality in participants with CRP > 10 mg/L. Model adjusted for age, sex, body mass index (BMI), smoking status, education level, marital status, geographical region and the number of medications. Reference 28 kg (median handgrip strength). The continuous line represents hazard ratio values, whereas dotted lines represent 95% CI.",
+          "graphics": [
+            "JCSM-17-e70272-g003.jpg"
+          ]
+        },
+        {
+          "id": "jcsm70272-fig-0004",
+          "label": "FIGURE 4",
+          "caption": "Dose response associations (Adjusted hazard ratios and associated 95% confidence interval band) between handgrip strength (kg) and all‐cause mortality in participants with CRP > 25 mg/L.Model adjusted for age, sex, body mass index (BMI), smoking status, education level, marital status, geographical region and the number of medications. Reference 28 kg (median handgrip strength). The continuous line represents hazard ratio values, whereas dotted lines represent 95% CI.",
+          "graphics": [
+            "JCSM-17-e70272-g002.jpg"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "jcsm70272-tbl-0001",
+          "label": "TABLE 1",
+          "caption": "Descriptive baseline characteristics of the study population.",
+          "graphics": []
+        }
+      ],
+      "main_figure_crossreference_ids": [
+        "jcsm70272-fig-0001",
+        "jcsm70272-fig-0002",
+        "jcsm70272-fig-0003",
+        "jcsm70272-fig-0004"
+      ],
+      "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13054673/",
+      "doi_url": "https://doi.org/10.1002/jcsm.70272",
+      "xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13054673/fullTextXML",
+      "xml_file": "<project>/analysis\\P06-weight-grip-paper\\v5_editorial_refinement\\00_journal\\primary_xml\\PMC13054673.xml",
+      "xml_sha256": "2e860673becaa2ca3056510bf0fa42986eb1b4450770dd8601de286fc46a8204",
+      "counting_method": "Primary article JATS fig/table-wrap with consecutive Arabic main labels; ancestors supplementary-material/app/ref-list/sub-article excluded; no supplementary attached files counted; all subpanels remain one numbered figure."
+    },
+    {
+      "title": "Muscle Health and Prognosis in Patients With Cancer: New Insights",
+      "doi": "10.1002/jcsm.70292",
+      "year": "2026",
+      "publication_dates": [
+        {
+          "date": "2026-04-30",
+          "precision": "day",
+          "attributes": {}
+        }
+      ],
+      "pmcid": "PMC13129677",
+      "article_type": "research-article",
+      "article_categories": [],
+      "sample_origin": "V4 eight-paper reference benchmark",
+      "population_stratum": "Specialist clinical cohort",
+      "main_figures": 1,
+      "main_tables": 4,
+      "total_main_displays": 5,
+      "figures": [
+        {
+          "id": "jcsm70292-fig-0001",
+          "label": "FIGURE 1",
+          "caption": "Cumulative survival curves (follow‐up truncated at 60 months) across population strata obtained by the combination of: (I) low handgrip strength (HGS) and low skeletal muscle index (SMI) (Panel A), (II) low handgrip strength and low skeletal muscle density (SMD) [Panel B] and (III) low handgrip strength and weight loss (WL) ≥ 10% (Panel C).",
+          "graphics": [
+            "JCSM-17-e70292-g001.jpg"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "jcsm70292-tbl-0001",
+          "label": "TABLE 1",
+          "caption": "Features of the study cohort by country of origin.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm70292-tbl-0002",
+          "label": "TABLE 2",
+          "caption": "Muscle health features of the study cohort by country of origin.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm70292-tbl-0003",
+          "label": "TABLE 3",
+          "caption": "Coxs regression analysis of different risk factors and of risk categories derived by their different combination.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm70292-tbl-0004",
+          "label": "TABLE 4",
+          "caption": "Coxs regression analysis of different risk categories derived by the combination of muscle strength, weight loss and skeletal muscle mass (Model 1) or density (Model 2).",
+          "graphics": []
+        }
+      ],
+      "main_figure_crossreference_ids": [
+        "jcsm70292-fig-0001"
+      ],
+      "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13129677/",
+      "doi_url": "https://doi.org/10.1002/jcsm.70292",
+      "xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13129677/fullTextXML",
+      "xml_file": "<project>/analysis\\P06-weight-grip-paper\\v5_editorial_refinement\\00_journal\\primary_xml\\PMC13129677.xml",
+      "xml_sha256": "bd75f469cca05c4d8dcc68eec5e5daab3aa0f9d4ba54d14a396af438e4825c10",
+      "counting_method": "Primary article JATS fig/table-wrap with consecutive Arabic main labels; ancestors supplementary-material/app/ref-list/sub-article excluded; no supplementary attached files counted; all subpanels remain one numbered figure."
+    },
+    {
+      "title": "Six‐Minute Walk Test Is Superior to Grip Strength as a Marker of Functional Recovery During Cancer Cachexia Rehabilitation",
+      "doi": "10.1002/jcsm.70024",
+      "year": "2025",
+      "publication_dates": [
+        {
+          "date": "2025-07-29",
+          "precision": "day",
+          "attributes": {}
+        }
+      ],
+      "pmcid": "PMC12304731",
+      "article_type": "research-article",
+      "article_categories": [],
+      "sample_origin": "V4 eight-paper reference benchmark",
+      "population_stratum": "Specialist clinical cohort",
+      "main_figures": 3,
+      "main_tables": 5,
+      "total_main_displays": 8,
+      "figures": [
+        {
+          "id": "jcsm70024-fig-0001",
+          "label": "FIGURE 1",
+          "caption": "Inpatient rehabilitation course and study design. (A) Study design. Patients admitted to inpatient rehabilitation were retrospectively assessed for cachexia markers at the time of admission including Fearon et al. criteria, Weight Loss Grading Scale (WLGS), Prognostic Nutritional Index (PNI) and neutrophil‐to‐lymphocyte ratio (NLR). During the course of inpatient rehabilitation, patients received at least 3 h/day of therapy services between physical, occupational and speech language therapy. Measures of functional independence as well as measures of cognitive function (FIM) were collected at time of admission and discharge and were correlated with hand grip strength (hGS) and six‐minute walk test (6MWT) ambulation distance. Discharge outcomes were collected in the 6 months following discharge from the IRF, including discharge destination and survival outcomes. (B) CONSORT diagram depicting the exclusion process. Functional variables required for inclusion were admission and discharge 6MWT and functional independence measures.",
+          "graphics": [
+            "JCSM-16-e70024-g001.jpg"
+          ]
+        },
+        {
+          "id": "jcsm70024-fig-0002",
+          "label": "FIGURE 2",
+          "caption": "Muscle wasting distribution and change in functional measures during inpatient rehabilitation. (A) Distribution of cachexia markers, Fearon et al. criteria, WLGS or instances of cachexia burden (PNI, NLR) in cancer patients. N = number of patients with available data. (B) Change in outcome measures pre‐ and post‐ rehabilitation as seen in Total Motor Scores, cognitive FIM scores, hand grip strength (kg) and six‐minute walk test distance ambulated (m). Wilcoxon's test used to compare pre‐ and post‐repeated measures. (C) Gain in outcome measures as determined by the difference between pre‐ and post‐rehabilitation values separated by cachexia and no cachexia based on the Fearon et al. criteria. Mann–Whitney test used for comparison. Note: Panel CIII has four outliers and CIV has one outlier that is not included in the scale but was included in statistical analysis.",
+          "graphics": [
+            "JCSM-16-e70024-g003.jpg"
+          ]
+        },
+        {
+          "id": "jcsm70024-fig-0003",
+          "label": "FIGURE 3",
+          "caption": "Receiver operating characteristic curves of 6MWT and hGS vs. Total Motor Scores in patients with cachexia. (A) Receiver‐operating characteristic (ROC) curve of patients with cachexia consensus criteria as determined by 6MWT gain vs. Total Motor Score gain. (B) ROC curve of patients with cachexia consensus criteria as determined by hGS gain vs. Total Motor Score gain. ROC curve evaluation reports significance if AUC > 0.5. (C) Representation of 6MWT gain and (D) hGS gain vs. sensitivity and specificity analysis with dashed line representing the threshold corresponding with the peak Youden's J for each functional measure. * = p < 0.05, *** = p < 0.01, **** = p < 0.0001.",
+          "graphics": [
+            "JCSM-16-e70024-g002.jpg"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "jcsm70024-tbl-0001",
+          "label": "TABLE 1",
+          "caption": "Demographics of cancer patients receiving inpatient rehabilitation with hGS and 6MWT measured pre‐ and post‐rehabilitation.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm70024-tbl-0002",
+          "label": "TABLE 2",
+          "caption": "Univariate linear regression of Total Motor Score gain in cancer patients with muscle wasting as predicted by 6MWT vs. hGS gains.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm70024-tbl-0003",
+          "label": "TABLE 3",
+          "caption": "Multivariate linear analysis of functional independence scores in cancer patients with Fearon et al. criteria as predicted by 6MWT, hGS and selected clinically relevant variables.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm70024-tbl-0004",
+          "label": "TABLE 4",
+          "caption": "Logistic regression analysis of discharge independence of cancer patients with Fearon et al. cachexia consensus criteria as predicted by 6MWT, hGS and clinically relevant variables.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm70024-tbl-0005",
+          "label": "TABLE 5",
+          "caption": "Cox regression of 6‐month survival outcomes in cancer patients with Fearon et al. cachexia consensus criteria as predicted by 6MWT, hGS and selected clinically relevant variables.",
+          "graphics": []
+        }
+      ],
+      "main_figure_crossreference_ids": [
+        "jcsm70024-fig-0001",
+        "jcsm70024-fig-0002",
+        "jcsm70024-fig-0003"
+      ],
+      "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12304731/",
+      "doi_url": "https://doi.org/10.1002/jcsm.70024",
+      "xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12304731/fullTextXML",
+      "xml_file": "<project>/analysis\\P06-weight-grip-paper\\v5_editorial_refinement\\00_journal\\primary_xml\\PMC12304731.xml",
+      "xml_sha256": "08e72279f290ab025183b037d095faa1739c92465c5eb12a66daa0f289ccc067",
+      "counting_method": "Primary article JATS fig/table-wrap with consecutive Arabic main labels; ancestors supplementary-material/app/ref-list/sub-article excluded; no supplementary attached files counted; all subpanels remain one numbered figure."
+    },
+    {
+      "title": "Cognitive Sarcopenia: Prevalence and the Risk for Mortality and Healthy Aging in the KORA‐Age Study",
+      "doi": "10.1002/jcsm.70201",
+      "year": "2026",
+      "publication_dates": [
+        {
+          "date": "2026-01-25",
+          "precision": "day",
+          "attributes": {
+            "pub-type": "epub"
+          }
+        },
+        {
+          "date": "2026-02-01",
+          "precision": "month",
+          "attributes": {
+            "pub-type": "collection"
+          }
+        }
+      ],
+      "pmcid": "PMC12833496",
+      "article_type": "research-article",
+      "article_categories": [
+        "Original Article",
+        "Original Article"
+      ],
+      "sample_origin": "Added community-ageing/mortality cohort",
+      "population_stratum": "Population/community cohort",
+      "main_figures": 2,
+      "main_tables": 4,
+      "total_main_displays": 6,
+      "figures": [
+        {
+          "id": "jcsm70201-fig-0001",
+          "label": "FIGURE 1",
+          "caption": "Venn diagram illustrating the overlap of cognitive impairment with (a) probable sarcopenia and (b) confirmed sarcopenia. Cognitive probable sarcopenia was defined as having both probable sarcopenia and cognitive impairment. Cognitive confirmed sarcopenia was defined as having both confirmed sarcopenia and cognitive impairment. 1055 participants were included for Venn diagram (a) and 986 participants for Venn diagram (b). For Venn diagram (b), 69 participants with missing values for appendicular skeletal muscle mass (ASMM) were excluded as ASMM is required to define confirmed sarcopenia.",
+          "graphics": [
+            "JCSM-17-e70201-g001.jpg"
+          ]
+        },
+        {
+          "id": "jcsm70201-fig-0002",
+          "label": "FIGURE 2",
+          "caption": "Forest plots of the association of isolated probable sarcopenia, isolated cognitive impairment and cognitive probable sarcopenia with (a) mortality and (b) adverse outcomes in Model 3. ADL: activities of daily living; CHD: coronary heart disease; CVD: cardiovascular disease. All models were adjusted for age, sex, education, physical activity, nutrition, sleep duration, alcohol consumption, albumin, arthritis, neurological disease, lung disease and polypharmacy (Model 3). Cognitive probable sarcopenia was defined as having both probable sarcopenia and cognitive impairment.",
+          "graphics": [
+            "JCSM-17-e70201-g002.jpg"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "jcsm70201-tbl-0001",
+          "label": "TABLE 1",
+          "caption": "Baseline characteristics of the study population.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm70201-tbl-0002",
+          "label": "TABLE 2",
+          "caption": "Logistic regression of the association between (z‐standardized) sarcopenia‐related parameters and cognitive impairment.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm70201-tbl-0003",
+          "label": "TABLE 3",
+          "caption": "Association of isolated probable sarcopenia, isolated cognitive impairment and cognitive probable sarcopenia with mortality during 12 years of follow‐up (Cox regression models).",
+          "graphics": []
+        },
+        {
+          "id": "jcsm70201-tbl-0004",
+          "label": "TABLE 4",
+          "caption": "Association of isolated probable sarcopenia, isolated cognitive impairment and cognitive probable sarcopenia with adverse outcomes at 3 and 7 years of follow‐up (logistic regression models).",
+          "graphics": []
+        }
+      ],
+      "main_figure_crossreference_ids": [
+        "jcsm70201-fig-0001",
+        "jcsm70201-fig-0002"
+      ],
+      "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12833496/",
+      "doi_url": "https://doi.org/10.1002/jcsm.70201",
+      "xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12833496/fullTextXML",
+      "xml_file": "<project>/analysis\\P06-weight-grip-paper\\v5_editorial_refinement\\00_journal\\primary_xml\\PMC12833496.xml",
+      "xml_sha256": "068f4e44f58d63f66ccd772f7ad24a150106ef5f0bc57f5717c0d40896c7b9e9",
+      "counting_method": "Primary article JATS fig/table-wrap with consecutive Arabic main labels; ancestors supplementary-material/app/ref-list/sub-article excluded; no supplementary attached files counted; all subpanels remain one numbered figure."
+    },
+    {
+      "title": "Loss of Lean Mass in Rheumatoid Arthritis Is Associated With Loss of Total and Visceral Fat",
+      "doi": "10.1002/jcsm.70229",
+      "year": "2026",
+      "publication_dates": [
+        {
+          "date": "2026-02-11",
+          "precision": "day",
+          "attributes": {}
+        }
+      ],
+      "pmcid": "PMC12894774",
+      "article_type": "research-article",
+      "article_categories": [],
+      "sample_origin": "Added clinical longitudinal body-composition cohort",
+      "population_stratum": "Specialist clinical cohort",
+      "main_figures": 1,
+      "main_tables": 2,
+      "total_main_displays": 3,
+      "figures": [
+        {
+          "id": "jcsm70229-fig-0001",
+          "label": "FIGURE 1",
+          "caption": "Unadjusted association between the change in FMI and the change in ALMI over time, stratified by the ESCAPE‐RA, USCF and Penn cohorts. Abbreviations: FMI = Fat Mass Index; ALMI = Appendicular Lean Mass Index; ESCAPE‐RA = Evaluation of Subclinical Cardiovascular Disease and Predictors of Events in RA Study; UCSF = University of California San Francisco.",
+          "graphics": [
+            "JCSM-17-e70229-g001.jpg"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "id": "jcsm70229-tbl-0001",
+          "label": "TABLE 1",
+          "caption": "Characteristics of patients included in the study, stratified by cohort.",
+          "graphics": []
+        },
+        {
+          "id": "jcsm70229-tbl-0002",
+          "label": "TABLE 2",
+          "caption": "Adjusted mean (95% CI) change in measures of adiposity according to the change in ALMI as derived from mixed effects regression models.",
+          "graphics": []
+        }
+      ],
+      "main_figure_crossreference_ids": [
+        "jcsm70229-fig-0001"
+      ],
+      "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12894774/",
+      "doi_url": "https://doi.org/10.1002/jcsm.70229",
+      "xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12894774/fullTextXML",
+      "xml_file": "<project>/analysis\\P06-weight-grip-paper\\v5_editorial_refinement\\00_journal\\primary_xml\\PMC12894774.xml",
+      "xml_sha256": "f06c8ae65a36d16538efca2512b3b19bab56365c555de8f807150d3c48d5e90a",
+      "counting_method": "Primary article JATS fig/table-wrap with consecutive Arabic main labels; ancestors supplementary-material/app/ref-list/sub-article excluded; no supplementary attached files counted; all subpanels remain one numbered figure."
+    }
+  ]
+}

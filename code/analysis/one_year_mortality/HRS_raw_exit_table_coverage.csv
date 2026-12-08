@@ -1,0 +1,11 @@
+table,year_field,month_field,matched_primary_n,valid_raw_year_n,valid_raw_month_n
+hrs_2004_exit_x04a_r,TA123,TA121,0,0,0
+hrs_2006_exit_x06a_r,UA123,UA121,0,0,0
+hrs_2008_exit_x08a_r,VA123,VA121,0,0,0
+hrs_2010_exit_x10a_r,WA123,WA121,0,0,0
+hrs_2012_exit_x12a_r,XA123,XA121,116,115,114
+hrs_2014_exit_x14a_r,YA123,YA121,339,338,335
+hrs_2016_exit_x16a_r,ZA123,ZA121,491,490,487
+hrs_2018_exit_x18a_r,XQA123,XQA121,456,452,451
+hrs_2020_exit_x20a_r,XRA123,XRA121,657,653,646
+hrs_2022_exit_x22a_r,XSA123,XSA121,676,673,669
